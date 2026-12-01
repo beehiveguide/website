@@ -213,6 +213,16 @@
       font-size: 1rem !important;
     }
   }
+  /* Desktop and larger tablets: heading and tagline slightly smaller
+     (heading 2rem to 1.85rem, tagline 1.125rem to 1.05rem) */
+  @media (min-width: 768px) {
+    .skew-box-inner h1 {
+      font-size: 1.85rem;
+    }
+    .skew-box-inner .lead {
+      font-size: 1.05rem !important;
+    }
+  }
   /* Phones: the tagline box spans the container and the heading fills its
      width on one line ("Community Info for Utah" is about 12em wide),
      up to 2rem */

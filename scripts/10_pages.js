@@ -1342,18 +1342,18 @@ function schoolsHtml(t) {
       list.map((x) => ({
         ...x,
         level: LEVELS[level] || (x.high === "PK" ? "Preschool" : "Other"),
-        // "PreK–5", "K–5", "9–12" (en dash, as HTML)
+        // "PreK-5", "K-5", "9-12" (hyphen, per AP)
         grades: [x.low, x.high]
           .filter((g, i, arr) => i === 0 || g !== arr[0])
           .map((g) => (g === "PK" ? "PreK" : esc(g)))
-          .join("&ndash;"),
-        // In sentences: "kindergarten–6th", "prekindergarten" (AP lowercase)
+          .join("-"),
+        // In sentences: "kindergarten-6th", "prekindergarten" (AP lowercase)
         gradesText: [x.low, x.high]
           .filter((g, i, arr) => i === 0 || g !== arr[0])
           .map((g) =>
             g === "PK" ? "prekindergarten" : g === "K" ? "kindergarten" : Number(g) ? ordinal(Number(g)) : esc(g),
           )
-          .join("&ndash;"),
+          .join("-"),
         kind: x.leaType === "District" ? x.lea : x.leaType || "Other",
       })),
     )
@@ -1374,8 +1374,8 @@ function schoolsHtml(t) {
     : higher.length
     ? `${listText(higher.map(nameLink))} ${higher.length > 1 ? "are" : "is"} located in ${placeWord(t)}.`
     : "";
-  // The town's grade range for the heading: "Kindergarten–5th Grade",
-  // "Prekindergarten–12th Grade"
+  // The town's grade range for the heading: "Kindergarten-5th Grade",
+  // "Prekindergarten-12th Grade"
   const lows = all.map((x) => x.low).filter(Boolean), highs = all.map((x) => x.high).filter(Boolean);
   const lowest = lows.sort((a, b) => gradeNum(a) - gradeNum(b))[0];
   const highest = highs.sort((a, b) => gradeNum(b) - gradeNum(a))[0];
@@ -1384,7 +1384,7 @@ function schoolsHtml(t) {
     ? ""
     : lowest === highest
       ? headWord(lowest)
-      : `${headWord(lowest).replace(/ Grade$/, "")}&ndash;${headWord(highest)}`;
+      : `${headWord(lowest).replace(/ Grade$/, "")}-${headWord(highest)}`;
   const out = { k12: "", higher: higherText
       ? `<p>${higherText}</p>` + (higherBig ? `\n    <ul class="col-list">\n      ${higher.map((h) => `<li>${nameLink(h)}</li>`).join("\n      ")}\n    </ul>` : "")
       : "", count: all.length, range };
@@ -1392,7 +1392,7 @@ function schoolsHtml(t) {
   const NOUNS = {
     Preschool: ["preschool", "preschools"], Elementary: ["elementary school", "elementary schools"],
     Middle: ["middle school", "middle schools"], High: ["high school", "high schools"],
-    "K-12": ["K&ndash;12 school", "K&ndash;12 schools"], Other: ["other school", "other schools"],
+    "K-12": ["K-12 school", "K-12 schools"], Other: ["other school", "other schools"],
   };
   const tally = (key) => {
     const m = new Map();
@@ -1494,7 +1494,7 @@ function schoolsHtml(t) {
       // in all ("The city of Beaver has three schools."). One school shares
       // the sentence: "Neola has one school, Neola School (K–5), which is in…"
       // Three or fewer schools: no count, just who runs them: "Escalante
-      // School (prekindergarten–6th) and Escalante High (7th–12th) are part
+      // School (prekindergarten-6th) and Escalante High (7th-12th) are part
       // of the Garfield County School District."
       if (all.length <= 3)
         out.k12 = `<p>${sentencesFor(all).join(" ")}</p>`;
@@ -1518,7 +1518,7 @@ function schoolsHtml(t) {
     const LEVEL_GROUPS = {
       Preschool: "Preschool and elementary", Elementary: "Preschool and elementary",
       // Middle, junior high and high schools share a paragraph
-      Middle: "Middle and high school", High: "Middle and high school", "K-12": "K&ndash;12", Other: "Other",
+      Middle: "Middle and high school", High: "Middle and high school", "K-12": "K-12", Other: "Other",
     };
     const byLevel = new Map();
     for (const x of all) {
@@ -1532,12 +1532,12 @@ function schoolsHtml(t) {
     const also = t.placeType === "city" || t.placeType === "town" ? `The ${t.placeType} also has` : "It also has";
     const opener = (i) => (i === 0 ? townHas : i === 1 ? also : "Additionally, it has");
     // With more than one paragraph, each gets an h3 for its levels:
-    // "Preschool and Elementary Schools", "Middle and High Schools", "K–12 Schools"
+    // "Preschool and Elementary Schools", "Middle and High Schools", "K-12 Schools"
     const heading = (list) => {
       const lv = new Set(list.map((x) => x.level));
       const one = list.length === 1;
       const sch = one ? "School" : "Schools";
-      // K–12 schools cover every grade, so they would read like elementary and high schools too
+      // K-12 schools cover every grade, so they would read like elementary and high schools too
       if (lv.has("K-12") || lv.has("Other")) return `Other ${sch}`;
       if (lv.has("Elementary") || lv.has("Preschool"))
         return lv.has("Preschool") && lv.has("Elementary") ? `Preschool and Elementary ${sch}` : lv.has("Preschool") ? (one ? "Preschool" : "Preschools") : `Elementary ${sch}`;
@@ -1549,7 +1549,7 @@ function schoolsHtml(t) {
         (multi ? `<h3 class="h4 mt-0 mb-2">${heading(list)}</h3>\n    ` : "") +
         (list.length === 1
           ? // "a K–12 school, Terra Academy," without repeating "(K–12)"
-            `<p>${opener(i)} ${listText(levelsOf(list))}, ${list[0].level === "K-12" && list[0].grades === "K&ndash;12" && !list[0].alt ? nameLink(list[0]) : item(list[0])}, ${which(list[0])}.</p>`
+            `<p>${opener(i)} ${listText(levelsOf(list))}, ${list[0].level === "K-12" && list[0].grades === "K-12" && !list[0].alt ? nameLink(list[0]) : item(list[0])}, ${which(list[0])}.</p>`
           : `<p>${opener(i)} ${listText(levelsOf(list))}. ${sentencesFor(list).join(" ")}</p>`),
       )
       .join("\n    ");
@@ -1884,7 +1884,7 @@ function servicesHtml(t) {
       "Schools",
       "schools",
       schoolAttend[t.name] === "Tabiona" || schoolAttend[t.name] === "Duchesne"
-        ? `<p>${/s$/.test(t.name) ? `Students from ${esc(t.name)} attend` : `${esc(t.name)}'s students attend`} ${schoolAttend[t.name] === "Duchesne" ? `<a href="https://des.dcsd.org/">Duchesne Elementary</a> (prekindergarten&ndash;6th) and <a href="https://dhs.dcsd.org/">Duchesne High</a> (7th&ndash;12th)` : `<a href="https://tab.dcsd.org/">Tabiona Elementary</a> (prekindergarten&ndash;6th) and <a href="https://tab.dcsd.org/">Tabiona High</a> (7th&ndash;12th)`}, as part of the <a href="${esc(dist.url.replace(/^http:/, "https:"))}">${esc(dist.name)}</a>.</p>`
+        ? `<p>${/s$/.test(t.name) ? `Students from ${esc(t.name)} attend` : `${esc(t.name)}'s students attend`} ${schoolAttend[t.name] === "Duchesne" ? `<a href="https://des.dcsd.org/">Duchesne Elementary</a> (prekindergarten-6th) and <a href="https://dhs.dcsd.org/">Duchesne High</a> (7th-12th)` : `<a href="https://tab.dcsd.org/">Tabiona Elementary</a> (prekindergarten-6th) and <a href="https://tab.dcsd.org/">Tabiona High</a> (7th-12th)`}, as part of the <a href="${esc(dist.url.replace(/^http:/, "https:"))}">${esc(dist.name)}</a>.</p>`
         : schoolAttend[t.name] === "Altamont"
         ? `<p>${/s$/.test(t.name) ? `Students from ${esc(t.name)} attend` : `${esc(t.name)}'s students attend`} <a href="https://aes.dcsd.org/">elementary</a> and <a href="https://ahs.dcsd.org/">high school</a> in <a href="${link("altamont.html")}">Altamont</a>, as part of the <a href="${esc(dist.url.replace(/^http:/, "https:"))}">${esc(dist.name)}</a>.</p>`
         : `<p>${esc(t.name)} is located in the <a href="${esc(dist.url.replace(/^http:/, "https:"))}">${esc(dist.name)}</a>.</p>`,

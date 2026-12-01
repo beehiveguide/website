@@ -36,7 +36,7 @@
       {
         "id": "schools",
         "title": "Schools",
-        "html": "<p><a href=\"https://aes.dcsd.org/\">Altamont Elementary School</a> serves kindergarten&ndash;6th grade. A new elementary school is being built to replace the current one. <a href=\"https://ahs.dcsd.org/\">Altamont High School</a> serves 7th&ndash;12th grade. It was rebuilt in 2012. The schools belong to the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
+        "html": "<p><a href=\"https://aes.dcsd.org/\">Altamont Elementary School</a> serves kindergarten-6th grade. A new elementary school is being built to replace the current one. <a href=\"https://ahs.dcsd.org/\">Altamont High School</a> serves 7th-12th grade. It was rebuilt in 2012. The schools belong to the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
       },
       {
         "id": "libraries",
@@ -90,7 +90,7 @@
       {
         "id": "schools",
         "title": "Schools",
-        "html": "<p>Kindergarten&ndash;12th grade students from Altonah attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>. The schools are part of the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
+        "html": "<p>Kindergarten-12th grade students from Altonah attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>. The schools are part of the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
       },
       {
         "id": "churches",
@@ -402,7 +402,7 @@
       {
         "id": "schools",
         "title": "Schools",
-        "html": "<p><a href=\"https://nes.dcsd.org/\">Neola Elementary School</a> serves students in kindergarten&ndash;5th grade from Neola and the surrounding area. After fifth grade, students attend school at <a href=\"https://rjhs.dcsd.org/\">Roosevelt Junior High</a> and <a href=\"https://uhs.dcsd.org/\">Union High</a> in <a href=\"roosevelt.html\">Roosevelt</a>. The schools are located in the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
+        "html": "<p><a href=\"https://nes.dcsd.org/\">Neola Elementary School</a> serves students in kindergarten-5th grade from Neola and the surrounding area. After fifth grade, students attend school at <a href=\"https://rjhs.dcsd.org/\">Roosevelt Junior High</a> and <a href=\"https://uhs.dcsd.org/\">Union High</a> in <a href=\"roosevelt.html\">Roosevelt</a>. The schools are located in the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
       },
       {
         "id": "churches",
@@ -474,7 +474,7 @@
       "<strong>Community history:</strong> <a href=\"https://www.riversimulator.org/Resources/History/UtahCounties/HistoryOfDuschesneCounty1996Barton.pdf\">A History of Duchesne County, by John D. Barton</a>",
       "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
     ],
-    "schools_html": "<p><a href=\"https://mes.dcsd.org/\">Myton Elementary</a> (kindergarten&ndash;5th) and <a href=\"https://cas.dcsd.org/\">Con Amore School</a> (special education, prekindergarten&ndash;12th) are part of the <a href=\"https://www.dcsd.org/\">Duchesne County School District</a>. After elementary school, students attend <a href=\"https://rjhs.dcsd.org/\">junior high</a> and <a href=\"https://uhs.dcsd.org/\">high school</a> in <a href=\"roosevelt.html\">Roosevelt</a>.</p>",
+    "schools_html": "<p><a href=\"https://mes.dcsd.org/\">Myton Elementary</a> (kindergarten-5th) and <a href=\"https://cas.dcsd.org/\">Con Amore School</a> (special education, prekindergarten-12th) are part of the <a href=\"https://www.dcsd.org/\">Duchesne County School District</a>. After elementary school, students attend <a href=\"https://rjhs.dcsd.org/\">junior high</a> and <a href=\"https://uhs.dcsd.org/\">high school</a> in <a href=\"roosevelt.html\">Roosevelt</a>.</p>",
     "add_sections": [
       {
         "id": "events",
@@ -507,7 +507,7 @@
         "id": "events"
       }
     ],
-    "schools_html": "<p><a href=\"https://ees.dcsd.org/\">East Elementary</a> (prekindergarten&ndash;5th), <a href=\"https://ces.dcsd.org/\">Centennial Elementary</a> (kindergarten&ndash;5th), <a href=\"https://kpes.dcsd.org/\">Kings Peak Elementary</a> (kindergarten&ndash;5th), <a href=\"https://rjhs.dcsd.org/\">Roosevelt Junior High</a> (6th&ndash;8th) and <a href=\"https://uhs.dcsd.org/\">Union High</a> (9th&ndash;12th) are part of the <a href=\"https://www.dcsd.org/\">Duchesne County School District</a>.</p>",
+    "schools_html": "<p><a href=\"https://ees.dcsd.org/\">East Elementary</a> (prekindergarten-5th), <a href=\"https://ces.dcsd.org/\">Centennial Elementary</a> (kindergarten-5th), <a href=\"https://kpes.dcsd.org/\">Kings Peak Elementary</a> (kindergarten-5th), <a href=\"https://rjhs.dcsd.org/\">Roosevelt Junior High</a> (6th-8th) and <a href=\"https://uhs.dcsd.org/\">Union High</a> (9th-12th) are part of the <a href=\"https://www.dcsd.org/\">Duchesne County School District</a>.</p>",
     "section_html": {
       "churches": "<p><a href=\"https://maps.churchofjesuschrist.org/search?q=Roosevelt%20utah\">The Church of Jesus Christ of Latter-day Saints</a> has five meetinghouses in Roosevelt, including three stake centers.</p>\n    <p><a href=\"https://www.facebook.com/sthelenscatholichurch/\">St. Helen Catholic Church</a> is in Roosevelt. <a href=\"https://apps.jw.org/ui/E/meeting-search.html#/?w=A8E94D17-4E6A-4E12-BCF3-50B27948F6F4\">Roosevelt Kingdom Hall</a> serves Jehovah&rsquo;s Witnesses.</p>\n    <p>Roosevelt is also home to <a href=\"https://www.facebook.com/people/Faith-Baptist-Church-of-Uintah-Basin/100064831836893/\">Faith Baptist Church</a>, <a href=\"https://rooseveltbaptist.churchtrac.com/\">Roosevelt Baptist Church</a> (Southern Baptist), <a href=\"https://rooseveltchristianassembly.org/\">Roosevelt Christian Assembly</a> (Assemblies of God) and <a href=\"https://www.facebook.com/casadelalfarero84066/\">Iglesia de Dios E.C. Casa del Alfarero</a> (Spanish-language Pentecostal).</p>",
       "hospitals": "<p><a href=\"https://ubh.org/\">Uintah Basin Healthcare</a> operates the hospital and clinic in Roosevelt.</p>",
@@ -648,7 +648,7 @@
         "id": "schools",
         "title": "Schools",
         "before": "churches",
-        "html": "<p>Tridell&rsquo;s students attend <a href=\"https://www.uintah.net/o/les\">Lapoint Elementary School</a> (kindergarten&ndash;5th), <a href=\"https://www.uintah.net/o/ums\">Uintah Middle School</a> (6th&ndash;8th) and <a href=\"https://www.uintah.net/o/uhs\">Uintah High School</a> (9th&ndash;12th) in Vernal. The schools are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+        "html": "<p>Tridell&rsquo;s students attend <a href=\"https://www.uintah.net/o/les\">Lapoint Elementary School</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/ums\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs\">Uintah High School</a> (9th-12th) in Vernal. The schools are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
       }
     ]
   },
@@ -673,7 +673,7 @@
         "html": "<p>Lapoint provides nearby recreation access to Mosby Mountain, <a href=\"https://www.fs.usda.gov/r04/ashley/recreation/paradise-park-campground\">Paradise Park Campground</a> and reservoir and <a href=\"https://www.fs.usda.gov/r04/ashley/recreation/whiterocks-campground\">Whiterocks Canyon</a>. Several high lakes in the <a href=\"https://wildlife.utah.gov/pdf/fishing/high-uintas-lakes-whiterocks.pdf\">Whiterocks River drainage</a> can be reached from Paradise Park. Beyond Lapoint, there&rsquo;s access to recreation in the mountains above Vernal, including Dry Fork Canyon, the <a href=\"https://www.fs.usda.gov/r04/ashley/recreation/epic-adventures/scenic-byways-and-backways\">Red Cloud Loop</a> and <a href=\"https://www.fs.usda.gov/r04/ashley/recreation/flaming-gorge-national-recreation-area-0\">Flaming Gorge National Recreation Area</a>.</p>"
       }
     ],
-    "schools_html": "<p><a href=\"https://www.uintah.net/o/les\">Lapoint Elementary School</a> (kindergarten&ndash;5th) is part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Lapoint&rsquo;s students attend <a href=\"https://www.uintah.net/o/ums\">Uintah Middle School</a> (6th&ndash;8th) and <a href=\"https://www.uintah.net/o/uhs\">Uintah High School</a> (9th&ndash;12th) in Vernal.</p>"
+    "schools_html": "<p><a href=\"https://www.uintah.net/o/les\">Lapoint Elementary School</a> (kindergarten-5th) is part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Lapoint&rsquo;s students attend <a href=\"https://www.uintah.net/o/ums\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs\">Uintah High School</a> (9th-12th) in Vernal.</p>"
   },
   "Leeton": {
     "add_sections": [
@@ -757,7 +757,7 @@
         "id": "schools",
         "title": "School",
         "before": "churches",
-        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten&ndash;8th) is located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
       }
     ]
   },
@@ -768,7 +768,7 @@
       "parks, cemeteries": "<p>The Fort Duchesne Cemetery is a tribal cemetery.</p>",
       "schools": {
         "title": "Schools",
-        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten&ndash;8th) is located between Fort Duchesne and Ballard. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. <a href=\"https://uintahriverwarriors.org\">Uintah River High</a> (9th&ndash;12th) is operated by the Ute Tribe.</p>"
+        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Fort Duchesne and Ballard. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. <a href=\"https://uintahriverwarriors.org\">Uintah River High</a> (9th-12th) is operated by the Ute Tribe.</p>"
       }
     },
     "add_sections": [
