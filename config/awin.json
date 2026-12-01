@@ -678,6 +678,70 @@
       "sizeKb": 11,
       "logo": true,
       "logoWidth": 220
+    },
+    {
+      "brand": "Nextrition Pet",
+      "name": "Brand 728x90",
+      "width": 728,
+      "height": 90,
+      "shape": "banner",
+      "href": "https://www.awin1.com/cread.php?s=3914403&v=113600&q=512934&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=3914403&v=113600&q=512934&r=3149357",
+      "alt": "Nextrition cold-pressed dog food",
+      "verified": true,
+      "sizeKb": 49
+    },
+    {
+      "brand": "Nextrition Pet",
+      "name": "Trial pack 728x90",
+      "width": 728,
+      "height": 90,
+      "shape": "banner",
+      "href": "https://www.awin1.com/cread.php?s=3915412&v=113600&q=512934&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=3915412&v=113600&q=512934&r=3149357",
+      "alt": "Nextrition cold-pressed dog food trial pack",
+      "verified": true,
+      "sizeKb": 49
+    },
+    {
+      "brand": "Nextrition Pet",
+      "name": "Brand 300x250",
+      "width": 300,
+      "height": 250,
+      "shape": "side",
+      "href": "https://www.awin1.com/cread.php?s=3914228&v=113600&q=512934&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=3914228&v=113600&q=512934&r=3149357",
+      "alt": "Nextrition cold-pressed dog food",
+      "verified": true,
+      "sizeKb": 52,
+      "bare": true
+    },
+    {
+      "brand": "Nextrition Pet",
+      "name": "Trial pack 300x250",
+      "width": 300,
+      "height": 250,
+      "shape": "side",
+      "href": "https://www.awin1.com/cread.php?s=3915214&v=113600&q=512934&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=3915214&v=113600&q=512934&r=3149357",
+      "alt": "Nextrition cold-pressed dog food trial pack",
+      "verified": true,
+      "sizeKb": 53,
+      "bare": true
+    },
+    {
+      "brand": "LAUNCH",
+      "name": "Logo 168x168",
+      "width": 168,
+      "height": 168,
+      "shape": "box",
+      "href": "https://www.awin1.com/cread.php?s=4822796&v=127725&q=608589&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4822796&v=127725&q=608589&r=3149357",
+      "alt": "LAUNCH logo",
+      "verified": true,
+      "sizeKb": 3,
+      "logo": true,
+      "logoWidth": 150
     }
   ],
   "text": [
@@ -777,6 +841,11 @@
       "title": "The Shutter Store",
       "blurb": "Custom-made plantation shutters.",
       "cta": "Shop shutters"
+    },
+    "LAUNCH": {
+      "title": "LAUNCH Scan Tools",
+      "blurb": "OBD2 scanners that read check engine light codes.",
+      "cta": "Shop scan tools"
     }
   },
   "brandTopics": {
@@ -852,6 +921,12 @@
       "general"
     ],
     "The Shutter Store": [
+      "general"
+    ],
+    "Nextrition Pet": [
+      "general"
+    ],
+    "LAUNCH": [
       "general"
     ]
   },

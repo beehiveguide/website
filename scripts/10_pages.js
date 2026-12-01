@@ -901,7 +901,7 @@ function metaTags(meta, title, root) {
   ];
   return tags.filter(Boolean).join("\n");
 }
-const SITE_DESCRIPTION = `Community info for Utah. View location, population, postal, phone, gardening and other community info for towns and cities across the state.`;
+const SITE_DESCRIPTION = `Living in, moving to and visiting Utah’s small towns and cities.`;
 
 function wrapPage(
   html,
