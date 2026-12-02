@@ -742,6 +742,72 @@
       "sizeKb": 3,
       "logo": true,
       "logoWidth": 150
+    },
+    {
+      "brand": "Monument Grills",
+      "name": "Autumn banner3",
+      "width": 728,
+      "height": 90,
+      "shape": "banner",
+      "href": "https://www.awin1.com/cread.php?s=4931694&v=127253&q=607152&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4931694&v=127253&q=607152&r=3149357",
+      "alt": "Monument Grills",
+      "verified": true,
+      "sizeKb": 64
+    },
+    {
+      "brand": "Monument Grills",
+      "name": "Autumn banner2",
+      "width": 300,
+      "height": 250,
+      "shape": "side",
+      "href": "https://www.awin1.com/cread.php?s=4931691&v=127253&q=607152&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4931691&v=127253&q=607152&r=3149357",
+      "alt": "Monument Grills",
+      "verified": true,
+      "sizeKb": 73,
+      "bare": true
+    },
+    {
+      "brand": "Monument Grills",
+      "name": "Autumn banner1",
+      "width": 160,
+      "height": 600,
+      "shape": "tall",
+      "href": "https://www.awin1.com/cread.php?s=4931690&v=127253&q=607152&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4931690&v=127253&q=607152&r=3149357",
+      "alt": "Monument Grills",
+      "verified": true,
+      "sizeKb": 81,
+      "bare": true
+    },
+    {
+      "brand": "Monument Grills",
+      "name": "Logo 168x56",
+      "width": 168,
+      "height": 56,
+      "shape": "box",
+      "href": "https://www.awin1.com/cread.php?s=4789003&v=127253&q=605967&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4789003&v=127253&q=605967&r=3149357",
+      "alt": "Monument Grills",
+      "verified": true,
+      "sizeKb": 4,
+      "logo": true,
+      "logoWidth": 150
+    },
+    {
+      "brand": "True Leaf Market",
+      "name": "True Leaf Market logo",
+      "width": 168,
+      "height": 103,
+      "shape": "box",
+      "href": "https://www.awin1.com/cread.php?s=4687472&v=124042&q=596715&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4687472&v=124042&q=596715&r=3149357",
+      "alt": "True Leaf Market",
+      "verified": true,
+      "sizeKb": 22,
+      "logo": true,
+      "logoWidth": 150
     }
   ],
   "text": [
@@ -846,6 +912,16 @@
       "title": "LAUNCH Automotive Diagnostic Tools",
       "blurb": "Professional scan tools and vehicle maintenance equipment.",
       "cta": "Shop diagnostic tools"
+    },
+    "Monument Grills": {
+      "title": "Monument Grills",
+      "blurb": "Grills for backyard cooking.",
+      "cta": "Shop grills"
+    },
+    "True Leaf Market": {
+      "title": "True Leaf Market",
+      "blurb": "Garden seeds for home growers.",
+      "cta": "Shop seeds"
     }
   },
   "brandTopics": {
@@ -927,6 +1003,12 @@
       "general"
     ],
     "LAUNCH": [
+      "general"
+    ],
+    "Monument Grills": [
+      "general"
+    ],
+    "True Leaf Market": [
       "general"
     ]
   },
