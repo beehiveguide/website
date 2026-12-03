@@ -803,7 +803,7 @@
         "id": "schools",
         "title": "Schools",
         "before": "churches",
-        "html": "<p><a href=\"https://www.uintah.net/o/nes/\">Naples Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/des/\">Davis Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/vms/\">Vernal Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th) are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+        "html": "<p>Naples students attend <a href=\"https://www.uintah.net/o/nes/\">Naples Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/des/\">Davis Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/vms/\">Vernal Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th). The schools are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
       }
     ],
     "section_html": {
@@ -812,7 +812,8 @@
       "government": {
         "title": "City Government and Services",
         "html": "<p>Naples has a <a href=\"https://www.naplescityut.gov/\">city government</a>. Culinary water comes from the <a href=\"https://www.ashleywatersewerut.gov/\">Ashley Valley Water &amp; Sewer Improvement District</a>.</p>"
-      }
+      },
+      "churches": "<p>A Church of Jesus Christ of Latter-day Saints <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5035694-01-01\">meetinghouse</a> is located in Naples.</p>"
     }
   },
   "Vernal": {
