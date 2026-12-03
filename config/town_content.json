@@ -629,7 +629,7 @@
         "id": "schools",
         "title": "School",
         "before": "churches",
-        "html": "<p>Randlett students attend <a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area students attend high school at <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
+        "html": "<p>Randlett students attend <a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area high school students attend <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
       }
     ]
   },
@@ -725,7 +725,7 @@
         "id": "schools",
         "title": "School",
         "before": "cemetery",
-        "html": "<p>Gusher students attend <a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area students attend high school at <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
+        "html": "<p>Gusher students attend <a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area high school students attend <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
       }
     ]
   },
@@ -740,7 +740,7 @@
         "id": "schools",
         "title": "School",
         "before": "churches",
-        "html": "<p>Leota students attend <a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area students attend high school at <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
+        "html": "<p>Leota students attend <a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area high school students attend <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
       }
     ]
   },
@@ -764,7 +764,7 @@
         "id": "schools",
         "title": "School",
         "before": "churches",
-        "html": "<p>Independence students attend <a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area students attend high school at <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
+        "html": "<p>Independence students attend <a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area high school students attend <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
       }
     ]
   },
@@ -793,7 +793,7 @@
         "id": "schools",
         "title": "School",
         "before": "churches",
-        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area students attend high school at <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
+        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area high school students attend <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt.</p>"
       }
     ]
   },
@@ -810,7 +810,7 @@
       },
       "schools": {
         "title": "Schools",
-        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Fort Duchesne and Ballard. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area students attend high school at <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt. <a href=\"https://uintahriverwarriors.org\">Uintah River High</a> (9th-12th) is operated by the Ute Tribe.</p>"
+        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Fort Duchesne and Ballard. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area high school students attend <a href=\"https://uhs.dcsd.org/\">Union</a> in Roosevelt. <a href=\"https://uintahriverwarriors.org\">Uintah River High</a> (9th-12th) is operated by the Ute Tribe.</p>"
       },
       "police, fire": "<p>The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> also has jurisdiction over crimes by non-Native people.</p>\n    <p>The <a href=\"https://www.facebook.com/BIAUOAFireMgt/\">Bureau of Indian Affairs Uintah and Ouray Wildland Fire Management Program</a> is based in Fort Duchesne.</p>"
     },
