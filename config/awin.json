@@ -808,6 +808,44 @@
       "sizeKb": 22,
       "logo": true,
       "logoWidth": 150
+    },
+    {
+      "brand": "EarthKind",
+      "name": "Leaderboard 728x90",
+      "width": 728,
+      "height": 90,
+      "shape": "banner",
+      "href": "https://www.awin1.com/cread.php?s=4988113&v=131198&q=622956&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4988113&v=131198&q=622956&r=3149357",
+      "alt": "EarthKind",
+      "verified": true,
+      "sizeKb": 33
+    },
+    {
+      "brand": "EarthKind",
+      "name": "Rectangle 300x250",
+      "width": 300,
+      "height": 250,
+      "shape": "side",
+      "href": "https://www.awin1.com/cread.php?s=4988110&v=131198&q=622956&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4988110&v=131198&q=622956&r=3149357",
+      "alt": "EarthKind",
+      "verified": true,
+      "sizeKb": 37,
+      "bare": true
+    },
+    {
+      "brand": "EarthKind",
+      "name": "Skyscraper 160x600",
+      "width": 160,
+      "height": 600,
+      "shape": "tall",
+      "href": "https://www.awin1.com/cread.php?s=4988102&v=131198&q=622956&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4988102&v=131198&q=622956&r=3149357",
+      "alt": "EarthKind",
+      "verified": true,
+      "sizeKb": 41,
+      "bare": true
     }
   ],
   "text": [
@@ -1010,10 +1048,15 @@
     ],
     "True Leaf Market": [
       "general"
+    ],
+    "EarthKind": [
+      "general"
     ]
   },
   "disabledBrands": [],
   "brandWeights": {
-    "Nature's Generator": 2
+    "Nature's Generator": 2,
+    "EarthKind": 3,
+    "Nextrition Pet": 3
   }
 }
