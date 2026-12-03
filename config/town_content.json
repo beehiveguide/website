@@ -840,7 +840,8 @@
   },
   "Jensen": {
     "section_html": {
-      "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Jensen Fire Department</a> provides fire protection.</p>"
+      "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Jensen Fire Department</a> provides fire protection.</p>",
+      "churches": "<p>The community is home to the <a href=\"https://maps.churchofjesuschrist.org/wards/12203\">Jensen Ward</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/2047209\">Split Mountain Ward</a>, which are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500267\">Vernal Utah Uintah Stake</a>.</p>"
     }
   },
   "Dutch John": {
