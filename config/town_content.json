@@ -783,26 +783,35 @@
     "add_sections": [
       {
         "id": "schools",
-        "title": "School",
+        "title": "Schools",
         "before": "churches",
-        "html": "<p><a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten&ndash;5th) is part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+        "html": "<p><a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/aes/\">Ashley Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/ums/\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th) are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
       }
     ],
     "section_html": {
-      "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Vernal-Uintah County Fire Department</a> has a substation in Maeser.</p>"
+      "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Vernal-Uintah County Fire Department</a> has a substation in Maeser.</p>",
+      "government": {
+        "title": "Water Service",
+        "html": "<p>Culinary water comes from the <a href=\"https://www.maeserwater.gov/\">Maeser Water Improvement District</a>.</p>"
+      }
     }
   },
   "Naples": {
     "add_sections": [
       {
         "id": "schools",
-        "title": "School",
+        "title": "Schools",
         "before": "churches",
-        "html": "<p><a href=\"https://www.uintah.net/o/nes/\">Naples Elementary</a> (kindergarten&ndash;5th) is part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+        "html": "<p><a href=\"https://www.uintah.net/o/nes/\">Naples Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/des/\">Davis Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/vms/\">Vernal Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th) are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
       }
     ],
     "section_html": {
-      "police, fire": "<p>The <a href=\"https://naplescityut.gov/departments/police-department/\">Naples Police Department</a> serves the city. The <a href=\"https://www.uintahfire.com/departments.php\">Naples Fire Department</a> provides fire protection.</p>"
+      "police, fire": "<p>The <a href=\"https://naplescityut.gov/departments/police-department/\">Naples Police Department</a> serves the city. The <a href=\"https://www.uintahfire.com/departments.php\">Naples Fire Department</a> provides fire protection.</p>",
+      "parks, cemeteries": "<p>The <a href=\"https://naplescityut.gov/naples-park/\">Naples City Park</a> is located in the community.</p>",
+      "government": {
+        "title": "City Government and Services",
+        "html": "<p>Naples has a <a href=\"https://www.naplescityut.gov/\">city government</a>. Culinary water comes from the <a href=\"https://www.ashleywatersewerut.gov/\">Ashley Valley Water &amp; Sewer Improvement District</a>.</p>"
+      }
     }
   },
   "Vernal": {
@@ -842,11 +851,29 @@
     "section_html": {
       "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Jensen Fire Department</a> provides fire protection.</p>",
       "churches": "<p>The community is home to the <a href=\"https://maps.churchofjesuschrist.org/wards/12203\">Jensen Ward</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/2047209\">Split Mountain Ward</a>, which are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500267\">Vernal Utah Uintah Stake</a>.</p>"
-    }
+    },
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "before": "churches",
+        "html": "<p>Jensen students attend <a href=\"https://www.uintah.net/o/des/\">Davis Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/vms/\">Vernal Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th) in <a href=\"vernal.html\">Vernal</a>. The schools are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+      }
+    ]
   },
   "Dutch John": {
     "section_html": {
       "police, fire": "<p>The <a href=\"https://www.daggettcounty.gov/25/Sheriff\">Daggett County Sheriff's Office</a> serves the town. The <a href=\"https://www.daggettcounty.gov/101/Dutch-John-Fire-Dept\">Dutch John Volunteer Fire Department</a> provides fire protection.</p>"
     }
+  },
+  "Dry Fork": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "before": "churches",
+        "html": "<p><a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/ums/\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th) are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+      }
+    ]
   }
 }
