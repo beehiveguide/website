@@ -1341,7 +1341,8 @@ function schoolsHtml(t) {
     .flatMap(([level, list]) =>
       list.map((x) => ({
         ...x,
-        level: LEVELS[level] || (x.high === "PK" ? "Preschool" : "Other"),
+        // town_content.json "school_levels": {"School Name": "Other"} files a school under another level
+        level: ((byTown(townContent, t) || {}).school_levels || {})[x.name] || LEVELS[level] || (x.high === "PK" ? "Preschool" : "Other"),
         // "PreK-5", "K-5", "9-12" (hyphen, per AP)
         grades: [x.low, x.high]
           .filter((g, i, arr) => i === 0 || g !== arr[0])
@@ -1544,13 +1545,18 @@ function schoolsHtml(t) {
       return lv.has("Middle") && lv.has("High") ? `Middle and High ${sch}` : lv.has("Middle") ? `Middle ${sch}` : `High ${sch}`;
     };
     const multi = byLevel.size > 1;
+    // town_content.json "no_school_tally": true drops the count sentences ("Vernal has a preschool and five elementary schools.")
+    const noTally = !!(byTown(townContent, t) || {}).no_school_tally;
     out.k12 = [...byLevel]
       .map(([, list], i) =>
         (multi ? `<h3 class="h4 mt-0 mb-2">${heading(list)}</h3>\n    ` : "") +
         (list.length === 1
-          ? // "a K–12 school, Terra Academy," without repeating "(K–12)"
+          ? noTally
+            ? // No count: "Terra Academy is a charter school."
+              `<p>${list[0].level === "K-12" && list[0].grades === "K-12" && !list[0].alt ? nameLink(list[0]) : item(list[0])} ${which(list[0]).replace(/^which /, "")}.</p>`
+            : // "a K–12 school, Terra Academy," without repeating "(K–12)"
             `<p>${opener(i)} ${listText(levelsOf(list))}, ${list[0].level === "K-12" && list[0].grades === "K-12" && !list[0].alt ? nameLink(list[0]) : item(list[0])}, ${which(list[0])}.</p>`
-          : `<p>${opener(i)} ${listText(levelsOf(list))}. ${sentencesFor(list).join(" ")}</p>`),
+          : `<p>${noTally ? "" : `${opener(i)} ${listText(levelsOf(list))}. `}${sentencesFor(list).join(" ")}</p>`),
       )
       .join("\n    ");
     return out;

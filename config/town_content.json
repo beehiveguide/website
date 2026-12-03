@@ -604,7 +604,7 @@
       "churches": "<p>The <a href=\"https://www.stelizabethsut.org/\">Church of the Holy Spirit</a> (Episcopal) is located in Randlett. Latter-day Saints in the community meet as part of the <a href=\"https://maps.churchofjesuschrist.org/wards/10154\">Ballard Ward</a>, in the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake</a>.</p>",
       "parks, cemeteries": {
         "title": "Cemeteries",
-        "html": "<p>The Randlett Cemetery is a tribal cemetery. The nearby Avalon Cemetery also serves the community.</p>"
+        "html": "<p>The Randlett Cemetery is a tribal cemetery. The nearby <a href=\"https://www.uintah.gov/168/Cemetery\">Avalon Cemetery</a> also serves the community.</p>"
       }
     },
     "add_sections": [
@@ -702,6 +702,12 @@
   "Gusher": {
     "add_sections": [
       {
+        "id": "cemetery",
+        "title": "Cemetery",
+        "before": "churches",
+        "html": "<p>The <a href=\"https://www.uintah.gov/168/Cemetery\">Gusher Cemetery</a> is one of the cemeteries Uintah County maintains.</p>"
+      },
+      {
         "id": "churches",
         "title": "Churches",
         "html": "<p>Latter-day Saints in the community are split between the <a href=\"https://maps.churchofjesuschrist.org/wards/176753\">Uinta River Ward</a> on the north side of Highway 40 and the <a href=\"https://maps.churchofjesuschrist.org/wards/10154\">Ballard Ward</a> on the south side. Both wards are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake</a>.</p>"
@@ -765,13 +771,23 @@
     "section_html": {
       "churches": "<p><a href=\"https://dioslc.org/parishfinder\">Saint Kateri Tekakwitha Catholic Mission</a> and <a href=\"https://www.facebook.com/p/Community-Pentecostal-Church-100069079820419/\">Community Pentecostal Church</a> are located in Fort Duchesne.</p>\n<p>Latter-day Saints in the community are split between the <a href=\"https://maps.churchofjesuschrist.org/wards/10154\">Ballard Ward</a> on the south side of Highway 40 and the <a href=\"https://maps.churchofjesuschrist.org/wards/96474\">Ballard North Ward</a> on the north side. Both wards are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake</a>.</p>",
       "libraries": "<p>The <a href=\"https://library.utah.gov/directory/listing/ute-indian-tribe/\">Ute Indian Tribe Library</a> is located in the community.</p>",
-      "parks, cemeteries": "<p>The Fort Duchesne Cemetery is a tribal cemetery.</p>",
+      "parks, cemeteries": {
+        "title": "Parks and Cemetery",
+        "html": "<p>Fort Duchesne has a <a href=\"https://indian.utah.gov/venue/fourt-duchesne-gym-2\">gym</a> and a park with ball diamonds and a skate park. <a href=\"https://www.utetriberecreation.com/\">Ute Tribe Recreation</a> provides youth and adult recreation programs and events.</p>\n    <p>The Fort Duchesne Cemetery is a tribal cemetery.</p>\n    <p>The <a href=\"https://www.ksl.com/article/27017880/new-memorial-dedicated-by-the-ute-indian-tribe\">Ute Indian Tribe Veterans Memorial</a>, south of U.S. 40 on the site of the former Bottle Hollow Resort, honors Ute veterans.</p>"
+      },
       "schools": {
         "title": "Schools",
         "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Fort Duchesne and Ballard. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. <a href=\"https://uintahriverwarriors.org\">Uintah River High</a> (9th-12th) is operated by the Ute Tribe.</p>"
-      }
+      },
+      "police, fire": "<p>The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> also has jurisdiction over crimes by non-Native people.</p>\n    <p>The Bureau of Indian Affairs Uintah and Ouray Agency, based in Fort Duchesne, has a <a href=\"https://www.facebook.com/BIAUOAFireMgt/\">Fire Management</a> section.</p>"
     },
     "add_sections": [
+      {
+        "id": "community-center",
+        "title": "Community Center",
+        "before": "parks, cemeteries",
+        "html": "<p>A community center serves the area.</p>"
+      },
       {
         "id": "events",
         "title": "Events",
@@ -818,7 +834,16 @@
   },
   "Vernal": {
     "section_html": {
-      "police, fire": "<p>The <a href=\"https://www.vernal.gov/179/Police/\">Vernal Police Department</a> serves the city. The <a href=\"https://www.uintahfire.com/departments.php\">Vernal-Uintah County Fire Department</a> provides fire protection.</p>"
+      "police, fire": "<p>The <a href=\"https://www.vernal.gov/179/Police/\">Vernal Police Department</a> serves the city. The <a href=\"https://www.uintahfire.com/departments.php\">Vernal-Uintah County Fire Department</a> provides fire protection.</p>",
+      "churches": "<p><a href=\"https://maps.churchofjesuschrist.org/search?q=Vernal%20utah\">The Church of Jesus Christ of Latter-day Saints</a> has nine meetinghouses in Vernal. The <a href=\"https://www.churchofjesuschrist.org/temples/details/vernal-utah-temple\">Vernal Utah Temple</a> is also located in the city.</p>\n    <p><a href=\"https://stjamesvernal.wixsite.com/stjp\">St. James the Greater Catholic Church</a> is in Vernal. <a href=\"https://hub.jw.org/meetings/en?q=%7B%22meetingType%22:%22meetings%22,%22location%22:%22Vernal,%20UT%2084078,%20USA%22%7D\">Vernal Kingdom Hall</a> serves Jehovah&rsquo;s Witnesses.</p>\n    <p>Vernal is also home to <a href=\"https://www.gracechurchvernal.org\">Grace Baptist Church</a>, <a href=\"http://www.vernalucc.com\">Kingsbury Community Church</a> (United Church of Christ), <a href=\"https://www.episcopalassetmap.org/dioceses/diocese-utah/list/st-pauls-episcopal-church-0\">St. Paul&rsquo;s Episcopal Church</a>, <a href=\"https://www.facebook.com/OSLCV/\">Our Saviour Lutheran Church</a>, <a href=\"https://www.facebook.com/vernalchristianchurch/\">Vernal Christian Church</a>, <a href=\"https://www.facebook.com/people/World-Vision-Assembly-of-God/100068738534932/\">World Vision Assembly of God</a> and Church of the Nazarene.</p>",
+      "parks, cemeteries": {
+        "title": "Parks and Cemeteries",
+        "html": "<p>Parks in Vernal include <a href=\"https://recreation.uintah.gov/parks\">Ashley Valley Community Park</a>, <a href=\"https://recreation.uintah.gov/parks\">Independence Park</a>, <a href=\"https://recreation.uintah.gov/parks\">Uintah All Wheels Park</a>, <a href=\"https://www.vernal.gov/182/Public-Space-Parks\">Freestone Legacy Walking Park</a> and Fairgrounds Park. The <a href=\"https://recreation.uintah.gov/parks\">KOA Soccer Fields</a> are also in the city.</p>\n    <p>The <a href=\"https://recreation.uintah.gov/rec-center\">Uintah Recreation Center</a> has a pool, climbing wall, indoor track and weight room. <a href=\"https://www.dinalandgolf.com/\">Dinaland Golf Course</a> is an 18-hole public course.</p>\n    <p><a href=\"https://www.uintah.gov/168/Cemetery\">Vernal Memorial Park Cemetery</a> (1896), just south of the city, is one of 11 cemeteries Uintah County maintains. <a href=\"https://www.uintah.gov/168/Cemetery\">Rock Point Cemetery</a> (1878) is nearby.</p>"
+      }
+    },
+    "no_school_tally": true,
+    "school_levels": {
+      "Uintah Basin Christian Academy": "K-12"
     }
   },
   "Manila": {
@@ -880,7 +905,13 @@
         "before": "churches",
         "html": "<p>Dry Fork students attend <a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/ums/\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th). The schools are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
       }
-    ]
+    ],
+    "section_html": {
+      "parks, cemeteries": {
+        "title": "Park and Cemetery",
+        "html": "<p><a href=\"https://recreation.uintah.gov/parks\">Remember the Maine Park</a>, which honors the servicemen of the USS Maine, is in Dry Fork. The <a href=\"https://www.uintah.gov/168/Cemetery\">Dry Fork Cemetery</a> dates to 1881.</p>"
+      }
+    }
   },
   "Bonanza": {
     "add_sections": [

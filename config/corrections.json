@@ -99,9 +99,21 @@
     },
     {
       "cemetery": "Hayden Cemetery",
-      "city": "\u00a0\u00a0",
+      "city": "  ",
       "town": "Hayden",
       "note": "UGRC lists no city for it; its directions say about 1 mile south of Hayden townsite."
+    },
+    {
+      "cemetery": "Dry Fork Cemetery",
+      "city": "Vernal",
+      "town": "Dry Fork",
+      "note": "UGRC files it under Vernal, but it is outside the city, at Dry Fork."
+    },
+    {
+      "cemetery": "Maesar Fairview Cemetery",
+      "city": "Vernal",
+      "town": "Maeser",
+      "note": "UGRC files it under Vernal, but it is outside the city, at Maeser."
     }
   ],
   "parks_to_cemeteries": [
@@ -117,6 +129,44 @@
       "cemetery": "Avalon Cemetery",
       "town": "Randlett",
       "note": "Not in town; wording says nearby."
+    },
+    {
+      "cemetery": "Rock Point Cemetery",
+      "town": "Vernal",
+      "note": "About 4 km outside the city boundary."
+    },
+    {
+      "cemetery": "Vernal Memorial Park Cemetery",
+      "town": "Vernal",
+      "note": "About 1 km outside the city boundary."
     }
-  ]
+  ],
+  "parks_outside_town": [
+    {
+      "objectid": 395,
+      "town": "Vernal",
+      "note": "Sports Park, 31 acres at 40.4653, -109.5668; about 0.6 km outside the city boundary."
+    }
+  ],
+  "cemetery_duplicates": [
+    {
+      "cemetery": "Fairview Cemetery",
+      "city": "Vernal",
+      "note": "Left out: Maeser Fairview Cemetery (listed on Maeser's page) is the county's Fairview cemetery; Uintah County's list of 11 cemeteries has no separate Fairview."
+    }
+  ],
+  "cemetery_links": {
+    "_note": "Uintah County runs these 11 cemeteries; they link to its cemetery page.",
+    "Vernal Memorial Park Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Maesar Fairview Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Rock Point Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Jensen Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Dry Fork Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Lapoint Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Tridell Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Gusher Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Leota Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Avalon Cemetery": "https://www.uintah.gov/168/Cemetery",
+    "Hayden Cemetery": "https://www.uintah.gov/168/Cemetery"
+  }
 }

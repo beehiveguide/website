@@ -88,6 +88,8 @@ for (const f of readGeoJson("UtahParksLocal")) {
   // A UGRC park that is really a cemetery moves to cemeteries (corrections.json "parks_to_cemeteries")
   const pc = ((require("./lib/paths").readJson(require("./lib/paths").config("corrections.json"))).parks_to_cemeteries || []).find((x) => x.park === name && x.town.toLowerCase() === String(p.CITY).toLowerCase());
   if (pc) continue; // the cemetery layer already lists it
+  // A park the city boundary leaves out (corrections.json "parks_outside_town", by UGRC OBJECTID)
+  if (((require("./lib/paths").readJson(require("./lib/paths").config("corrections.json"))).parks_outside_town || []).some((x) => x.objectid === p.OBJECTID && x.town.toLowerCase() === String(p.CITY).toLowerCase())) continue;
   const notes = [];
   if (p.TYPE && p.TYPE !== "Park") notes.push(p.TYPE);
   add("parks", p.CITY, f.geometry, {
@@ -108,17 +110,20 @@ for (const f of readGeoJson("Cemeteries")) {
   // Link to its location on Google Maps
   const [lng, lat] = f.geometry ? f.geometry.coordinates : [];
   const url = lat && lng ? `https://www.google.com/maps?q=${lat.toFixed(6)},${lng.toFixed(6)}` : "";
+  // A record that duplicates another cemetery is left out (corrections.json "cemetery_duplicates")
+  if (((require("./lib/paths").readJson(require("./lib/paths").config("corrections.json"))).cemetery_duplicates || []).some((x) => x.cemetery === p.Cemetery.trim() && x.city === p.City)) continue;
   // A cemetery UGRC files under another city can be moved to its own community (corrections.json "cemetery_towns")
   const move = (require("./lib/paths").readJson(require("./lib/paths").config("corrections.json")).cemetery_towns || []).find((x) => x.cemetery === p.Cemetery.trim() && x.city === p.City);
   add("cemeteries", move ? move.town : p.City, f.geometry, {
-    name: p.Cemetery.trim().replace(/\s+-\s+[^-]+$/, ""), note: "", url, year: fix ? fix.year : year ? year[0] : "",
+    name: p.Cemetery.trim().replace(/\s+-\s+[^-]+$/, "").replace(/^Maesar /, "Maeser "), note: "", url, year: fix ? fix.year : year ? year[0] : "",
     nearby: (((require("./lib/paths").readJson(require("./lib/paths").config("corrections.json"))).cemetery_nearby || []).some((x) => x.cemetery === p.Cemetery.trim() && x.town.toLowerCase() === String(move ? move.town : p.City).toLowerCase())) || undefined,
-    link: (((require("./lib/paths").readJson(require("./lib/paths").config("corrections.json"))).parks_to_cemeteries || []).find((x) => x.park === p.Cemetery.trim() && x.town.toLowerCase() === String(p.City).toLowerCase()) || {}).url || undefined,
+    link: (((require("./lib/paths").readJson(require("./lib/paths").config("corrections.json"))).parks_to_cemeteries || []).find((x) => x.park === p.Cemetery.trim() && x.town.toLowerCase() === String(p.City).toLowerCase()) || {}).url || undefined || ((require("./lib/paths").readJson(require("./lib/paths").config("corrections.json"))).cemetery_links || {})[p.Cemetery.trim()] || undefined,
   });
   // Also listed as "nearby" on another community's page (corrections.json "cemetery_towns" "also_nearby")
   if (move && move.also_nearby)
     add("cemeteries", move.also_nearby, f.geometry, {
       name: p.Cemetery.trim().replace(/\s+-\s+[^-]+$/, ""), note: "", url, year: fix ? fix.year : year ? year[0] : "", nearby: true,
+      link: ((require("./lib/paths").readJson(require("./lib/paths").config("corrections.json"))).cemetery_links || {})[p.Cemetery.trim()] || undefined,
     });
 }
 

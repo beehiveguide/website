@@ -17464,7 +17464,17 @@
     "soil": null,
     "postOfficeUrl": "",
     "schools": null,
-    "places": null,
+    "places": {
+      "cemeteries": [
+        {
+          "name": "Dry Fork Cemetery",
+          "note": "",
+          "url": "https://www.google.com/maps?q=40.559594,-109.655563",
+          "year": "1881",
+          "link": "https://www.uintah.gov/168/Cemetery"
+        }
+      ]
+    },
     "services": {
       "law": [
         {
@@ -29604,7 +29614,8 @@
           "name": "Hayden Cemetery",
           "note": "",
           "url": "https://www.google.com/maps?q=40.405691,-109.972782",
-          "year": "1905"
+          "year": "1905",
+          "link": "https://www.uintah.gov/168/Cemetery"
         }
       ]
     },
@@ -36485,7 +36496,8 @@
           "name": "Jensen Cemetery",
           "note": "",
           "url": "https://www.google.com/maps?q=40.380902,-109.355019",
-          "year": "1885"
+          "year": "1885",
+          "link": "https://www.uintah.gov/168/Cemetery"
         }
       ]
     },
@@ -40335,7 +40347,8 @@
           "name": "Lapoint Cemetery",
           "note": "",
           "url": "https://www.google.com/maps?q=40.407980,-109.780429",
-          "year": "1918"
+          "year": "1918",
+          "link": "https://www.uintah.gov/168/Cemetery"
         }
       ]
     },
@@ -43202,7 +43215,8 @@
           "name": "Leota Cemetery",
           "note": "",
           "url": "https://www.google.com/maps?q=40.192925,-109.640198",
-          "year": "1926"
+          "year": "1926",
+          "link": "https://www.uintah.gov/168/Cemetery"
         }
       ]
     },
@@ -46012,6 +46026,15 @@
           "noteUrl": "https://www.google.com/maps/search/The+Church+of+Jesus+Christ+of+Latter-day+Saints+VERNAL/@40.452835,-109.567490,17z",
           "url": "",
           "faith": "christian"
+        }
+      ],
+      "cemeteries": [
+        {
+          "name": "Maeser Fairview Cemetery",
+          "note": "",
+          "url": "https://www.google.com/maps?q=40.472841,-109.595956",
+          "year": "1888",
+          "link": "https://www.uintah.gov/168/Cemetery"
         }
       ]
     },
@@ -69491,14 +69514,16 @@
           "note": "",
           "url": "https://www.google.com/maps?q=40.236731,-109.802831",
           "year": "1924",
-          "nearby": true
+          "nearby": true,
+          "link": "https://www.uintah.gov/168/Cemetery"
         },
         {
           "name": "Leota Cemetery",
           "note": "",
           "url": "https://www.google.com/maps?q=40.192925,-109.640198",
           "year": "1926",
-          "nearby": true
+          "nearby": true,
+          "link": "https://www.uintah.gov/168/Cemetery"
         }
       ]
     },
@@ -94010,7 +94035,8 @@
           "name": "Tridell Cemetery",
           "note": "",
           "url": "https://www.google.com/maps?q=40.434959,-109.842629",
-          "year": ""
+          "year": "",
+          "link": "https://www.uintah.gov/168/Cemetery"
         }
       ]
     },
@@ -95140,8 +95166,8 @@
           "url": "https://www.ubtech.edu"
         },
         {
-          "name": "Utah State University Vernal Campus",
-          "url": "https://www.usu.edu/"
+          "name": "Utah State University Uintah Basin Campus",
+          "url": "https://statewide.usu.edu/uintahbasin/"
         }
       ]
     },
@@ -95392,44 +95418,24 @@
           "note": "",
           "url": "",
           "generic": true
-        },
-        {
-          "name": "Sports Park",
-          "note": "",
-          "url": "",
-          "generic": true
         }
       ],
       "cemeteries": [
         {
-          "name": "Dry Fork Cemetery",
-          "note": "",
-          "url": "https://www.google.com/maps?q=40.559594,-109.655563",
-          "year": "1881"
-        },
-        {
-          "name": "Fairview Cemetery",
-          "note": "",
-          "url": "https://www.google.com/maps?q=40.450804,-109.594277",
-          "year": ""
-        },
-        {
-          "name": "Maesar Fairview Cemetery",
-          "note": "",
-          "url": "https://www.google.com/maps?q=40.472841,-109.595956",
-          "year": "1888"
-        },
-        {
           "name": "Rock Point Cemetery",
           "note": "",
           "url": "https://www.google.com/maps?q=40.494591,-109.572998",
-          "year": "1878"
+          "year": "1878",
+          "nearby": true,
+          "link": "https://www.uintah.gov/168/Cemetery"
         },
         {
           "name": "Vernal Memorial Park Cemetery",
           "note": "",
           "url": "https://www.google.com/maps?q=40.430664,-109.522114",
-          "year": "1896"
+          "year": "1896",
+          "nearby": true,
+          "link": "https://www.uintah.gov/168/Cemetery"
         }
       ],
       "libraries": [
