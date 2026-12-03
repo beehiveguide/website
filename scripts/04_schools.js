@@ -36,7 +36,7 @@ for (const feature of features) {
   if (!entry) continue;
   const level = p.SchoolLevel || "NONE";
   (entry.schools[level] = entry.schools[level] || []).push({
-    name: p.SchoolName.trim(),
+    name: (schoolUrls._names || {})[p.SchoolName.trim()] || p.SchoolName.trim(),
     low: p.GradeLow || "",
     high: p.GradeHigh || "",
     url: (schoolUrls._override || {})[p.SchoolName.trim()] || fixUrl(p.Website) || schoolUrls[p.SchoolName.trim()] || "",

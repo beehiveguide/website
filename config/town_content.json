@@ -654,7 +654,10 @@
   },
   "Lapoint": {
     "section_html": {
-      "churches": "<p>A <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5153328-01-01\">Latter-day Saint meetinghouse</a> hosts the <a href=\"https://maps.churchofjesuschrist.org/wards/12335\">Lapoint</a> and <a href=\"https://maps.churchofjesuschrist.org/wards/176753\">Uinta River</a> wards of the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake</a>.</p>"
+      "churches": {
+        "title": "Churches",
+        "html": "<p>A <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5153328-01-01\">Latter-day Saint meetinghouse</a> hosts the <a href=\"https://maps.churchofjesuschrist.org/wards/12335\">Lapoint</a> and <a href=\"https://maps.churchofjesuschrist.org/wards/176753\">Uinta River</a> wards of the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake</a>.</p>"
+      }
     },
     "add_sections": [
       {
@@ -705,7 +708,7 @@
         "id": "cemetery",
         "title": "Cemetery",
         "before": "churches",
-        "html": "<p>The <a href=\"https://www.uintah.gov/168/Cemetery\">Gusher Cemetery</a> is one of the cemeteries Uintah County maintains.</p>"
+        "html": "<p>The <a href=\"https://www.uintah.gov/168/Cemetery\">Gusher Cemetery</a> is located in the community.</p>"
       },
       {
         "id": "churches",
@@ -755,7 +758,10 @@
   },
   "Ballard": {
     "section_html": {
-      "churches": "<p>Highway 40 splits the <a href=\"https://maps.churchofjesuschrist.org/wards/10154\">Ballard Ward</a>, which meets at the old chapel in town, and the <a href=\"https://maps.churchofjesuschrist.org/wards/96474\">Ballard North Ward</a>, which meets at the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake Center</a>.</p>",
+      "churches": {
+        "title": "Churches",
+        "html": "<p>Highway 40 splits the <a href=\"https://maps.churchofjesuschrist.org/wards/10154\">Ballard Ward</a>, which meets at the old chapel in town, and the <a href=\"https://maps.churchofjesuschrist.org/wards/96474\">Ballard North Ward</a>, which meets at the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake Center</a>.</p>"
+      },
       "parks, cemeteries": "<p><a href=\"https://recreation.uintah.gov/parks\">Ballard Park</a> offers a pavilion, a playground and a walking path.</p>"
     },
     "add_sections": [
@@ -763,30 +769,33 @@
         "id": "schools",
         "title": "School",
         "before": "churches",
-        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Ballard and Fort Duchesne. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area students attend high school at <a href=\"https://uhs.dcsd.org/\">Union High</a> in Roosevelt.</p>"
       }
     ]
   },
   "Fort Duchesne": {
     "section_html": {
-      "churches": "<p><a href=\"https://dioslc.org/parishfinder\">Saint Kateri Tekakwitha Catholic Mission</a> and <a href=\"https://www.facebook.com/p/Community-Pentecostal-Church-100069079820419/\">Community Pentecostal Church</a> are located in Fort Duchesne.</p>\n<p>Latter-day Saints in the community are split between the <a href=\"https://maps.churchofjesuschrist.org/wards/10154\">Ballard Ward</a> on the south side of Highway 40 and the <a href=\"https://maps.churchofjesuschrist.org/wards/96474\">Ballard North Ward</a> on the north side. Both wards are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake</a>.</p>",
+      "churches": {
+        "title": "Churches",
+        "html": "<p><a href=\"https://dioslc.org/parishfinder\">Saint Kateri Tekakwitha Catholic Mission</a> and <a href=\"https://www.facebook.com/p/Community-Pentecostal-Church-100069079820419/\">Community Pentecostal Church</a> are located in Fort Duchesne.</p>\n<p>Latter-day Saints in the community are split between the <a href=\"https://maps.churchofjesuschrist.org/wards/10154\">Ballard Ward</a> on the south side of Highway 40 and the <a href=\"https://maps.churchofjesuschrist.org/wards/96474\">Ballard North Ward</a> on the north side. Both wards are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/516708\">Roosevelt East Stake</a>.</p>"
+      },
       "libraries": "<p>The <a href=\"https://library.utah.gov/directory/listing/ute-indian-tribe/\">Ute Indian Tribe Library</a> is located in the community.</p>",
       "parks, cemeteries": {
         "title": "Parks and Cemetery",
-        "html": "<p>Fort Duchesne has a <a href=\"https://indian.utah.gov/venue/fourt-duchesne-gym-2\">gym</a> and a park with ball diamonds and a skate park. <a href=\"https://www.utetriberecreation.com/\">Ute Tribe Recreation</a> provides youth and adult recreation programs and events.</p>\n    <p>The Fort Duchesne Cemetery is a tribal cemetery.</p>\n    <p>The <a href=\"https://www.ksl.com/article/27017880/new-memorial-dedicated-by-the-ute-indian-tribe\">Ute Indian Tribe Veterans Memorial</a>, south of U.S. 40 on the site of the former Bottle Hollow Resort, honors Ute veterans.</p>"
+        "html": "<p>Fort Duchesne has a <a href=\"https://indian.utah.gov/venue/fourt-duchesne-gym-2\">gym</a> and a park with ball diamonds and a skate park. <a href=\"https://www.utetriberecreation.com/\">Ute Tribe Recreation</a> provides youth and adult recreation programs and events.</p>\n    <p>The Fort Duchesne Cemetery is a tribal cemetery.</p>\n    <p>The Ute Indian Tribe Veterans Memorial, located along Highway 40, honors Ute veterans.</p>"
       },
       "schools": {
         "title": "Schools",
-        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Fort Duchesne and Ballard. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. <a href=\"https://uintahriverwarriors.org\">Uintah River High</a> (9th-12th) is operated by the Ute Tribe.</p>"
+        "html": "<p><a href=\"https://www.uintah.net/o/ees/\">Eagle View Elementary</a> (kindergarten-8th) is located between Fort Duchesne and Ballard. It&rsquo;s part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>. Area students attend high school at <a href=\"https://uhs.dcsd.org/\">Union High</a> in Roosevelt. <a href=\"https://uintahriverwarriors.org\">Uintah River High</a> (9th-12th) is operated by the Ute Tribe.</p>"
       },
-      "police, fire": "<p>The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> also has jurisdiction over crimes by non-Native people.</p>\n    <p>The Bureau of Indian Affairs Uintah and Ouray Agency, based in Fort Duchesne, has a <a href=\"https://www.facebook.com/BIAUOAFireMgt/\">Fire Management</a> section.</p>"
+      "police, fire": "<p>The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> also has jurisdiction over crimes by non-Native people.</p>\n    <p>The <a href=\"https://www.facebook.com/BIAUOAFireMgt/\">Bureau of Indian Affairs Uintah and Ouray Wildland Fire Management Program</a> is based in Fort Duchesne.</p>"
     },
     "add_sections": [
       {
         "id": "community-center",
         "title": "Community Center",
         "before": "parks, cemeteries",
-        "html": "<p>A community center serves the area.</p>"
+        "html": "<p>Fort Duchesne has a community center.</p>"
       },
       {
         "id": "events",
@@ -810,7 +819,11 @@
         "title": "Water Service",
         "html": "<p>Culinary water comes from the <a href=\"https://www.maeserwater.gov/\">Maeser Water Improvement District</a>.</p>"
       },
-      "churches": "<p>Churches include the <a href=\"https://maps.churchofjesuschrist.org/stakes/510319\">Maeser Stake Center</a> and a meetinghouse at <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5121612-01-01\">2575 North 1500 West</a>, and the <a href=\"https://maps.churchofjesuschrist.org/stakes/516511\">Glines Stake Center</a> and a meetinghouse at <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5011408-01-01\">150 South Aggie Boulevard</a>.</p>"
+      "churches": "<p>Churches include the <a href=\"https://maps.churchofjesuschrist.org/stakes/510319\">Maeser Stake Center</a> and a meetinghouse at <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5121612-01-01\">2575 North 1500 West</a>, and the <a href=\"https://maps.churchofjesuschrist.org/stakes/516511\">Glines Stake Center</a> and a meetinghouse at <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5011408-01-01\">150 South Aggie Boulevard</a>.</p>",
+      "parks, cemeteries": {
+        "title": "Parks and Cemetery",
+        "html": "<p>Ashley Nature Park is located in Maeser and includes trails and picnic areas. The <a href=\"https://dwrapps.utah.gov/fishing/?NA=Old%20Fort%20Ponds\">Old Fort Ponds Wildlife Management Area</a> has two community fishing ponds.</p>\n    <p>The <a href=\"https://www.uintah.gov/168/Cemetery\">Maeser Fairview Cemetery</a> dates to 1888.</p>"
+      }
     }
   },
   "Naples": {
@@ -835,16 +848,24 @@
   "Vernal": {
     "section_html": {
       "police, fire": "<p>The <a href=\"https://www.vernal.gov/179/Police/\">Vernal Police Department</a> serves the city. The <a href=\"https://www.uintahfire.com/departments.php\">Vernal-Uintah County Fire Department</a> provides fire protection.</p>",
-      "churches": "<p><a href=\"https://maps.churchofjesuschrist.org/search?q=Vernal%20utah\">The Church of Jesus Christ of Latter-day Saints</a> has nine meetinghouses in Vernal. The <a href=\"https://www.churchofjesuschrist.org/temples/details/vernal-utah-temple\">Vernal Utah Temple</a> is also located in the city.</p>\n    <p><a href=\"https://stjamesvernal.wixsite.com/stjp\">St. James the Greater Catholic Church</a> is in Vernal. <a href=\"https://hub.jw.org/meetings/en?q=%7B%22meetingType%22:%22meetings%22,%22location%22:%22Vernal,%20UT%2084078,%20USA%22%7D\">Vernal Kingdom Hall</a> serves Jehovah&rsquo;s Witnesses.</p>\n    <p>Vernal is also home to <a href=\"https://www.gracechurchvernal.org\">Grace Baptist Church</a>, <a href=\"http://www.vernalucc.com\">Kingsbury Community Church</a> (United Church of Christ), <a href=\"https://www.episcopalassetmap.org/dioceses/diocese-utah/list/st-pauls-episcopal-church-0\">St. Paul&rsquo;s Episcopal Church</a>, <a href=\"https://www.facebook.com/OSLCV/\">Our Saviour Lutheran Church</a>, <a href=\"https://www.facebook.com/vernalchristianchurch/\">Vernal Christian Church</a>, <a href=\"https://www.facebook.com/people/World-Vision-Assembly-of-God/100068738534932/\">World Vision Assembly of God</a> and Church of the Nazarene.</p>",
+      "churches": "<p><a href=\"https://maps.churchofjesuschrist.org/search?q=Vernal%20utah\">The Church of Jesus Christ of Latter-day Saints</a> has nine meetinghouses in Vernal. The <a href=\"https://www.churchofjesuschrist.org/temples/details/vernal-utah-temple\">Vernal Utah Temple</a> is also located in the city.</p>\n    <p><a href=\"https://stjamesvernal.wixsite.com/stjp\">St. James the Greater Catholic Church</a> is in Vernal. <a href=\"https://hub.jw.org/meetings/en?q=%7B%22meetingType%22:%22meetings%22,%22location%22:%22Vernal,%20UT%2084078,%20USA%22%7D\">Vernal Kingdom Hall</a> serves Jehovah&rsquo;s Witnesses.</p>\n    <p>Vernal is also home to <a href=\"https://www.gracechurchvernal.org\">Grace Baptist Church</a>, <a href=\"https://www.facebook.com/vernalucc/\">Kingsbury United Church of Christ</a>, <a href=\"https://www.episcopalassetmap.org/dioceses/diocese-utah/list/st-pauls-episcopal-church-0\">St. Paul&rsquo;s Episcopal Church</a>, <a href=\"https://www.facebook.com/OSLCV/\">Our Saviour Lutheran Church</a>, <a href=\"https://vernalchristianchurch.com/\">Vernal Christian Church</a>, <a href=\"https://www.facebook.com/people/World-Vision-Assembly-of-God/100068738534932/\">World Vision Assembly of God</a> and Church of the Nazarene.</p>",
       "parks, cemeteries": {
         "title": "Parks and Cemeteries",
-        "html": "<p>Parks in Vernal include <a href=\"https://recreation.uintah.gov/parks\">Ashley Valley Community Park</a>, <a href=\"https://recreation.uintah.gov/parks\">Independence Park</a>, <a href=\"https://recreation.uintah.gov/parks\">Uintah All Wheels Park</a>, <a href=\"https://www.vernal.gov/182/Public-Space-Parks\">Freestone Legacy Walking Park</a> and Fairgrounds Park. The <a href=\"https://recreation.uintah.gov/parks\">KOA Soccer Fields</a> are also in the city.</p>\n    <p>The <a href=\"https://recreation.uintah.gov/rec-center\">Uintah Recreation Center</a> has a pool, climbing wall, indoor track and weight room. <a href=\"https://www.dinalandgolf.com/\">Dinaland Golf Course</a> is an 18-hole public course.</p>\n    <p><a href=\"https://www.uintah.gov/168/Cemetery\">Vernal Memorial Park Cemetery</a> (1896), just south of the city, is one of 11 cemeteries Uintah County maintains. <a href=\"https://www.uintah.gov/168/Cemetery\">Rock Point Cemetery</a> (1878) is nearby.</p>"
+        "html": "<p>Parks in Vernal include <a href=\"https://recreation.uintah.gov/parks\">Ashley Valley Community Park</a>, <a href=\"https://recreation.uintah.gov/parks\">Independence Park</a>, <a href=\"https://recreation.uintah.gov/parks\">Uintah All Wheels Park</a> and <a href=\"https://www.vernal.gov/182/Public-Space-Parks\">Freestone Legacy Walking Park</a>. The <a href=\"https://recreation.uintah.gov/parks\">KOA Soccer Fields</a> are also in the city.</p>\n    <p>The <a href=\"https://recreation.uintah.gov/rec-center\">Uintah Recreation Center</a> has a pool, climbing wall, indoor track and weight room. <a href=\"https://www.dinalandgolf.com/\">Dinaland Golf Course</a> is an 18-hole public course.</p>\n    <p><a href=\"https://www.westernpark.org/\">Uintah County Western Park</a> includes a convention center, indoor and outdoor arenas, an amphitheater, an ice rink and a dirt race track. It is home to the county fair, rodeo and <a href=\"https://www.facebook.com/p/Uintah-Basin-Jr-Livestock-Show-100079050612256/\">Uintah Basin Junior Livestock Show</a>.</p>\n    <p><a href=\"https://www.uintah.gov/168/Cemetery\">Vernal Memorial Park Cemetery</a> (1896) serves the city. <a href=\"https://www.uintah.gov/168/Cemetery\">Rock Point Cemetery</a> (1878) and <a href=\"https://www.uintah.gov/168/Cemetery\">Maeser Fairview Cemetery</a> (1888) are also located nearby.</p>"
       }
     },
     "no_school_tally": true,
     "school_levels": {
       "Uintah Basin Christian Academy": "K-12"
-    }
+    },
+    "add_sections": [
+      {
+        "id": "events",
+        "title": "Community Events",
+        "before": "parks, cemeteries",
+        "html": "<p>The <a href=\"https://www.westernpark.org/uintahcountyfair\">Uintah County Fair</a> is held each August. It includes livestock shows, 4-H exhibits, a car show, a barbecue competition and concerts.</p><p>The <a href=\"https://vernalrodeo.com/\">Dinosaur Roundup Rodeo</a> is held on Father's Day weekend in June. The professional rodeo runs three nights and dates back to 1924. It also has a royalty pageant, mutton bustin' and a mechanical bull.</p>"
+      }
+    ]
   },
   "Manila": {
     "schools_html": "<p>Daggett Preschool (prekindergarten), <a href=\"https://mes.dsdf.org/\">Manila School</a> (kindergarten-6th) and <a href=\"https://mhs.dsdf.org/\">Manila Junior and Senior High</a> (7th-12th) are part of the <a href=\"https://dsdf.org/\">Daggett School District</a>.</p>",
@@ -877,7 +898,10 @@
   "Jensen": {
     "section_html": {
       "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Jensen Fire Department</a> provides fire protection.</p>",
-      "churches": "<p>The community is home to the <a href=\"https://maps.churchofjesuschrist.org/wards/12203\">Jensen Ward</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/2047209\">Split Mountain Ward</a>, which are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500267\">Vernal Utah Uintah Stake</a>.</p>",
+      "churches": {
+        "title": "Churches",
+        "html": "<p>The community is home to the <a href=\"https://maps.churchofjesuschrist.org/wards/12203\">Jensen Ward</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/2047209\">Split Mountain Ward</a>, which are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500267\">Vernal Utah Uintah Stake</a>.</p>"
+      },
       "government": {
         "title": "Water Service",
         "html": "<p>Culinary water comes from the <a href=\"https://www.waterrights.utah.gov/asp_apps/viewEditPWS/pwsView.asp?SYSTEM_ID=1120\">Jensen Water Improvement District</a>.</p>"
