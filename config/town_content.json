@@ -489,7 +489,7 @@
       }
     ],
     "section_html": {
-      "trails": "<p>The Myton Park Path is a paved walking path at the city park. It is about 0.2 miles long.</p>",
+      "trails": "<p>The Myton Park Path is a paved walking path at the city park. It's about 0.2 miles long.</p>",
       "parks, cemeteries": "<p>Myton&rsquo;s City Park features a pavilion, playground, field and walking path. The Myton City Cemetery is located in the community.</p>"
     }
   },
@@ -778,5 +778,74 @@
         "html": "<p>The <a href=\"https://utetribe.com/\">Northern Ute Fourth of July Powwow</a> is held in Fort Duchesne each year.</p>"
       }
     ]
+  },
+  "Maeser": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "School",
+        "before": "churches",
+        "html": "<p><a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten&ndash;5th) is part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+      }
+    ],
+    "section_html": {
+      "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Vernal-Uintah County Fire Department</a> has a substation in Maeser.</p>"
+    }
+  },
+  "Naples": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "School",
+        "before": "churches",
+        "html": "<p><a href=\"https://www.uintah.net/o/nes/\">Naples Elementary</a> (kindergarten&ndash;5th) is part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+      }
+    ],
+    "section_html": {
+      "police, fire": "<p>The <a href=\"https://naplescityut.gov/departments/police-department/\">Naples Police Department</a> serves the city. The <a href=\"https://www.uintahfire.com/departments.php\">Naples Fire Department</a> provides fire protection.</p>"
+    }
+  },
+  "Vernal": {
+    "section_html": {
+      "police, fire": "<p>The <a href=\"https://www.vernal.gov/179/Police/\">Vernal Police Department</a> serves the city. The <a href=\"https://www.uintahfire.com/departments.php\">Vernal-Uintah County Fire Department</a> provides fire protection.</p>"
+    }
+  },
+  "Manila": {
+    "schools_html": "<p>Daggett Preschool (prekindergarten), <a href=\"https://mes.dsdf.org/\">Manila School</a> (kindergarten-6th) and <a href=\"https://mhs.dsdf.org/\">Manila Junior and Senior High</a> (7th-12th) are part of the <a href=\"https://dsdf.org/\">Daggett School District</a>.</p>",
+    "add_sections": [
+      {
+        "id": "park",
+        "title": "Park",
+        "before": "airports",
+        "html": "<p><a href=\"https://www.daggettcounty.gov/Facilities/Facility/Details/Manila-Park-3\">Manila Park</a> has a pavilion, a playground, a picnic area, a volleyball court and restrooms.</p>"
+      },
+      {
+        "id": "libraries",
+        "title": "Library and Museum",
+        "before": "airports",
+        "html": "<p>The <a href=\"https://www.daggettcounty.gov/Facilities/Facility/Details/Daggett-County-MuseumLibrary-2\">Daggett County Museum and Library</a> is located in Manila.</p>"
+      },
+      {
+        "id": "clinic",
+        "title": "Health Clinic",
+        "before": "airports",
+        "html": "<p>Manila has a <a href=\"https://www.daggettcounty.gov/120/Health-Clinic\">health clinic</a>.</p>"
+      },
+      {
+        "id": "events",
+        "title": "Events",
+        "html": "<p>The <a href=\"https://www.manilautahprcarodeo.com/\">Daggett Heritage PRCA Rodeo &amp; Celebration</a> is held in Manila on the Friday and Saturday before Labor Day.</p>"
+      }
+    ]
+  },
+  "Jensen": {
+    "section_html": {
+      "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Jensen Fire Department</a> provides fire protection.</p>"
+    }
+  },
+  "Dutch John": {
+    "section_html": {
+      "police, fire": "<p>The <a href=\"https://www.daggettcounty.gov/25/Sheriff\">Daggett County Sheriff's Office</a> serves the town. The <a href=\"https://www.daggettcounty.gov/101/Dutch-John-Fire-Dept\">Dutch John Volunteer Fire Department</a> provides fire protection.</p>"
+    }
   }
 }

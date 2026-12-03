@@ -63,5 +63,27 @@
   "Independence (Uintah)": {
     "name": "Roosevelt Fire Department",
     "url": "https://www.rooseveltcity.gov/154/Fire"
+  },
+  "Maeser": {
+    "name": "Vernal-Uintah County Fire Department",
+    "url": "https://www.uintahfire.com/departments.php"
+  },
+  "Dry Fork": {
+    "name": "Vernal-Uintah County Fire Department",
+    "url": "https://www.uintahfire.com/departments.php",
+    "note": "Hand-set from the Utah Fire Response Areas map: https://opendata.gis.utah.gov/datasets/utah-fire-response-areas/"
+  },
+  "Flaming Gorge": {
+    "name": "Flaming Gorge Fire and EMS District",
+    "url": "https://www.daggettcounty.gov/100/Manila-Fire-Department",
+    "suffix": " for the area",
+    "note": "Hand-set from the Utah Fire Response Areas map: https://opendata.gis.utah.gov/datasets/utah-fire-response-areas/"
+  },
+  "Manila": {
+    "name": "Flaming Gorge Fire and EMS District",
+    "url": "https://www.daggettcounty.gov/100/Manila-Fire-Department",
+    "suffix": " for the area",
+    "override": true,
+    "note": "Hand-set from the Utah Fire Response Areas map: https://opendata.gis.utah.gov/datasets/utah-fire-response-areas/"
   }
 }

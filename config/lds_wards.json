@@ -37,5 +37,29 @@
     "url": "https://maps.churchofjesuschrist.org/wards/10642",
     "stake": "Altamont Stake",
     "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/517488"
+  },
+  "Dry Fork": {
+    "name": "Maeser 2nd Ward",
+    "url": "https://maps.churchofjesuschrist.org/wards/12505",
+    "stake": "Maeser Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/510319"
+  },
+  "Dutch John": {
+    "name": "Dutch John Ward",
+    "url": "https://maps.churchofjesuschrist.org/wards/10014",
+    "stake": "Maeser Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/510319"
+  },
+  "Flaming Gorge": {
+    "name": "Dutch John Ward",
+    "url": "https://maps.churchofjesuschrist.org/wards/10014",
+    "stake": "Maeser Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/510319"
+  },
+  "Manila": {
+    "name": "Manila Ward",
+    "url": "https://maps.churchofjesuschrist.org/wards/12513",
+    "stake": "Green River Wyoming Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/507253"
   }
 }

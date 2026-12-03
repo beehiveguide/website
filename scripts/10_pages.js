@@ -1174,7 +1174,7 @@ function safetyText(t) {
   const policeText = navajoFirst ? [tribal, county] : [first, tribal];
   // Fire department set by hand (config/fire_departments.json) when UGRC lists none
   const fd = byTown(fireDepts, t);
-  const fire = fireText(t).sentences.length || !fd ? fireText(t).sentences : [`The ${fd.url ? `<a href="${esc(fd.url)}">${esc(fd.name)}</a>` : esc(fd.name)} provides fire protection.`];
+  const fire = (fireText(t).sentences.length && !(fd && fd.override)) || !fd ? fireText(t).sentences : [`The ${fd.url ? `<a href="${esc(fd.url)}">${esc(fd.name)}</a>` : esc(fd.name)} provides fire protection${fd.suffix || ""}.`];
   const text = [...policeText, ...fire]
     .filter(Boolean)
     .join(" ");
@@ -1828,7 +1828,7 @@ function servicesHtml(t) {
   const sections = [
     [hasGovernment(t) ? `${capFirst(t.placeType)} Government and Services` : townDistricts[t.name] ? "Government and Services" : "Water Service", "government", governmentHtml(t), ["culinary water"]],
     // Police and fire share a paragraph
-    ["Public Safety", "police, fire", safety, fireDepts[t.name] && !fireText(t).sentences.length ? ["law enforcement"] : ["law enforcement", "fire"]],
+    ["Public Safety", "police, fire", safety, byTown(fireDepts, t) && (!fireText(t).sentences.length || byTown(fireDepts, t).override) ? ["law enforcement"] : ["law enforcement", "fire"]],
     // "Library" or "Libraries", "School" or "Schools", by how many there are
     [((t.places && t.places.libraries) || []).length > 1 ? "Libraries" : "Library", "libraries", libraryHtml(t), ["library"]],
     [parksCemeteriesTitle(t), "parks, cemeteries", parksCemeteriesHtml(t), parksCemeteriesLabels(t)],
@@ -2015,6 +2015,12 @@ function buildPage(t) {
     Boolean(t.hardinessZone || t.precipIn !== null || t.freezeFreeDays !== undefined || soilHtml(t)),
   );
   if (services.labels.length) src.ugrc = SOURCES.ugrc(services.labels);
+  // A hand-set fire department (config/fire_departments.json) can name its own data page ("sourceUrl")
+  const fdSrc = byTown(fireDepts, t);
+  if (fdSrc && fdSrc.sourceUrl) {
+    const u = SOURCE_LIST.ugrc;
+    src.fire = `<strong>Fire info:</strong> <a href="${esc(fdSrc.sourceUrl)}">${esc(u.name)}</a>${u.license ? ` <small class="font-sans fst-italic text-secondary">(<a href="${u.license.url}" class="link-secondary">${esc(u.license.name)}</a>)</small>` : ""}`;
+  }
   if (services.osm) src.osm = SOURCES.osm(services.osm);
   // Tribal police come from Census reservation boundaries; no source line for
   // them, since readers wouldn't know what it referred to
@@ -2093,6 +2099,7 @@ function buildPage(t) {
     src.freeze,
     src.soil,
     src.ugrc,
+    src.fire,
     src.osm,
     src.reservations,
   ].filter(Boolean);
