@@ -785,7 +785,7 @@
         "id": "schools",
         "title": "Schools",
         "before": "churches",
-        "html": "<p><a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/aes/\">Ashley Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/ums/\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th) are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+        "html": "<p>Maeser students attend <a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/aes/\">Ashley Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/ums/\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th). The schools are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
       }
     ],
     "section_html": {
@@ -793,7 +793,8 @@
       "government": {
         "title": "Water Service",
         "html": "<p>Culinary water comes from the <a href=\"https://www.maeserwater.gov/\">Maeser Water Improvement District</a>.</p>"
-      }
+      },
+      "churches": "<p>Churches include the <a href=\"https://maps.churchofjesuschrist.org/stakes/510319\">Maeser Stake Center</a> and a meetinghouse at <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5121612-01-01\">2575 North 1500 West</a>, and the <a href=\"https://maps.churchofjesuschrist.org/stakes/516511\">Glines Stake Center</a> and a meetinghouse at <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5011408-01-01\">150 South Aggie Boulevard</a>.</p>"
     }
   },
   "Naples": {
@@ -850,7 +851,11 @@
   "Jensen": {
     "section_html": {
       "police, fire": "<p>The <a href=\"http://records.uintah.utah.gov/residents/sheriff_s_office.php\">Uintah County Sheriff's Office</a> serves the community. The <a href=\"https://www.uintahfire.com/departments.php\">Jensen Fire Department</a> provides fire protection.</p>",
-      "churches": "<p>The community is home to the <a href=\"https://maps.churchofjesuschrist.org/wards/12203\">Jensen Ward</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/2047209\">Split Mountain Ward</a>, which are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500267\">Vernal Utah Uintah Stake</a>.</p>"
+      "churches": "<p>The community is home to the <a href=\"https://maps.churchofjesuschrist.org/wards/12203\">Jensen Ward</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/2047209\">Split Mountain Ward</a>, which are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500267\">Vernal Utah Uintah Stake</a>.</p>",
+      "government": {
+        "title": "Water Service",
+        "html": "<p>Culinary water comes from the <a href=\"https://www.waterrights.utah.gov/asp_apps/viewEditPWS/pwsView.asp?SYSTEM_ID=1120\">Jensen Water Improvement District</a>.</p>"
+      }
     },
     "add_sections": [
       {
@@ -872,7 +877,16 @@
         "id": "schools",
         "title": "Schools",
         "before": "churches",
-        "html": "<p><a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/ums/\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th) are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+        "html": "<p>Dry Fork students attend <a href=\"https://www.uintah.net/o/mes/\">Maeser Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/ums/\">Uintah Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th). The schools are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+      }
+    ]
+  },
+  "Bonanza": {
+    "add_sections": [
+      {
+        "id": "businesses",
+        "title": "Businesses and Services",
+        "html": "<p>The Bonanza Power Plant is located nearby. The coal-fired plant is owned by <a href=\"https://deseretpower.com/\">Deseret Power</a> and its member cooperatives: <a href=\"https://www.bvea.coop/\">Bridger Valley Electric</a>, <a href=\"https://www.dixiepower.com/\">Dixie Power</a>, <a href=\"https://www.garkaneenergy.com/\">Garkane Energy</a>, <a href=\"https://www.mlea.coop/\">Moon Lake Electric</a> and <a href=\"https://www.mwpower.net/\">Mt. Wheeler Power</a>. Deseret Power also operates the <a href=\"https://www.deserado.com/\">Deserado Mine</a> in Rio Blanco County, Colorado, under its subsidiary Blue Mountain Energy.</p>"
       }
     ]
   }
