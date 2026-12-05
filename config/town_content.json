@@ -2,7 +2,7 @@
   "_note": "Hand-written content that replaces the generated parts of a town page. Keys are town names. Fields: founded, lead (HTML), sources (HTML list items), sections (ordered: id, title, html). Links to other town pages are written as 'name.html' and adjusted by the build.",
   "Altamont": {
     "founded": "Established in 1935",
-    "lead": "Altamont is a small town in Duchesne County. It sits along State Route 87 and serves as the hub of the Upper Country. It was established as a central location for a new high school, and its name combines those of nearby <a href=\"altonah.html\">Altonah</a> and <a href=\"mount-emmons.html\">Mount Emmons</a>.",
+    "lead": "Altamont is a small town in Duchesne County, with a population of just over 200. It sits along State Route 87 and serves as the hub of the Upper Country. Established as a centralized location for a new high school in 1935, the town’s name combines those of nearby <a href=\"https://web.archive.org/web/20260723234006/http://uintahmeridian.com/community-guides/altonah\">Altonah</a> and <a href=\"https://web.archive.org/web/20260723234006/http://uintahmeridian.com/community-guides/mount-emmons\">Mount Emmons</a>.",
     "sources": [
       "<strong>Establishment year:</strong> <a href=\"https://usu.locate.ebsco.com/instances/a3ff639d-f88b-5f33-8ea8-ff42d6491a04\">Harvest of Memories: 1905 to 1988</a>",
       "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
