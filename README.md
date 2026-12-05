@@ -222,6 +222,16 @@ Books and Awin brands can have several `topics`. Default spots use only those ta
 - To switch off every ad from one Awin brand, put its name in `disabledBrands` in `config/awin.json`, like `["Ottocast"]`.
 - `affiliate.mode` in `config/site.json` turns all the affiliate ads off or on.
 
+**Adding an Awin sponsor**
+
+1. Join the program in Awin (Advertisers, then Join Programmes or Invitations). Note the advertiser ID.
+2. Open `https://ui.awin.com/awin/affiliate/3149357/my-creative/advertiser/<advertiser ID>`. It lists the advertiser's banners. If it comes up empty, wait a moment and reload.
+3. Click **View Details** on a banner. The code box shows the link: `cread.php?s=<banner ID>&v=<advertiser ID>&q=<number>&r=3149357`. The picture is the same link with `cshow.php`. Copy Code only says "Copied" and shows nothing. The `q` number is usually the same for all of one advertiser's banners.
+4. Check the file size. Open the picture's `a1.awin1.com/ads/awin/...` address in a browser tab and run `performance.getEntriesByType('navigation')[0].encodedBodySize`. Keep pictures under 150 KB.
+5. Test the link. Open the `cread.php` address; it should land on the advertiser's site.
+6. Add each picture to `images` in `config/awin.json` (`brand`, `name`, `width`, `height`, `shape`, `href`, `src`, `alt`, `sizeKb`, `verified`). Set `verified` to `true` only after the link and size checks. Add the brand to `brandCopy` and `brandTopics`, and to `brandWeights` if it should show more often.
+7. Use only plain, evergreen banners: no sales or dates, no AI-made art, and nothing seasonal. The shell on this machine can't reach Awin's servers, so `npm run check-ads` may report the network as down. Use the browser steps above instead.
+
 **Dates and broken ads**
 
 - For an expiring Awin promo (a sale or code), add `"ends": "2026-12-31"` (YYYY-MM-DD) to that picture or text link. Books can use it too, but rarely need it. It stops showing after that date, both in the build and in the visitor's browser, so a promo ends on its day even without a deploy.
