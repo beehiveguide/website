@@ -1623,6 +1623,12 @@ a.marker-link:focus {
   border-radius: 0;
   overflow: hidden;
 }
+/* A picture narrower than the column (such as a 468 x 60): the outline hugs it */
+.affiliate-banner-box:not(:has(.affiliate-banner-logo)):not(.affiliate-banner-pair):not(.affiliate-banner-wide) {
+  width: fit-content;
+  max-width: 100%;
+  min-height: 0;
+}
 .affiliate-banner-box:has(.affiliate-banner-logo) {
   padding: 0.75rem 2rem 0.75rem 1rem;
 }
