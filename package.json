@@ -7,6 +7,7 @@
     "pages": "node scripts/10_pages.js",
     "serve": "firebase emulators:start --only hosting",
     "deploy": "npm run build && node scripts/check-ads.js && node scripts/10_pages.js --clean-links --live-ads && firebase deploy --only hosting && node scripts/10_pages.js",
-    "check-ads": "node scripts/check-ads.js"
+    "check-ads": "node scripts/check-ads.js",
+    "add-awin": "node scripts/add-awin-sponsor.js"
   }
 }

@@ -224,13 +224,31 @@ Books and Awin brands can have several `topics`. Default spots use only those ta
 
 **Adding an Awin sponsor**
 
-1. Join the program in Awin (Advertisers, then Join Programmes or Invitations). Note the advertiser ID.
-2. Open `https://ui.awin.com/awin/affiliate/3149357/my-creative/advertiser/<advertiser ID>`. It lists the advertiser's banners. If it comes up empty, wait a moment and reload.
-3. Click **View Details** on a banner. The code box shows the link: `cread.php?s=<banner ID>&v=<advertiser ID>&q=<number>&r=3149357`. The picture is the same link with `cshow.php`. Copy Code only says "Copied" and shows nothing. The `q` number is usually the same for all of one advertiser's banners.
-4. Check the file size. Open the picture's `a1.awin1.com/ads/awin/...` address in a browser tab and run `performance.getEntriesByType('navigation')[0].encodedBodySize`. Keep pictures under 150 KB.
-5. Test the link. Open the `cread.php` address; it should land on the advertiser's site.
-6. Add each picture to `images` in `config/awin.json` (`brand`, `name`, `width`, `height`, `shape`, `href`, `src`, `alt`, `sizeKb`, `verified`). Set `verified` to `true` only after the link and size checks. Add the brand to `brandCopy` and `brandTopics`, and to `brandWeights` if it should show more often.
-7. Use only plain, evergreen banners: no sales or dates, no AI-made art, and nothing seasonal. The shell on this machine can't reach Awin's servers, so `npm run check-ads` may report the network as down. Use the browser steps above instead.
+Use `scripts/add-awin-sponsor.js` (`npm run add-awin --`). It does the checkable steps the same way every time, so they don't depend on anyone's memory:
+
+```
+npm run add-awin -- --brand "Kings Camo" --advertiser 116187 \
+  --creative s=3912506,q=517026 --creative s=3912505,q=517026
+```
+
+Before running it:
+
+1. **Join check.** The program must show as joined in Awin (Advertisers, then My Programmes). Never add one that's pending.
+2. **Creatives list.** Open `https://ui.awin.com/awin/affiliate/3149357/my-creative/advertiser/<advertiser ID>`. If Awin shows a sign-in page, sign in yourself.
+3. **Read `s` and `q` for each creative.** Click **View Details** and read the code box: `cread.php?s=<s>&v=<advertiser ID>&q=<q>&r=3149357`. Copy Code only says "Copied" and shows nothing. Read `q` on every creative; don't assume it matches the others.
+4. **Look at each picture** (the contact sheet step, still by hand). Skip anything with a date, a sale or a code, seasonal art such as turkey season ads, and AI-made images. Sponsors are evergreen only.
+
+What the script does:
+
+1. Downloads each picture, reads its pixel size and file size, and refuses pictures of 150 KB or more.
+2. Picks the shape by size: 728x90 or 970x90 is `banner` (top bar), 300x250 is `side` and 160x600 is `tall`. Side and tall are `bare`, because art with its own text carries its message without the card text under it. Any other size is refused. `box` cards are only for a picture with no text of its own, or a logo card (`logo=1`, `logoWidth`) with `--copy "Title|Line|Button"`. Never `bare` on a box, since bare hides the card text.
+3. Test-clicks each link. A link that lands on the advertiser's site sets `verified` true. If it can't reach Awin it leaves `verified` false and says so; test-click it in a browser before changing that.
+4. Sets `alt` to the brand name (like "Kings Camo"), adds the brand to `brandTopics` (default `general`, or `--topics`), and with `--weight N` to `brandWeights`.
+5. Backs up `awin.json` to `build/`, adds the entries, checks that the JSON loads (and puts the backup back if not), then runs `npm run check-ads`.
+
+If the computer can't reach Awin's servers, the script can't download pictures. Open each picture's `a1.awin1.com/ads/awin/...` address in a browser, run `performance.getEntriesByType('navigation')[0].encodedBodySize` there, and add `width=W,height=H,kb=N` to that `--creative`.
+
+Exceptions you choose: add `shape=banner|side|tall|box` to a `--creative` to allow a size or file size the script normally refuses (for example the Kings Camo 468x60 in the top bar, `shape=banner`). The script prints a note when it does. Use `--dry-run` to see what would change without writing anything, and `--skip-check` to skip check-ads. Don't deploy until told.
 
 **Dates and broken ads**
 

@@ -849,25 +849,13 @@
     },
     {
       "brand": "Kings Camo",
-      "name": "Banner 468x60",
-      "width": 468,
-      "height": 60,
-      "shape": "banner",
-      "href": "https://www.awin1.com/cread.php?s=3912507&v=116187&q=517026&r=3149357",
-      "src": "https://www.awin1.com/cshow.php?s=3912507&v=116187&q=517026&r=3149357",
-      "alt": "Kings Camo technical hunting gear",
-      "verified": true,
-      "sizeKb": 12
-    },
-    {
-      "brand": "Kings Camo",
       "name": "Rectangle 300x250",
       "width": 300,
       "height": 250,
-      "shape": "box",
+      "shape": "side",
       "href": "https://www.awin1.com/cread.php?s=3912506&v=116187&q=517026&r=3149357",
       "src": "https://www.awin1.com/cshow.php?s=3912506&v=116187&q=517026&r=3149357",
-      "alt": "Kings Camo technical hunting gear",
+      "alt": "Kings Camo",
       "verified": true,
       "bare": true,
       "sizeKb": 20
@@ -880,10 +868,22 @@
       "shape": "tall",
       "href": "https://www.awin1.com/cread.php?s=3912505&v=116187&q=517026&r=3149357",
       "src": "https://www.awin1.com/cshow.php?s=3912505&v=116187&q=517026&r=3149357",
-      "alt": "Kings Camo technical hunting gear",
+      "alt": "Kings Camo",
       "verified": true,
       "bare": true,
       "sizeKb": 101
+    },
+    {
+      "brand": "Kings Camo",
+      "name": "Banner 468x60",
+      "width": 468,
+      "height": 60,
+      "shape": "banner",
+      "href": "https://www.awin1.com/cread.php?s=3912507&v=116187&q=517026&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=3912507&v=116187&q=517026&r=3149357",
+      "alt": "Kings Camo",
+      "verified": false,
+      "sizeKb": 12
     }
   ],
   "text": [
@@ -998,11 +998,6 @@
       "title": "True Leaf Market",
       "blurb": "Your non-GMO seed source since 1974.",
       "cta": "Shop seeds"
-    },
-    "Kings Camo": {
-      "title": "Kings Camo",
-      "blurb": "Technical hunting gear.",
-      "cta": "Shop hunting gear"
     }
   },
   "brandTopics": {
