@@ -1861,7 +1861,7 @@ function servicesHtml(t) {
     Object.entries(custom.section_html).forEach(([word, val]) => {
       const html = typeof val === "object" ? val.html : val; // {title, html} also renames the section
       const sc = sections.find(([, w]) => w === word);
-      if (sc) { sc[2] = customHtml(html); if (typeof val === "object" && val.title) sc[0] = val.title; if (word === "police, fire") sc[3] = ["law enforcement"]; else if (word !== "trails") sc[3] = []; } // trail data still comes from UGRC
+      if (sc) { sc[2] = customHtml(html); if (typeof val === "object" && val.title) sc[0] = val.title; if (word === "police, fire") sc[3] = ["law enforcement"]; else if (word !== "trails") sc[3] = ((custom.keep_sources || {})[word]) || []; } // trail data still comes from UGRC; keep_sources keeps UGRC credit for hand-written text that still rests on the data
     });
   // Move a generated section in front of another (town_content.json "move_before": {"airports": "hospitals"})
   if (custom && custom.move_before)
