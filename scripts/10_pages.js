@@ -1834,7 +1834,7 @@ function servicesHtml(t) {
   const sections = [
     [hasGovernment(t) ? `${capFirst(t.placeType)} Government and Services` : townDistricts[t.name] ? "Government and Services" : "Water Service", "government", governmentHtml(t), ["culinary water"]],
     // Police and fire share a paragraph
-    ["Public Safety", "police, fire", safety, byTown(fireDepts, t) && (!fireText(t).sentences.length || byTown(fireDepts, t).override) ? ["law enforcement"] : ["law enforcement", "fire"]],
+    ["Public Safety", "police, fire", safety, fireText(t).sentences.length && !(byTown(fireDepts, t) && byTown(fireDepts, t).override) ? ["law enforcement", "fire"] : ["law enforcement"]],
     // "Library" or "Libraries", "School" or "Schools", by how many there are
     [((t.places && t.places.libraries) || []).length > 1 ? "Libraries" : "Library", "libraries", libraryHtml(t), ["library"]],
     [parksCemeteriesTitle(t), "parks, cemeteries", parksCemeteriesHtml(t), parksCemeteriesLabels(t)],
@@ -1861,7 +1861,7 @@ function servicesHtml(t) {
     Object.entries(custom.section_html).forEach(([word, val]) => {
       const html = typeof val === "object" ? val.html : val; // {title, html} also renames the section
       const sc = sections.find(([, w]) => w === word);
-      if (sc) { sc[2] = customHtml(html); if (typeof val === "object" && val.title) sc[0] = val.title; if (word !== "trails") sc[3] = []; } // trail data still comes from UGRC
+      if (sc) { sc[2] = customHtml(html); if (typeof val === "object" && val.title) sc[0] = val.title; if (word === "police, fire") sc[3] = ["law enforcement"]; else if (word !== "trails") sc[3] = []; } // trail data still comes from UGRC
     });
   // Move a generated section in front of another (town_content.json "move_before": {"airports": "hospitals"})
   if (custom && custom.move_before)

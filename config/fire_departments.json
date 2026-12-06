@@ -85,5 +85,11 @@
     "suffix": " for the area",
     "override": true,
     "note": "Hand-set from the Utah Fire Response Areas map: https://opendata.gis.utah.gov/datasets/utah-fire-response-areas/"
+  },
+  "Moab": {
+    "name": "Moab Valley Fire Protection District",
+    "url": "https://moabfiredepartment.org/",
+    "override": true,
+    "note": "Hand-set; the other UGRC fire stations with a Moab address are left out."
   }
 }

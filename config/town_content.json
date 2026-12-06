@@ -998,5 +998,10 @@
       "libraries": "<p>The <a href=\"https://www.grandcountyutah.net/286/Library\">Moab Branch of the Grand County Library</a> is located in the city.</p>"
     },
     "schools_html": "<p>The city of Moab has a preschool, two elementary schools, a middle school and a high school. <a href=\"https://preschool.grandschools.org/\">Grand Preschool</a> (prekindergarten-kindergarten), <a href=\"https://hmk.grandschools.org/\">Helen M. Knight School</a> (kindergarten-6th), <a href=\"https://gcms.grandschools.org/\">Margaret L. Hopkin Middle School</a> (7th-8th) and <a href=\"https://gchs.grandschools.org/\">Grand County High</a> (9th-12th) are part of the <a href=\"https://www.grandschools.org/\">Grand County School District</a>. <a href=\"https://moab.athenianschools.com/\">Moab Charter School</a> (kindergarten-7th) is a charter school.</p>"
+  },
+  "Westwater": {
+    "section_html": {
+      "police, fire": "<p>The <a href=\"https://grandcountyutah.net/240/Sheriff\">Grand County Sheriff's Office</a> serves the community. Westwater is part of the <a href=\"https://moabfiredepartment.org/\">Moab Valley Fire Protection District</a>.</p>"
+    }
   }
 }
