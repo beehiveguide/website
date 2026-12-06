@@ -969,5 +969,34 @@
         "html": "<p>The Bonanza Power Plant is located nearby. The coal-fired plant is owned by <a href=\"https://deseretpower.com/\">Deseret Power</a> and its member cooperatives: <a href=\"https://www.bvea.coop/\">Bridger Valley Electric</a>, <a href=\"https://www.dixiepower.com/\">Dixie Power</a>, <a href=\"https://www.garkaneenergy.com/\">Garkane Energy</a>, <a href=\"https://www.mlea.coop/\">Moon Lake Electric</a> and <a href=\"https://www.mwpower.net/\">Mt. Wheeler Power</a>. Deseret Power also operates the <a href=\"https://www.deserado.com/\">Deserado Mine</a> in Rio Blanco County, Colorado, under its subsidiary Blue Mountain Energy.</p>"
       }
     ]
+  },
+  "Castle Valley": {
+    "section_html": {
+      "libraries": "<p>The <a href=\"https://www.grandcountyutah.net/286/Library\">Castle Valley Branch of the Grand County Library</a> is located inside the town building.</p>",
+      "police, fire": "<p>The <a href=\"https://grandcountyutah.net/240/Sheriff\">Grand County Sheriff's Office</a> serves the town. The <a href=\"https://www.castlevalleyfire.org/\">Castle Valley Fire Department</a> has two stations.</p>"
+    },
+    "add_sections": [
+      {
+        "id": "community-center",
+        "title": "Community Center and Park",
+        "before": "parks, cemeteries",
+        "html": "<p>The <a href=\"https://castlevalleyutah.gov/administration/town_building.php\">town building</a> acts as a community center for the town. Its grounds serve as a park with pavilions, picnic tables, a playground and a basketball court.</p>"
+      },
+      {
+        "id": "schools",
+        "title": "Schools",
+        "before": "churches",
+        "html": "<p>Castle Valley students attend <a href=\"https://preschool.grandschools.org/\">Grand Preschool</a> (prekindergarten-kindergarten), <a href=\"https://hmk.grandschools.org/\">Helen M. Knight Elementary</a> (kindergarten-6th), <a href=\"https://gcms.grandschools.org/\">Margaret L. Hopkin Middle School</a> (7th-8th) and <a href=\"https://gchs.grandschools.org/\">Grand County High School</a> (9th-12th) in <a href=\"moab.html\">Moab</a>. The schools are part of the <a href=\"https://www.grandschools.org/\">Grand County School District</a>.</p>\n<p><a href=\"https://www.cva.school/\">Castle Valley Academy</a> is a private Seventh-day Adventist boarding school for 9th-12th grade in the community.</p>"
+      }
+    ],
+    "hide_sections": [
+      "trails"
+    ]
+  },
+  "Moab": {
+    "section_html": {
+      "libraries": "<p>The <a href=\"https://www.grandcountyutah.net/286/Library\">Moab Branch of the Grand County Library</a> is located in the city.</p>"
+    },
+    "schools_html": "<p>The city of Moab has a preschool, two elementary schools, a middle school and a high school. <a href=\"https://preschool.grandschools.org/\">Grand Preschool</a> (prekindergarten-kindergarten), <a href=\"https://hmk.grandschools.org/\">Helen M. Knight School</a> (kindergarten-6th), <a href=\"https://gcms.grandschools.org/\">Margaret L. Hopkin Middle School</a> (7th-8th) and <a href=\"https://gchs.grandschools.org/\">Grand County High</a> (9th-12th) are part of the <a href=\"https://www.grandschools.org/\">Grand County School District</a>. <a href=\"https://moab.athenianschools.com/\">Moab Charter School</a> (kindergarten-7th) is a charter school.</p>"
   }
 }

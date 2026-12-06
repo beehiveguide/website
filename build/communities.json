@@ -51011,10 +51011,10 @@
             "name": "Helen M. Knight School",
             "low": "K",
             "high": "6",
-            "url": "http://www.grandschools.org/hmk/index.html",
+            "url": "https://hmk.grandschools.org/",
             "lea": "Grand County School District",
             "leaShort": "Grand District",
-            "leaUrl": "http://www.grandschools.org/",
+            "leaUrl": "https://www.grandschools.org/",
             "leaType": "District",
             "alt": false
           },
@@ -51022,7 +51022,7 @@
             "name": "Moab Charter School",
             "low": "K",
             "high": "6",
-            "url": "http://www.moabcharterschool.org",
+            "url": "https://moab.athenianschools.com/",
             "lea": "Athenian eAcademy",
             "leaShort": "Athenian eAcademy",
             "leaUrl": "",
@@ -51035,10 +51035,10 @@
             "name": "Margaret L. Hopkin Middle School",
             "low": "7",
             "high": "8",
-            "url": "http://www.grand.k12.ut.us/middle/index.html",
+            "url": "https://gcms.grandschools.org/",
             "lea": "Grand County School District",
             "leaShort": "Grand District",
-            "leaUrl": "http://www.grandschools.org/",
+            "leaUrl": "https://www.grandschools.org/",
             "leaType": "District",
             "alt": false
           }
@@ -51048,10 +51048,10 @@
             "name": "Grand County High",
             "low": "9",
             "high": "12",
-            "url": "http://www.grand.k12.ut.us/highschool/index.html",
+            "url": "https://gchs.grandschools.org/",
             "lea": "Grand County School District",
             "leaShort": "Grand District",
-            "leaUrl": "http://www.grandschools.org/",
+            "leaUrl": "https://www.grandschools.org/",
             "leaType": "District",
             "alt": false
           }
@@ -51061,10 +51061,10 @@
             "name": "Grand Preschool",
             "low": "PK",
             "high": "K",
-            "url": "",
+            "url": "https://preschool.grandschools.org/",
             "lea": "Grand County School District",
             "leaShort": "Grand District",
-            "leaUrl": "http://www.grandschools.org/",
+            "leaUrl": "https://www.grandschools.org/",
             "leaType": "District",
             "alt": false
           }

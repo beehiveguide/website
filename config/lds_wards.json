@@ -61,5 +61,23 @@
     "url": "https://maps.churchofjesuschrist.org/wards/12513",
     "stake": "Green River Wyoming Stake",
     "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/507253"
+  },
+  "Castle Valley": {
+    "name": "Castle Valley Branch",
+    "url": "https://maps.churchofjesuschrist.org/wards/121606",
+    "stake": "Moab Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/506109"
+  },
+  "Thompson Springs": {
+    "name": "Green River Ward",
+    "url": "https://maps.churchofjesuschrist.org/wards/12009",
+    "stake": "Moab Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/506109"
+  },
+  "Westwater": {
+    "name": "Green River Ward",
+    "url": "https://maps.churchofjesuschrist.org/wards/12009",
+    "stake": "Moab Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/506109"
   }
 }
