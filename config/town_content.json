@@ -1058,7 +1058,7 @@
         "id": "schools",
         "title": "Schools",
         "before": "churches",
-        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/bruin-point-elementary\">Bruin Point Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) in Price.</p>"
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/bruin-point-elementary\">Bruin Point Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) in Price. East Carbon High School, opened in 1959, was closed in 2005.</p>"
       },
       {
         "id": "healthcare",
@@ -1070,7 +1070,7 @@
     "section_html": {
       "parks, cemeteries": {
         "title": "Parks",
-        "html": "<p>East Carbon has two parks: Columbia Park and East Carbon Park.</p>"
+        "html": "<p>Viking Park, Sunnyside Park and Columbia Park are located in East Carbon.</p>"
       },
       "churches": "<p>Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/9954\">East Carbon Ward</a>, in the <a href=\"https://maps.churchofjesuschrist.org/stakes/500615\">Price East Stake</a>.</p>\n<p>Other churches include <a href=\"https://notredameprice.org/missions/good-shepherd/\">Good Shepherd Catholic Church</a>, <a href=\"https://www.facebook.com/p/Calvary-Faith-Pentecostal-Church-of-God-100065022300398/\">Calvary Faith Pentecostal Church</a> and <a href=\"https://www.facebook.com/eastcarboncommunitychurch\">East Carbon Community Church</a>.</p>"
     },
@@ -1079,10 +1079,14 @@
         "park"
       ]
     },
-    "lead": "East Carbon merged with nearby Sunnyside in 2014.",
+    "lead": "East Carbon City combines three former coal towns. Sunnyside began as a coal camp in 1899. Columbia was built in 1922 by the Columbia Steel Company to house its miners. Dragerton was founded in 1942. Dragerton and Columbia merged in 1973 to form East Carbon, and the city merged with Sunnyside in 2014.",
     "sources": [
+      "<strong>Dragerton and mergers:</strong> <a href=\"https://www.eastcarboncity.org/about\">East Carbon City</a>",
+      "<strong>Columbia:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Sunnyside:</strong> <a href=\"http://www.riversimulator.org/Resources/History/UtahCounties/HistoryOfCarbonCounty1996Watt.pdf\">A History of Carbon County, by Ronald G. Watt</a>",
       "<strong>Merger:</strong> <a href=\"https://gis.utah.gov/newest-updates-to-the-municipal-boundaries\">Utah Geospatial Resource Center</a>"
-    ]
+    ],
+    "founded": "Incorporated in 1973"
   },
   "Wellington": {
     "section_html": {
