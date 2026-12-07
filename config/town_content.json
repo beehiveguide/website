@@ -1024,5 +1024,150 @@
     "section_html": {
       "police, fire": "<p>The <a href=\"https://grandcountyutah.net/240/Sheriff\">Grand County Sheriff's Office</a> serves the community. Westwater is part of the <a href=\"https://moabfiredepartment.org/\">Moab Valley Fire Protection District</a>.</p>"
     }
+  },
+  "East Carbon": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "before": "churches",
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/bruin-point-elementary\">Bruin Point Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) in Price.</p>"
+      },
+      {
+        "id": "healthcare",
+        "title": "Healthcare",
+        "before": "churches",
+        "html": "<p><a href=\"https://carbonmedicalservice.com/\">Carbon Medical Service</a> offers primary care, urgent care, dental care and behavioral health services at its Sunnyside Clinic.</p>"
+      }
+    ],
+    "section_html": {
+      "parks, cemeteries": {
+        "title": "Parks",
+        "html": "<p>East Carbon has two parks: Columbia Park and East Carbon Park.</p>"
+      },
+      "churches": "<p>Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/9954\">East Carbon Ward</a>, in the <a href=\"https://maps.churchofjesuschrist.org/stakes/500615\">Price East Stake</a>.</p>\n    <p>Other churches include <a href=\"https://www.facebook.com/p/Calvary-Faith-Pentecostal-Church-of-God-100065022300398/\">Calvary Faith Pentecostal Church</a>, <a href=\"https://www.facebook.com/eastcarboncommunitychurch\">East Carbon Community Church</a> and <a href=\"https://notredameprice.org/missions/good-shepherd/\">Good Shepherd Catholic Church</a>.</p>"
+    },
+    "keep_sources": {
+      "parks, cemeteries": [
+        "park"
+      ]
+    },
+    "lead": "East Carbon merged with nearby Sunnyside in 2014.",
+    "sources": [
+      "<strong>Merger:</strong> <a href=\"https://gis.utah.gov/newest-updates-to-the-municipal-boundaries\">Utah Geospatial Resource Center</a>"
+    ]
+  },
+  "Wellington": {
+    "section_html": {
+      "police, fire": "<p>The <a href=\"https://wellingtonutah.us/police-department.html\">Wellington Police Department</a> serves the city. <a href=\"https://www.wellingtonutah.gov/fire-department.html\">Wellington Fire &amp; Rescue</a> provides fire protection.</p>",
+      "churches": "<p>Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/14591\">Hillcrest Ward</a>, which has its own building, and the <a href=\"https://maps.churchofjesuschrist.org/wards/154822\">Coal Creek Ward</a> and <a href=\"https://maps.churchofjesuschrist.org/wards/13803\">Miller Creek Ward</a>, which share a chapel. The wards are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500615\">Price East Stake</a>.</p>\n    <p>Other churches include First Baptist Church.</p>",
+      "schools": {
+        "title": "Schools",
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/wellington-elementary\">Wellington Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) in Price.</p>"
+      }
+    },
+    "keep_sources": {
+      "schools": [
+        "grade-level"
+      ]
+    }
+  },
+  "Scofield": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
+      }
+    ]
+  },
+  "Kenilworth": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
+      }
+    ]
+  },
+  "Spring Glen": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
+      }
+    ]
+  },
+  "Carbonville": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
+      },
+      {
+        "id": "church",
+        "title": "Church",
+        "html": "<p>Churches include <a href=\"https://www.livinghopefoursquare.church/\">Living Hope Foursquare Church</a>.</p>"
+      }
+    ]
+  },
+  "Clear Creek (Carbon)": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "html": "<p>Clear Creek is within the boundaries of <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th), <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) in the Carbon School District.</p>"
+      }
+    ],
+    "section_html": {
+      "churches": {
+        "title": "Church",
+        "html": "<p>Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/9881\">Scofield Branch</a>, in the <a href=\"https://maps.churchofjesuschrist.org/stakes/513458\">Price West Stake</a>.</p>"
+      }
+    }
+  },
+  "Hiawatha": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "html": "<p>Hiawatha is within the boundaries of <a href=\"https://www.carbonschools.org/o/creekview-elementary\">Creekview Elementary</a> (prekindergarten-5th), <a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) in the Carbon School District.</p>"
+      }
+    ]
+  },
+  "Helper": {
+    "section_html": {
+      "schools": {
+        "title": "Schools",
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
+      },
+      "churches": "<p>Churches include <a href=\"http://www.newlifeutah.com/\">New Life Ministries Church</a>, <a href=\"https://stanthonyofpaduahelper.org/\">Saint Anthony of Padua Catholic Church</a>, <a href=\"https://www.facebook.com/p/Lost-Found-Ministries-Church-100079446523607/\">Lost &amp; Found Ministries Church</a> and the Church of Jesus Christ of Latter-day Saints.</p>"
+    },
+    "keep_sources": {
+      "schools": [
+        "grade-level"
+      ]
+    },
+    "keep_osm": true
+  },
+  "West Wood": {
+    "add_sections": [
+      {
+        "id": "schools",
+        "title": "Schools",
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/creekview-elementary\">Creekview Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) in Price.</p>"
+      }
+    ],
+    "section_html": {
+      "churches": "<p>Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/111449\">Westwood Ward</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/11444\">Gordon Creek Ward</a>, which share a building. The wards are part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/513458\">Price West Stake</a>.</p>"
+    }
+  },
+  "Price": {
+    "section_html": {
+      "churches": "<ul class=\"col-list\">\n      <li><a href=\"https://www.google.com/maps/search/Ascension+St.+Matthew%E2%80%99s+Church+PRICE/@39.608818,-110.783897,17z\">Ascension St. Matthew’s Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Assembly+of+God+Church+PRICE/@39.597744,-110.801270,17z\">Assembly of God Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Assumption+Greek+Orthodox+Church+PRICE/@39.598328,-110.806938,17z\">Assumption Greek Orthodox Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Carbon+Emery+Church+of+Christ+PRICE/@39.553410,-110.756180,17z\">Carbon Emery Church of Christ</a></li>\n      <li><a href=\"https://www.google.com/maps/search/First+Baptist+Church+PRICE/@39.602146,-110.804993,17z\">First Baptist Church</a></li>\n      <li><a href=\"https://www.livinghopefoursquare.church/\">Living Hope Foursquare Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Notre+Dame+de+Lourdes+Catholic+Church+PRICE/@39.602642,-110.810898,17z\">Notre Dame de Lourdes Catholic Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Price+Chapel+PRICE/@39.600464,-110.819977,17z\">Price Chapel</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Price+United+Methodist+Church+PRICE/@39.599846,-110.807022,17z\">Price United Methodist Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Spanish+Assembly+of+God+Church+PRICE/@39.594074,-110.798203,17z\">Spanish Assembly of God Church</a></li>\n      <li><a href=\"https://maps.churchofjesuschrist.org/search?q=Price%20utah\">The Church of Jesus Christ of Latter-day Saints</a> (6 meetinghouses)</li>\n      <li><a href=\"https://www.google.com/maps/search/The+Church+of+Jesus+Christ+of+Latter-Day+Saints+Price+Institute+PRICE/@39.606377,-110.803162,17z\">The Church of Jesus Christ of Latter-Day Saints Price Institute</a></li>\n    </ul>"
+    },
+    "keep_osm": true
   }
 }

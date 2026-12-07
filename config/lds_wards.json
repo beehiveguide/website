@@ -79,5 +79,29 @@
     "url": "https://maps.churchofjesuschrist.org/wards/12009",
     "stake": "Moab Stake",
     "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/506109"
+  },
+  "Scofield": {
+    "name": "Scofield Branch",
+    "url": "https://maps.churchofjesuschrist.org/wards/9881",
+    "stake": "Price West Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/513458"
+  },
+  "Kenilworth": {
+    "name": "Helper Ward",
+    "url": "https://maps.churchofjesuschrist.org/wards/12084",
+    "stake": "Price West Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/513458"
+  },
+  "Spring Glen": {
+    "name": "Spring Glen Ward",
+    "url": "https://maps.churchofjesuschrist.org/wards/166642",
+    "stake": "Price West Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/513458"
+  },
+  "Clear Creek (Carbon)": {
+    "name": "Scofield Branch",
+    "url": "https://maps.churchofjesuschrist.org/wards/9881",
+    "stake": "Price West Stake",
+    "stakeUrl": "https://maps.churchofjesuschrist.org/stakes/513458"
   }
 }

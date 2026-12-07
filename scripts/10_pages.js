@@ -1916,7 +1916,7 @@ function servicesHtml(t) {
     shown: sections.map(([, word]) => word),
     labels: sections.flatMap(([, , , labels]) => labels),
     // "Churches" or "Places of worship", credited to OpenStreetMap
-    osm: !(custom && custom.sections) && sections.some(([, word]) => word === "churches") && churchItems(t).total > 0 && !byTown(ldsWards, t) && !(byTown(townContent, t) && byTown(townContent, t).section_html && byTown(townContent, t).section_html.churches)
+    osm: !(custom && custom.sections) && sections.some(([, word]) => word === "churches") && churchItems(t).total > 0 && !byTown(ldsWards, t) && (!(byTown(townContent, t) && byTown(townContent, t).section_html && byTown(townContent, t).section_html.churches) || (byTown(townContent, t) && byTown(townContent, t).keep_osm))
       ? (() => {
           const ci = churchItems(t);
           const one = ci.total === 1;

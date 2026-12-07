@@ -74,9 +74,13 @@
     "Helen M. Knight School": "https://hmk.grandschools.org/",
     "Margaret L. Hopkin Middle School": "https://gcms.grandschools.org/",
     "Grand County High": "https://gchs.grandschools.org/",
-    "Moab Charter School": "https://moab.athenianschools.com/"
+    "Moab Charter School": "https://moab.athenianschools.com/",
+    "Wellington School": "https://www.carbonschools.org/o/wellington-elementary",
+    "Bruin Point School": "https://www.carbonschools.org/o/bruin-point-elementary"
   },
   "_names": {
-    "Ashley Valley Educ. Ctr.": "Ashley Valley Education Center"
+    "Ashley Valley Educ. Ctr.": "Ashley Valley Education Center",
+    "Wellington School": "Wellington Elementary",
+    "Bruin Point School": "Bruin Point Elementary"
   }
 }

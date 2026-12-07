@@ -91,5 +91,59 @@
     "url": "https://moabfiredepartment.org/",
     "override": true,
     "note": "Hand-set; the other UGRC fire stations with a Moab address are left out."
+  },
+  "East Carbon": {
+    "name": "East Carbon Fire Department",
+    "url": "https://www.facebook.com/p/East-Carbon-Fire-Department-61574696819310/",
+    "override": true,
+    "note": "Hand-set."
+  },
+  "Clear Creek (Carbon)": {
+    "name": "Helper Fire Department",
+    "url": "https://www.facebook.com/helperutahfire/",
+    "override": true,
+    "note": "Hand-set."
+  },
+  "Helper": {
+    "name": "Helper Fire Department",
+    "url": "https://www.facebook.com/helperutahfire/",
+    "override": true,
+    "note": "Hand-set."
+  },
+  "Spring Glen": {
+    "name": "Helper Fire Department",
+    "url": "https://www.facebook.com/helperutahfire/",
+    "override": true,
+    "note": "Hand-set."
+  },
+  "Kenilworth": {
+    "name": "Helper Fire Department",
+    "url": "https://www.facebook.com/helperutahfire/",
+    "override": true,
+    "note": "Hand-set."
+  },
+  "Carbonville": {
+    "name": "Price City Fire Department",
+    "url": "https://www.priceutah.gov/fire-department.html",
+    "override": true,
+    "note": "Hand-set."
+  },
+  "West Wood": {
+    "name": "Price City Fire Department",
+    "url": "https://www.priceutah.gov/fire-department.html",
+    "override": true,
+    "note": "Hand-set."
+  },
+  "Price": {
+    "name": "Price City Fire Department",
+    "url": "https://www.priceutah.gov/fire-department.html",
+    "override": true,
+    "note": "Hand-set."
+  },
+  "Hiawatha": {
+    "name": "Price City Fire Department",
+    "url": "https://www.priceutah.gov/fire-department.html",
+    "override": true,
+    "note": "Hand-set."
   }
 }

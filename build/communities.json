@@ -19305,7 +19305,7 @@
         {
           "name": "East Carbon Police Department",
           "note": "",
-          "url": ""
+          "url": "https://eastcarbonpolice.org/"
         }
       ]
     },
@@ -97691,10 +97691,10 @@
       "schools": {
         "ELEM": [
           {
-            "name": "Wellington School",
+            "name": "Wellington Elementary",
             "low": "PK",
             "high": "5",
-            "url": "http://www.carbonschools.org/Wellington.cfm",
+            "url": "https://www.carbonschools.org/o/wellington-elementary",
             "lea": "Carbon School District",
             "leaShort": "Carbon District",
             "leaUrl": "http://www.carbonschools.org/",
