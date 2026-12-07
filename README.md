@@ -181,7 +181,7 @@ The bedrock, hardpan and claypan sentences say "in places" (not "in some areas,"
 
 ## Social Links
 
-The footer icons and the Social Media list on the contact page both come from `social` in `config/site.json`, in the order listed (now Instagram, YouTube, Bluesky). Each entry has a `name` and a `url`.
+The footer icons and the Social Media list on the contact page both come from `social` in `config/site.json`, in the order listed (now Instagram, Bluesky, YouTube). Each entry has a `name` and a `url`.
 
 To add a channel:
 
