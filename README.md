@@ -179,6 +179,19 @@ The bedrock, hardpan and claypan sentences say "in places" (not "in some areas,"
 - **Reservations:** Census reservation boundaries come from TIGERweb (https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/AIANNHA/MapServer, layer 2), queried for Utah and saved as GeoJSON. `06_services.js` gives every community inside a reservation that reservation's tribal police (`config/tribal_police.json`). UGRC's own tribal police areas cover only scattered trust land, so they aren't used.
 - **Fixing a value in a source:** Don't edit the source file. Add the fix to `config/corrections.json` with a note on why. Cemetery years that look wrong go under `cemetery_years` (`cemetery`, `city`, `year`; an empty year hides it).
 
+## Social Links
+
+The footer icons and the Social Media list on the contact page both come from `social` in `config/site.json`, in the order listed (now Instagram, YouTube, Bluesky). Each entry has a `name` and a `url`.
+
+To add a channel:
+
+1. Save its icon as `templates/parts/icons/<name in lowercase>.svg`, like `bluesky.svg`. The build finds the file by the entry's `name`, so the two must match. Use `viewBox="0 0 640 640"`, `aria-hidden="true"`, `focusable="false"` and `fill="currentColor"` on the paths, as in the other icons. Font Awesome Free icons are CC BY 4.0, so keep their comment in the file.
+2. Add the entry to `social` in `config/site.json`, where it should appear.
+3. Add the channel to the credit comment in `templates/parts/footer.html`.
+4. Run `npm run pages`.
+
+To hide a channel without losing it, remove its entry from `social` and keep the icon file. Mastodon (`https://mastodon.social/@beehiveguide`) and Threads (`https://www.threads.com/@beehiveguide`) are hidden this way.
+
 ## Blog
 
 The blog page is `blog.html` (served at `/blog`), listing the posts newest first. Posts are in `blog/`.

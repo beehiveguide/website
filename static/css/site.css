@@ -1411,6 +1411,9 @@ a.marker-link:focus {
 .house-threads .house-btn {
   background-color: #000;
 }
+.house-bluesky .house-btn {
+  background-color: #0070e0;
+}
 .affiliate-caption {
   margin: 0.4rem 0 0;
   font-size: 0.85rem;

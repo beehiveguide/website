@@ -15,12 +15,12 @@
       "url": "https://www.instagram.com/beehiveguide/"
     },
     {
-      "name": "Threads",
-      "url": "https://www.threads.com/@beehiveguide"
-    },
-    {
       "name": "YouTube",
       "url": "https://www.youtube.com/@beehiveguide"
+    },
+    {
+      "name": "Bluesky",
+      "url": "https://bsky.app/profile/beehiveguide.bsky.social"
     }
   ],
   "ads": {
