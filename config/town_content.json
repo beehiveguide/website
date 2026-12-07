@@ -888,6 +888,12 @@
         "title": "Community Events",
         "before": "parks, cemeteries",
         "html": "<p>The <a href=\"https://www.westernpark.org/uintahcountyfair\">Uintah County Fair</a> is held each August. It includes livestock shows, 4-H exhibits, a car show, a barbecue competition and concerts.</p><p>The <a href=\"https://vernalrodeo.com/\">Dinosaur Roundup Rodeo</a> is held on Father's Day weekend in June. The professional rodeo runs three nights and dates back to 1924. It also has a royalty pageant, mutton bustin' and a mechanical bull.</p>"
+      },
+      {
+        "id": "museums",
+        "title": "Museums",
+        "before": "libraries",
+        "html": "<p>Museums include the <a href=\"https://stateparks.utah.gov/parks/utah-field-house/\">Utah Field House of Natural History State Park Museum</a>, which covers natural history, the <a href=\"https://themuc.org/\">Museum of Uintah County</a>, which preserves the heritage of the Uinta Basin, and the <a href=\"https://isdup.org/museum/satellite-museum-directory/\">Uintah County DUP Museum</a>. The <a href=\"https://history.uintah.gov/\">Uintah County Regional History Center</a> is also in Vernal.</p>"
       }
     ]
   },
@@ -937,6 +943,12 @@
         "title": "Schools",
         "before": "churches",
         "html": "<p>Jensen students attend <a href=\"https://www.uintah.net/o/des/\">Davis Elementary</a> (kindergarten-5th), <a href=\"https://www.uintah.net/o/vms/\">Vernal Middle School</a> (6th-8th) and <a href=\"https://www.uintah.net/o/uhs/\">Uintah High School</a> (9th-12th) in <a href=\"vernal.html\">Vernal</a>. The schools are part of the <a href=\"https://www.uintah.net/\">Uintah School District</a>.</p>"
+      },
+      {
+        "id": "museum",
+        "title": "Museum",
+        "before": "parks, cemeteries",
+        "html": "<p>The <a href=\"https://www.nps.gov/dino/planyourvisit/quarry-exhibit-hall.htm\">Quarry Exhibit Hall</a> at Dinosaur National Monument displays a wall of about 1,500 dinosaur bones. It is outside Jensen.</p>"
       }
     ]
   },
@@ -1070,7 +1082,14 @@
       "schools": [
         "grade-level"
       ]
-    }
+    },
+    "add_sections": [
+      {
+        "id": "outdoor-rec",
+        "title": "Outdoor Recreation",
+        "html": "<p>Wellington is the southern gateway to <a href=\"https://www.blm.gov/visit/9-mile-canyon\">Nine Mile Canyon</a>, known for its petroglyphs, historic ranches and hiking.</p>"
+      }
+    ]
   },
   "Scofield": {
     "add_sections": [
@@ -1196,8 +1215,8 @@
       },
       {
         "id": "cemeteries",
-        "title": "Cemetery",
-        "html": "<p>Mountain View Cemetery (1900) is located in Helper.</p>",
+        "title": "Cemeteries",
+        "html": "<p>Mountain View Cemetery (1900) is located in Helper. Castle Gate Cemetery (1891), north of Helper, is a remnant of the former mining town of Castle Gate and holds many of the victims of the <a href=\"https://historytogo.utah.gov/castle-gate\">1924 Castle Gate Mine disaster</a>.</p>",
         "before": "schools"
       }
     ]
@@ -1216,8 +1235,44 @@
   },
   "Price": {
     "section_html": {
-      "churches": "<ul class=\"col-list\">\n      <li><a href=\"https://www.google.com/maps/search/Ascension+St.+Matthew%E2%80%99s+Church+PRICE/@39.608818,-110.783897,17z\">Ascension St. Matthew’s Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Assembly+of+God+Church+PRICE/@39.597744,-110.801270,17z\">Assembly of God Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Assumption+Greek+Orthodox+Church+PRICE/@39.598328,-110.806938,17z\">Assumption Greek Orthodox Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Carbon+Emery+Church+of+Christ+PRICE/@39.553410,-110.756180,17z\">Carbon Emery Church of Christ</a></li>\n      <li><a href=\"https://www.google.com/maps/search/First+Baptist+Church+PRICE/@39.602146,-110.804993,17z\">First Baptist Church</a></li>\n      <li><a href=\"https://www.livinghopefoursquare.church/\">Living Hope Foursquare Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Notre+Dame+de+Lourdes+Catholic+Church+PRICE/@39.602642,-110.810898,17z\">Notre Dame de Lourdes Catholic Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Price+Chapel+PRICE/@39.600464,-110.819977,17z\">Price Chapel</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Price+United+Methodist+Church+PRICE/@39.599846,-110.807022,17z\">Price United Methodist Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Spanish+Assembly+of+God+Church+PRICE/@39.594074,-110.798203,17z\">Spanish Assembly of God Church</a></li>\n      <li><a href=\"https://maps.churchofjesuschrist.org/search?q=Price%20utah\">The Church of Jesus Christ of Latter-day Saints</a> (6 meetinghouses)</li>\n      <li><a href=\"https://www.google.com/maps/search/The+Church+of+Jesus+Christ+of+Latter-Day+Saints+Price+Institute+PRICE/@39.606377,-110.803162,17z\">The Church of Jesus Christ of Latter-Day Saints Price Institute</a></li>\n    </ul>"
+      "churches": "<ul class=\"col-list\">\n      <li><a href=\"https://www.ascensionstmatthewsprice.org/\">Ascension St. Matthew’s Church</a></li>\n      <li><a href=\"https://www.google.com/maps/search/Assembly+of+God+Church+PRICE/@39.597744,-110.801270,17z\">Assembly of God Church</a></li>\n      <li><a href=\"https://www.agoc.ut.goarch.org/\">Assumption Greek Orthodox Church</a></li>\n      <li><a href=\"https://carbonemerychurchofchrist.org/\">Carbon Emery Church of Christ</a></li>\n      <li><a href=\"https://www.fbcprice.net/\">First Baptist Church</a></li>\n      <li><a href=\"https://www.livinghopefoursquare.church/\">Living Hope Foursquare Church</a></li>\n      <li><a href=\"https://www.notredameprice.org/\">Notre Dame de Lourdes Catholic Church</a></li>\n      <li><a href=\"https://pricechapel.org/\">Price Chapel</a></li>\n      <li><a href=\"https://www.facebook.com/Price.UMC/\">Price United Methodist Church</a></li>\n      <li><a href=\"https://www.facebook.com/pages/Spanish-Assembly-of-God-Church/142907769074363\">Spanish Assembly of God Church</a></li>\n      <li><a href=\"https://maps.churchofjesuschrist.org/search?q=Price%20utah\">The Church of Jesus Christ of Latter-day Saints</a> (6 meetinghouses)</li>\n      <li><a href=\"https://www.google.com/maps/search/The+Church+of+Jesus+Christ+of+Latter-Day+Saints+Price+Institute+PRICE/@39.606377,-110.803162,17z\">The Church of Jesus Christ of Latter-Day Saints Price Institute</a></li>\n    </ul>",
+      "airports": "<p>The <a href=\"https://www.carbon.utah.gov/amenity/airport/\">Carbon County Regional Airport (Buck Davis Field)</a> serves the area.</p>",
+      "parks, cemeteries": {
+        "title": "Parks and Recreation",
+        "html": "<p>Price's <a href=\"https://www.priceutah.gov/city-parks.html\">parks and recreation facilities</a> include:</p>\n<ul class=\"col-list mb-3\"><li>Cove Basin Park</li><li>Flintstone Park</li><li>Heritage Park</li><li>Peace Garden</li><li>Pioneer Park</li><li>Rose Park</li><li>South Park</li><li>Terrace Hills Park</li><li>Washington Park</li><li>Atwood Baseball Complex</li><li>Basso Dino-Mine Park</li><li>Carbon County Sports Complex</li></ul>\n<p>The <a href=\"https://www.priceutah.gov/desert-wave-pool.html\">Desert Wave Pool</a> is a public pool with a wave feature. The <a href=\"https://www.carboncountryclub.com/\">Carbon Country Club</a> golf course, between Price and Helper, is open to the public.</p>"
+      },
+      "libraries": "<p>The <a href=\"https://www.priceutah.gov/library.html\">Price City Library</a> is located in the city.</p>"
     },
-    "keep_osm": true
+    "keep_osm": true,
+    "keep_sources": {
+      "parks, cemeteries": [
+        "park",
+        "cemetery"
+      ]
+    },
+    "add_sections": [
+      {
+        "id": "museums",
+        "title": "Museums",
+        "before": "libraries",
+        "html": "<p>Museums include the <a href=\"https://eastern.usu.edu/prehistoric-museum/\">Prehistoric Museum</a> at Utah State University Eastern, which covers the fossil and prehistoric human records of eastern Utah, and the <a href=\"https://www.brynerpioneermuseum.com/history.html\">Bryner Pioneer Museum</a>, in an adobe house built in 1892.</p>"
+      },
+      {
+        "id": "events",
+        "title": "Community Events",
+        "before": "parks, cemeteries",
+        "html": "<p>The <a href=\"https://www.priceutah.gov/renaissance-fair.html\">Price City Renaissance Festival</a> is held each spring in Washington Park and Pioneer Park. The <a href=\"https://www.carbonutahfair.com/\">Carbon County Fair</a> is held in early June. The <a href=\"https://www.carbon.utah.gov/event/greek-festival-4/\">Greek Festival</a> is held in mid-July at the Assumption Greek Orthodox Church. <a href=\"https://www.priceutah.gov/international-days.html\">Price City International Days</a> is held in late July or early August. It celebrates the many cultures that shaped the community.</p>"
+      },
+      {
+        "id": "cemeteries",
+        "title": "Cemeteries",
+        "before": "schools",
+        "html": "<p>Municipal cemeteries are <a href=\"https://www.priceutah.gov/cemeteries.html\">Price City Cemetery</a> (1886) and <a href=\"https://www.priceutah.gov/cemeteries.html\">Cliffview Cemetery</a> (1995).</p>"
+      }
+    ],
+    "schools_html": "<h3 class=\"h4 mt-0 mb-2\">Preschool and Elementary Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/creekview-elementary\">Creekview Elementary</a> (prekindergarten-5th) and <a href=\"https://www.carbonschools.org/o/castle-heights-elementary\">Castle Heights Elementary</a> (kindergarten-5th) are part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>.</p>\n    <h3 class=\"h4 mt-0 mb-2\">Middle and High Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) are part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>.</p>\n    <h3 class=\"h4 mt-0 mb-2\">Other Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/castle-valley-center/\">Castle Valley Center</a> (prekindergarten-12th) is part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>. <a href=\"http://www.pcaschool.com\">Pinnacle Canyon Academy</a> (prekindergarten-12th) is a charter school. <a href=\"https://www.rucd.org/schools/carbon-county/\">Rural Utah Child Development Head Start</a> is a prekindergarten program.</p>",
+    "hide_sections": [
+      "trails"
+    ]
   }
 }
