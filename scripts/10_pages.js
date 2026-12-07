@@ -1979,6 +1979,34 @@ function servicesWithAds(services, hasGrowing) {
   };
 }
 
+// Meta and social description for a town page: "Town in Uintah County with
+// population, gardening, government, ... info." It lists the sections the page
+// actually has (read from its h2 headings, in page order), so a town without
+// a library or Growing Info doesn't claim them. A heading with a City or Town
+// in front of Government says "government"; a plain "Government and Services"
+// (special districts, no city hall) says "services".
+const DESC_WORDS = {
+  "growing info": "gardening",
+  "parks and recreation": "parks",
+  "community events": "events",
+  "church": "churches",
+  "businesses and services": "businesses",
+};
+function townDescription(t, html, pop) {
+  const skip = new Set(["community facts", "map", "sources", "privacy choices", "nearby communities"]);
+  const words = [];
+  if (pop) words.push("population");
+  for (const m of html.matchAll(/<h2[^>]*>([^<]*)<\/h2>/g)) {
+    const title = m[1].replace(/&amp;/g, "&").replace(/\s*\(.*\)\s*$/, "").trim().toLowerCase();
+    if (!title || skip.has(title)) continue;
+    let w = DESC_WORDS[title] || title;
+    if (/government/.test(title)) w = /^(city|town) government/.test(title) ? "government" : "services";
+    if (!words.includes(w)) words.push(w);
+  }
+  const kind = capFirst(placeWord(t).replace(/^the /, ""));
+  return `${kind} in ${t.county} County with ${listText(words)} info.`;
+}
+
 function buildPage(t) {
   seenTownLinks = new Set();
   if (t.elevationFt !== null && t.elevationFt >= GROWING_MAX_FT)
@@ -2260,7 +2288,7 @@ function buildPage(t) {
     "shadow",
     true,
     {
-      description: `Community profile for ${esc(t.name)}, Utah, in ${t.county} County. Location, population, postal, phone and gardening info.`,
+      description: townDescription(t, html, pop),
       path: `communities/${fileName(t)}`,
       crumb: place,
       jsonLd: {
