@@ -1163,7 +1163,7 @@
     "section_html": {
       "schools": {
         "title": "Schools",
-        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
+        "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th) and middle school students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th), both in Helper. High school students attend <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) in Price.</p>"
       },
       "churches": "<p>Churches include <a href=\"http://www.newlifeutah.com/\">New Life Ministries Church</a>, <a href=\"https://stanthonyofpaduahelper.org/\">Saint Anthony of Padua Catholic Church</a>, <a href=\"https://www.facebook.com/p/Lost-Found-Ministries-Church-100079446523607/\">Lost &amp; Found Ministries Church</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/12084\">Helper Ward</a> of the Church of Jesus Christ of Latter-day Saints, in the <a href=\"https://maps.churchofjesuschrist.org/stakes/513458\">Price West Stake</a>.</p>",
       "parks, cemeteries": {
@@ -1196,8 +1196,8 @@
       },
       {
         "id": "cemeteries",
-        "title": "Cemeteries",
-        "html": "<p>Cemeteries include Castle Gate Cemetery (1891) and Mountain View Cemetery (1900).</p>",
+        "title": "Cemetery",
+        "html": "<p>Mountain View Cemetery (1900) is located in Helper.</p>",
         "before": "schools"
       }
     ]
