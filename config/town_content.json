@@ -1078,8 +1078,30 @@
         "id": "schools",
         "title": "Schools",
         "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
+      },
+      {
+        "id": "events",
+        "title": "Community Events",
+        "before": "parks, cemeteries",
+        "html": "<p><a href=\"https://www.scofieldpleasantvalleydays.com/\">Scofield Pleasant Valley Days</a> is held on the Fourth of July weekend. The <a href=\"https://www.scofieldpleasantvalleydays.com/outlaw-car-show.html\">Outlaw Car Show</a> is held the Saturday before Labor Day.</p>"
+      },
+      {
+        "id": "businesses",
+        "title": "Businesses and Services",
+        "html": "<p><a href=\"https://www.facebook.com/ScofieldUTStore/\">KJ's Catch N Snack</a> is a small gas station, store and restaurant that includes the Lazy Anchor Campground.</p>"
       }
-    ]
+    ],
+    "section_html": {
+      "parks, cemeteries": {
+        "title": "Parks and Cemeteries",
+        "html": "<p>Scofield has a town park with a pavilion. The Scofield Cemetery is located in the community.</p>"
+      }
+    },
+    "keep_sources": {
+      "parks, cemeteries": [
+        "cemetery"
+      ]
+    }
   },
   "Kenilworth": {
     "add_sections": [
@@ -1143,14 +1165,42 @@
         "title": "Schools",
         "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
       },
-      "churches": "<p>Churches include <a href=\"http://www.newlifeutah.com/\">New Life Ministries Church</a>, <a href=\"https://stanthonyofpaduahelper.org/\">Saint Anthony of Padua Catholic Church</a>, <a href=\"https://www.facebook.com/p/Lost-Found-Ministries-Church-100079446523607/\">Lost &amp; Found Ministries Church</a> and the Church of Jesus Christ of Latter-day Saints.</p>"
+      "churches": "<p>Churches include <a href=\"http://www.newlifeutah.com/\">New Life Ministries Church</a>, <a href=\"https://stanthonyofpaduahelper.org/\">Saint Anthony of Padua Catholic Church</a>, <a href=\"https://www.facebook.com/p/Lost-Found-Ministries-Church-100079446523607/\">Lost &amp; Found Ministries Church</a> and the <a href=\"https://maps.churchofjesuschrist.org/wards/12084\">Helper Ward</a> of the Church of Jesus Christ of Latter-day Saints, in the <a href=\"https://maps.churchofjesuschrist.org/stakes/513458\">Price West Stake</a>.</p>",
+      "parks, cemeteries": {
+        "title": "Parks and Recreation",
+        "html": "<p>Helper's <a href=\"https://www.helpercity.gov/copy-of-city-indoor-places\">parks and recreation facilities</a> include:</p>\n<ul class=\"col-list mb-3\"><li>Main Street Park</li><li>City Park</li><li>Locust Street Park and Pavilion</li><li>Boulder Playground</li><li>River Pavilion</li><li>Helper Riverwalk</li><li>Gigliotti Pond</li><li>Helper City Pool</li><li>Walt Borla Field</li><li>Ernie Gardner Field</li><li>Heritage Field</li></ul>"
+      },
+      "libraries": "<p>The <a href=\"https://helper.lib.utah.gov/\">Helper City Library</a> is located in the city.</p>"
     },
     "keep_sources": {
       "schools": [
         "grade-level"
+      ],
+      "parks, cemeteries": [
+        "cemetery"
       ]
     },
-    "keep_osm": true
+    "keep_osm": true,
+    "add_sections": [
+      {
+        "id": "museum",
+        "title": "Museum",
+        "before": "libraries",
+        "html": "<p>The <a href=\"https://www.helpercity.gov/museum\">Helper Museum</a> covers the mining and railroad history of Carbon County.</p>"
+      },
+      {
+        "id": "events",
+        "title": "Community Events",
+        "before": "parks, cemeteries",
+        "html": "<p><a href=\"https://www.facebook.com/HelpersFirstFriday\">First Fridays</a> are held April through October. The <a href=\"https://helperartsfestival.com/\">Helper Arts Festival</a> is held in August. <a href=\"https://www.utahschristmastown.com/\">Utah's Christmas Town</a> is held over three weekends around Thanksgiving. Events include a craft fair, an electric light parade and fireworks.</p>"
+      },
+      {
+        "id": "cemeteries",
+        "title": "Cemeteries",
+        "html": "<p>Cemeteries include Castle Gate Cemetery (1891) and Mountain View Cemetery (1900).</p>",
+        "before": "schools"
+      }
+    ]
   },
   "West Wood": {
     "add_sections": [
