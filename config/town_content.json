@@ -1170,7 +1170,18 @@
         "title": "Church",
         "html": "<p>Churches include <a href=\"https://www.livinghopefoursquare.church/\">Living Hope Foursquare Church</a>.</p>"
       }
-    ]
+    ],
+    "section_html": {
+      "parks, cemeteries": {
+        "title": "Cemetery",
+        "html": "<p>Carbonville Cemetery dates to 1901.</p>"
+      }
+    },
+    "keep_sources": {
+      "parks, cemeteries": [
+        "cemetery"
+      ]
+    }
   },
   "Clear Creek (Carbon)": {
     "add_sections": [

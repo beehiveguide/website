@@ -884,6 +884,19 @@
       "alt": "Kings Camo",
       "verified": false,
       "sizeKb": 12
+    },
+    {
+      "brand": "Stand 4 Socks",
+      "name": "300x250 side",
+      "width": 300,
+      "height": 250,
+      "shape": "side",
+      "href": "https://www.awin1.com/cread.php?s=4883004&v=128989&q=613391&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4883004&v=128989&q=613391&r=3149357",
+      "alt": "Stand 4 Socks",
+      "verified": true,
+      "sizeKb": 24,
+      "bare": true
     }
   ],
   "text": [
@@ -1091,6 +1104,9 @@
       "general"
     ],
     "Kings Camo": [
+      "general"
+    ],
+    "Stand 4 Socks": [
       "general"
     ]
   },
