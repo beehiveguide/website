@@ -1156,7 +1156,18 @@
         "title": "Schools",
         "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
       }
-    ]
+    ],
+    "section_html": {
+      "parks, cemeteries": {
+        "title": "Cemeteries",
+        "html": "<p>Cemeteries include Central Cemetery, Spring Glen Cemetery (closed in 2004) and Haycock Cemetery, which is on private land.</p>"
+      }
+    },
+    "keep_sources": {
+      "parks, cemeteries": [
+        "cemetery"
+      ]
+    }
   },
   "Carbonville": {
     "add_sections": [
@@ -1296,7 +1307,7 @@
         "id": "cemeteries",
         "title": "Cemeteries",
         "before": "schools",
-        "html": "<p>Municipal cemeteries are <a href=\"https://www.priceutah.gov/cemeteries.html\">Price City Cemetery</a> (1886) and <a href=\"https://www.priceutah.gov/cemeteries.html\">Cliffview Cemetery</a> (1995).</p>"
+        "html": "<p><a href=\"https://www.priceutah.gov/cemeteries.html\">Price City Cemetery</a> (1886) and <a href=\"https://www.priceutah.gov/cemeteries.html\">Cliffview Cemetery</a> (1995) are located in the city. The Grames-Powell Cemetery and Whitmore Cemetery are private family cemeteries. The Mead Fister Peterson Cemetery is another historical cemetery.</p>"
       }
     ],
     "schools_html": "<h3 class=\"h4 mt-0 mb-2\">Preschool and Elementary Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/creekview-elementary\">Creekview Elementary</a> (prekindergarten-5th) and <a href=\"https://www.carbonschools.org/o/castle-heights-elementary\">Castle Heights Elementary</a> (kindergarten-5th) are part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>.</p>\n    <h3 class=\"h4 mt-0 mb-2\">Middle and High Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) are part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>.</p>\n    <h3 class=\"h4 mt-0 mb-2\">Other Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/castle-valley-center/\">Castle Valley Center</a> (prekindergarten-12th) is part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>. <a href=\"http://www.pcaschool.com\">Pinnacle Canyon Academy</a> (prekindergarten-12th) is a charter school. <a href=\"https://www.rucd.org/schools/carbon-county/\">Rural Utah Child Development Head Start</a> is a prekindergarten program.</p>",

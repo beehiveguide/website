@@ -897,6 +897,18 @@
       "verified": true,
       "sizeKb": 24,
       "bare": true
+    },
+    {
+      "brand": "Stand 4 Socks",
+      "name": "300x50 banner",
+      "width": 300,
+      "height": 50,
+      "shape": "banner",
+      "href": "https://www.awin1.com/cread.php?s=4883047&v=128989&q=613391&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=4883047&v=128989&q=613391&r=3149357",
+      "alt": "Stand 4 Socks",
+      "verified": true,
+      "sizeKb": 9
     }
   ],
   "text": [
