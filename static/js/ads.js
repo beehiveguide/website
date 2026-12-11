@@ -217,10 +217,12 @@
     // On phones a 728 x 90 picture shrinks until its words can't be read, so
     // phones get the banners that put copy in real text beside a logo
     const phone = window.matchMedia("(max-width: 767.98px)").matches;
-    const phoneBanners = phone ? D.banners.filter((b) => b.text || b.logoSrc) : [];
-    const fit = phoneBanners.length ? phoneBanners : D.banners.filter((b) => si === 0 || !b.text);
+    // A banner with "phone": true in awin.json (such as a 300 x 50) shows on phones only
+    const phoneBanners = phone ? D.banners.filter((b) => b.text || b.logoSrc || b.phone) : [];
+    const deskBanners = D.banners.filter((b) => !b.phone);
+    const fit = phoneBanners.length ? phoneBanners : deskBanners.filter((b) => si === 0 || !b.text);
     const open = fit.filter((b) => !used.has(b.brand));
-    const pool = open.length ? open : fit.length ? fit : D.banners;
+    const pool = open.length ? open : fit.length ? fit : deskBanners.length ? deskBanners : D.banners;
     const wpool = pool.flatMap((b) => Array(Math.max(1, Math.floor(bw[b.brand] || 1))).fill(b));
     const bn = at(wpool, c + si);
     used.add(bn.brand);

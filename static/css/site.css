@@ -1041,10 +1041,11 @@ a.marker-link:focus {
   }
 }
 
-/* Phones: more room between the copyright line and the social icons
-   when they wrap */
+/* Phones: copyright line on top, social icons centered on their own line */
 @media (max-width: 767.98px) {
   footer .container {
+    flex-direction: column;
+    justify-content: center;
     row-gap: 0.75rem;
   }
 }
