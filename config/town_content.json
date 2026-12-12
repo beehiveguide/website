@@ -1143,6 +1143,12 @@
   "Kenilworth": {
     "add_sections": [
       {
+        "id": "parks",
+        "title": "Park",
+        "before": "schools",
+        "html": "<p>A small park in Kenilworth has a swing set, picnic table, flagpole and <a href=\"https://www.hmdb.org/m.asp?m=265631\">historical marker</a>.</p>"
+      },
+      {
         "id": "schools",
         "title": "Schools",
         "html": "<p>Area elementary students attend <a href=\"https://www.carbonschools.org/o/sally-mauro-elementary\">Sally Mauro Elementary</a> (prekindergarten-5th). Older students attend <a href=\"https://www.carbonschools.org/o/helper-middle-school\">Helper Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th).</p>"
