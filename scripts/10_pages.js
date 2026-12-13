@@ -2205,6 +2205,8 @@ function buildPage(t) {
     "{Day Month, Year}": DATE_MARK, // set below, once the content is final
     "{Site Name}": esc(site.name),
     "{Home URL}": link("../index.html"),
+    // Fully hand-written towns can name an author (town_content.json "author"); the rest are by the site
+    "{Byline}": custom && custom.author ? esc(custom.author) : `<a href="${link("../index.html")}" class="link-dark">${esc(site.name)}</a>`,
     "{Community Profiles URL}": COMMUNITY_PROFILES_URL,
     "{Nearby Items}": nearbyItems(t),
     "{Map Page URL}": mapUrl(t, "../"),
