@@ -97,6 +97,15 @@ h6,
   font-size: 1.125rem !important;
 }
 
+/* Subheadings inside hand-written town sections (town_content.json) */
+.services h3 {
+  font-size: 1.4rem;
+  margin: 1.5rem 0 0.5rem;
+}
+.services h3:first-child {
+  margin-top: 0;
+}
+
 /* ---------- Colors ---------- */
 
 /* Bootstrap 5.0 builds its colors into each class, so the classes that use
