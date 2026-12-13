@@ -1905,7 +1905,7 @@ function servicesHtml(t) {
   if (!sections.length) return { html: "", parts: [], shown: [], labels: [], osm: "" };
   // Each part is its own section with an h2, styled like Growing Info
   const parts = sections.map(
-    ([title, word, body]) => `<section class="services services-${slug(word)} mb-4">
+    ([title, word, body]) => `<section id="${slug(word)}" class="services services-${slug(word)} mb-4">
     <h2 class="rule-fade pb-2 mb-3">${title}</h2>
     ${body}
   </section>`,
