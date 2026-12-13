@@ -261,3 +261,32 @@
     });
   });
 </script>
+<script>
+  // Linked sections (like #things-to-do) glide into place. A page that opens
+  // with a # in its address loads at the top, then glides once everything
+  // has loaded so the map and ads can't shift it; links to a section on the
+  // same page glide too. Visitors who prefer reduced motion get a jump.
+  (() => {
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const glide = (target) => target.scrollIntoView({ block: "start", behavior: reduce ? "auto" : "smooth" });
+    const find = (hash) => hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1)));
+    const first = find(location.hash);
+    if (first) {
+      window.addEventListener("load", () => {
+        if (!reduce) window.scrollTo(0, 0);
+        setTimeout(() => glide(first), 300);
+      });
+    }
+    document.addEventListener("click", (e) => {
+      const link = e.target.closest && e.target.closest("a[href]");
+      if (!link || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const url = new URL(link.href, location.href);
+      if (url.origin !== location.origin || url.pathname !== location.pathname || url.search !== location.search) return;
+      const target = find(url.hash);
+      if (!target) return;
+      e.preventDefault();
+      glide(target);
+      history.pushState(null, "", url.hash);
+    });
+  })();
+</script>
