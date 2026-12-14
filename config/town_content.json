@@ -461,7 +461,7 @@
     "description": "Hanna is a farming community along State Route 35, with irrigated pastures and hayfields in the upper Duchesne River Valley at the base of the Uintas.",
     "sources": [
       "<strong>Community description:</strong> <a href=\"https://archive.org/details/in.ernet.dli.2015.178734/mode/2up\">Utah: A Guide to the State</a>",
-      "<strong>Indian agency and settlement date:</strong> <a href=\"https://www.riversimulator.org/Resources/History/UtahCounties/HistoryOfDuschesneCounty1996Barton.pdf\">A History of Duchesne County, by John D. Barton</a>",
+      "<strong>Indian agency and settlement date:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
       "<strong>Early town history:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
       "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
     ],
@@ -558,7 +558,7 @@
     "description": "Stockmore is a historic townsite, originally founded as part of a land scheme, at the north end of the Tabby Valley, near Hanna.",
     "lead": "Stockmore is a historic townsite, originally founded as part of a land scheme, at the north end of the Tabby Valley, near <a href=\"hanna.html\">Hanna</a>.",
     "sources": [
-      "<strong>Land scheme:</strong> <a href=\"https://www.riversimulator.org/Resources/History/UtahCounties/HistoryOfDuschesneCounty1996Barton.pdf\">A History of Duchesne County, by John D. Barton</a>",
+      "<strong>Land scheme:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
       "<strong>Name origin and townsite:</strong> <a href=\"https://npgallery.nps.gov/GetAsset/c6ee08bb-6d54-44dc-b84d-5734118adbd3\">Stockmore Ranger Station, National Register of Historic Places nomination</a>",
       "<strong>Church history:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
     ],
@@ -590,22 +590,43 @@
     "growing_last": true
   },
   "Tabiona": {
-    "lead": "Fort Tabby was built in 1860. Later, a town was founded in the area, first called Tabbyville or Tabby, and formally named Tabiona in 1915. Tabby was a Ute leader who was among the first to move with his people to the Uintah Reservation.",
+    "author": "Terence Larson",
+    "description": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona serves as the social center of the surrounding valley, which includes the nearby community of Hanna.",
+    "lead": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona serves as the social center of the surrounding valley, which includes the nearby community of <a href=\"hanna.html\">Hanna</a>.",
     "sources": [
-      "<strong>Community history:</strong> <a href=\"https://tabionatownut.gov/about-us\">Town of Tabiona</a>; <a href=\"https://www.riversimulator.org/Resources/History/UtahCounties/HistoryOfDuschesneCounty1996Barton.pdf\">A History of Duchesne County, by John D. Barton</a>; and <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
+      "<strong>Fort and town names:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>; and <a href=\"https://tabionatownut.gov/about-us\">Town of Tabiona</a>",
+      "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Chief Tabby, church and school:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
-    "add_sections": [
+    "sections": [
       {
-        "id": "events",
-        "title": "Community Events",
-        "before": "parks, cemeteries",
-        "html": "<p>Tabiona's <a href=\"https://www.facebook.com/Tabionarodeo/\">Fourth of July celebration</a> includes a parade and rodeo.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>A military fort was built in the area in 1860. Later, a town was founded, first called Tabbyville or Tabby. <a href=\"https://historytogo.utah.gov/post/tabby-to-kwanah/\">Tabby</a> was the name of a Ute leader who was among the first to move with his people to the Uintah Reservation.</p>\n<p>The Tabby Branch of the Church of Jesus Christ of Latter-day Saints was established in 1910. It became the Tabiona Ward in 1911. A school was built in 1915.</p>"
       },
       {
-        "id": "businesses",
-        "title": "Businesses and Services",
-        "html": "<p><a href=\"https://tabionasagebrush.wixsite.com/sagebrush-cafe\">Sagebrush Inn &amp; Cafe</a> is located in Tabiona.</p>"
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/13536\">Tabiona Ward</a>. The town also hosts <a href=\"https://tab.dcsd.org/\">Tabiona School</a> (prekindergarten-6th) and <a href=\"https://tab.dcsd.org/\">Tabiona High</a> (7th-12th). The school also houses a community center.</p>\n<p>Centennial Park in Tabiona includes a rodeo arena, ball fields and playground. It’s maintained by the <a href=\"https://www.facebook.com/p/Tabby-Valley-Park-and-Recreation-Special-Service-District-100069292656332/\">Tabby Valley Parks and Recreation District</a>. The Tabiona Cemetery dates back to 1905.</p>\n<p>Independence Day is the biggest day of the year in Tabiona. The town’s <a href=\"https://www.facebook.com/Tabionarodeo/\">Fourth of July celebration</a> includes a parade and rodeo.</p>\n<p>The <a href=\"https://tabionasagebrush.wixsite.com/sagebrush-cafe\">Sagebrush Inn &amp; Cafe</a> in town serves breakfast, lunch and dinner as well as providing lodging.</p>",
+        "keep_sources": [
+          "cemetery"
+        ]
+      },
+      {
+        "id": "local-services",
+        "title": "Local Services",
+        "html": "<p>Tabiona is incorporated with a <a href=\"https://tabionatownut.gov/\">town government</a>. It also has a <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">fire department</a> shared with Hanna. Law enforcement in the town is provided by the Duchesne County Sheriff’s Office, and the Ute Tribal Police maintain jurisdiction over tribal lands.</p>\n<p>The town also has a small <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">medical clinic</a> open on Wednesdays.</p>\n<p><a href=\"https://www.mlea.coop/\">Moon Lake Electric</a> powers the town. <a href=\"https://stratanetworks.com/\">Strata Networks</a> is the local telecom provider. Both are cooperatively owned.</p>"
+      },
+      {
+        "id": "things-to-do",
+        "title": "Things to Do",
+        "html": "<ul>\n<li><a href=\"https://wildlife.utah.gov/wmas\">Tabby Mountain Wildlife Management Area</a> is the largest WMA in the state. Hunters and anglers also have public access to the surrounding SITLA trust lands through an agreement with DWR.</li>\n<li>The <a href=\"https://www.onxmaps.com/offroad/trails/us/utah/tabby-mountain-loop\">Tabby Mountain Loop</a> is a trail of about 40 miles above the Tabiona and Hanna valleys. It is open to high-clearance 4x4s, ATVs, side-by-sides and dirt bikes.</li>\n</ul>\n<p><a class=\"btn btn-sm btn-light-box fw-bold\" href=\"hanna.html\">See Hanna Community Profile</a></p>"
       }
+    ],
+    "growing_last": true,
+    "hide_soil": true,
+    "hide_sections": [
+      "schools"
     ]
   },
   "Mountain Home": {

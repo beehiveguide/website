@@ -1849,7 +1849,7 @@ function servicesHtml(t) {
   const custom = byTown(townContent, t);
   if (custom && custom.sections) {
     sections.length = 0;
-    custom.sections.forEach((c) => sections.push([c.title, c.id, customHtml(c.html), []]));
+    custom.sections.forEach((c) => sections.push([c.title, c.id, customHtml(c.html), c.keep_sources || []])); // a section's "keep_sources" keeps UGRC credit for text that rests on its data
   }
   // A hand-written Schools body replaces the generated one (town_content.json "schools_html")
   if (custom && custom.schools_html) {
@@ -2014,6 +2014,9 @@ function buildPage(t) {
   seenTownLinks = new Set();
   if (t.elevationFt !== null && t.elevationFt >= GROWING_MAX_FT)
     t = { ...t, hardinessZone: "", precipIn: null, freezeFreeDays: undefined, soil: null };
+  // Hand-written towns can leave out the soil text (town_content.json "hide_soil": true)
+  const hideSoil = byTown(townContent, t);
+  if (hideSoil && hideSoil.hide_soil) t = { ...t, soil: null };
   const src = { gnis: SOURCES.gnis(t.elevationFt !== null) };
   const pop = t.population;
   const ph = t.phone;
@@ -2125,20 +2128,21 @@ function buildPage(t) {
     src.phone = SOURCES.phone(showPrefixes);
   }
 
+  const growingLast = Boolean(custom && custom.growing_last);
+  const growingSrc = [src.zone, src.precip, src.freeze, src.soil];
   // Sources listed in the order their data appears on the page
   const sources = [
     src.history,
     src.gnis,
     src.pop,
     src.phone,
-    src.zone,
-    src.precip,
-    src.freeze,
-    src.soil,
+    ...(growingLast ? [] : growingSrc),
     src.ugrc,
     src.fire,
     src.osm,
     src.reservations,
+    // Growing Info comes last on the page when "growing_last" is set, so its sources do too
+    ...(growingLast ? growingSrc : []),
   ].filter(Boolean);
 
   let html = townTemplate;
