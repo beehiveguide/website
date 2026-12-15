@@ -2138,8 +2138,8 @@ function buildPage(t) {
     src.gnis,
     src.pop,
     src.phone,
-    ...(histLate ? [src.history] : []),
     ...(growingLast ? [] : growingSrc),
+    ...(histLate ? [src.history] : []),
     src.ugrc,
     src.fire,
     src.osm,
@@ -2271,15 +2271,20 @@ function buildPage(t) {
   // Soil but no climate lines: drop the empty list above the soil text
   html = html.replace(/\s*<ul class="list-unstyled mb-0">\s*<\/ul>(\s*<h3 class="soil-heading)/, "$1");
   // Hand-written towns can show Growing Info after their text, just before Sources (town_content.json "growing_last": true)
-  if (custom && custom.growing_last) {
+  // "growing_card" keeps the card styling but leaves Growing Info where it is (after Community Facts)
+  if (custom && (custom.growing_last || custom.growing_card)) {
     const grow = html.match(/\s*<section class="gardening[^"]*">[\s\S]*?<\/section>/);
     if (grow) {
       // It also becomes a card, like Nearby Communities
       const card = grow[0]
         .replace(/<section class="gardening([^"]*)">\s*<h2[^>]*>Growing Info<\/h2>/, '<section class="gardening card rounded-1 mt-4$1">\n    <h2 class="card-header bg-white h4 rule-fade-end mb-0">Growing Info</h2>\n    <div class="card-body">')
         .replace(/\s*<\/section>\s*$/, "\n    </div>\n  </section>");
-      html = html.replace(grow[0], "");
-      html = html.replace(/(\s*<h2 class="h3 rule-fade pb-2 mb-3">Sources<\/h2>)/, (m) => card + m);
+      if (custom.growing_last) {
+        html = html.replace(grow[0], "");
+        html = html.replace(/(\s*<h2 class="h3 rule-fade pb-2 mb-3">Sources<\/h2>)/, (m) => card + m);
+      } else {
+        html = html.replace(grow[0], () => card.replace("card rounded-1 mt-4", "card rounded-1"));
+      }
     }
   }
 

@@ -445,7 +445,6 @@
     "founded": "Settled in 1907",
     "description": "Fruitland is a small community along Highway 40 between Strawberry and Duchesne, surrounded by miles of scattered homes and properties.",
     "lead": "Fruitland sits along Highway 40 on the west end of Duchesne County, between Strawberry and Duchesne. It’s a small central community surrounded by miles of scattered homes and properties across the local terrain.",
-    "growing_last": true,
     "hide_soil": true,
     "hide_sections": [
       "schools"
@@ -467,7 +466,7 @@
       {
         "id": "local-services",
         "title": "Local Services",
-        "html": "<p>The <a href=\"https://www.fssdutah.gov/\">Fruitland Special Service District</a> provides household water to the community. The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Fruitland Fire Department</a> provide protection.</p>"
+        "html": "<p>The <a href=\"https://www.fssdutah.gov/\">Fruitland Special Service District</a> provides household water to the community. The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Fruitland Fire Department</a> provide protection.</p>\n<p>Electricity comes from the member-owned <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a>. <a href=\"https://stratanetworks.com/\">Strata Networks</a>, also a cooperative, supplies phone, cell and internet service.</p>"
       },
       {
         "id": "things-to-do",
@@ -480,7 +479,8 @@
       "<strong>Fruit promotion and arid land:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
       "<strong>First school and commercial center:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
     ],
-    "history_sources_after_facts": true
+    "history_sources_after_facts": true,
+    "growing_card": true
   },
   "Hanna": {
     "author": "Terence Larson",
@@ -497,7 +497,7 @@
       {
         "id": "history",
         "title": "History",
-        "html": "<p>The Hanna area was briefly home to the Uinta Reservation’s first Indian agency in the 1860s. Settlers moved to the Hanna area of the upper Duchesne River Valley in 1905. The name of Hanna comes from its first postmaster, William P. Hanna.</p>\n<p>A building that served as Hanna’s schoolhouse and church was constructed in 1911. In the early days, the town held Fourth of July celebrations and had an outdoor dance hall. By the 1940s, the community had a store, a large dance hall, a park, a sawmill and planing mill, and sheep and cattle ranches.</p>"
+        "html": "<p>The Hanna area was briefly home to the Uinta Reservation’s first Indian agency in the 1860s. Settlers moved to Hanna in 1905. The name of Hanna comes from its first postmaster, William P. Hanna.</p>\n<p>A building that served as Hanna’s schoolhouse and church was constructed in 1911. In the early days, the town held Fourth of July celebrations and had an outdoor dance hall. By the 1940s, the community had a store, a large dance hall, a park, a sawmill and planing mill, and sheep and cattle ranches.</p>"
       },
       {
         "id": "community-life",
@@ -512,13 +512,14 @@
       {
         "id": "things-to-do",
         "title": "Things to Do",
-        "html": "<ul>\n<li><p class=\"h5 mb-1\">Duchesne River Fishing Access:</p><p>Several parking and public access points to the Duchesne River in the Hanna area offer <a href=\"https://dwrapps.utah.gov/fishing/?NA=Duchesne%20River,%20Hanna%20Upstream%20to%20North%20Fork%20Duchesne%20River%20Confluence%20(Blue%20Ribbon)\">fishing access</a> as part of the Central Utah Project.</p></li>\n<li><p class=\"h5 mb-1\">North Fork Duchesne River and Hades Canyon:</p><p>North of Hanna run the North Fork of the Duchesne River and several tributaries. The area has the <a href=\"https://www.recreation.gov/camping/campgrounds/233794\">Hades</a>, <a href=\"https://www.recreation.gov/camping/campgrounds/233795?tab=campsites\">Iron Mine</a> and <a href=\"https://www.recreation.gov/camping/campgrounds/233792\">Aspen</a> campgrounds.</p><p>The Saw Mill Flat Trailhead gives access to the High Uinta Wilderness and the <a href=\"https://dwrapps.utah.gov/fishing/?NA=Uinta%20Mountains,%20Duchesne%20River%20(Blue%20Ribbon)\">Duchesne River Drainage</a>. The <a href=\"https://www.fs.usda.gov/r04/ashley/recreation/grandview-trailhead\">Grand View Trailhead</a> leads to the Grandaddy Basin.</p></li>\n<li><p class=\"h5 mb-1\">Wolf Creek Pass and Mirror Lake Highway:</p><p>State Route 35 continues north and then west of Hanna along the West Fork of the Duchesne River. The scenic mountain route, known as <a href=\"https://www.gohebervalley.com/wolf-creek-highway/\">Wolf Creek Pass</a>, is usually closed during winter months, and comes out near <a href=\"kamas.html\">Kamas</a>. The road also provides access to the <a href=\"https://www.visitutah.com/things-to-do/road-trips/scenic-byways/mirror-lake\">Mirror Lake Highway</a>.</p></li>\n<li><p class=\"h5 mb-1\">Mill Hollow, Mirror Lake and Strawberry Snowmobile Complexes:</p><p>In winter, the closed Wolf Creek Highway becomes a <a href=\"https://www.visitutah.com/articles/snowmobiling-uinta-mountains\">snowmobile route</a>. The Wolf Creek Trail is part of the Mill Hollow Snowmobile Complex, which connects to the Mirror Lake and Strawberry complexes.</p><p>The Wolf Creek Trail meets the Soapstone Trail. From there, the <a href=\"https://www.utah.com/things-to-do/outdoor-recreation/snow-sports/snowmobiling/mirror-lake-snowmobiling/\">Mirror Lake Trail</a> leads to its namesake lake, the Whitney Trail ends at the Whitney Guard Station warming hut and the North Slope Trail ends near Mountain View, Wyoming.</p><p>The Lake Creek Trail leads to Heber and the Nobletts Trail to Francis. The Co-op Creek and Trout Creek trails lead to the Strawberry area and the Strawberry River Trail to Daniels Summit.</p></li>\n<li><p class=\"h5 mb-1\">Hanna Area OHV Trails:</p><p>Multiple <a href=\"https://utahdnr.maps.arcgis.com/apps/mapviewer/index.html?webmap=1ecca4c7e3fa41d19b2d5415916aa07d\">OHV routes</a> are located near Hanna. Murdock Basin, which connects to Haystack, is accessible from North Fork Road or Mirror Lake Highway. Soapstone is accessed from the North Fork Road or the Wolf Creek Pass or Mirror Lake highways.</p><p>Tabby Mountain connects from Tabby Swale Road between Hanna and Stockmore. A dirt road connects Hanna and Stockmore to Upper Stillwater. Burnt Ridge is accessible from Farm Creek Road.</p></li>\n</ul>\n<p><a class=\"btn btn-sm btn-light-box fw-bold\" href=\"tabiona.html\">See Tabiona for More to Do</a></p>"
+        "html": "<ul>\n<li><p class=\"h5 mb-1\">Duchesne River Fishing Access:</p><p>Several parking and public access points to the Duchesne River in the Hanna area offer <a href=\"https://dwrapps.utah.gov/fishing/?NA=Duchesne%20River,%20Hanna%20Upstream%20to%20North%20Fork%20Duchesne%20River%20Confluence%20(Blue%20Ribbon)\">fishing access</a> as part of the Central Utah Project.</p></li>\n<li><p class=\"h5 mb-1\">North Fork Duchesne River and Hades Canyon:</p><p>North of Hanna run the North Fork of the Duchesne River and several tributaries. The area has the <a href=\"https://www.recreation.gov/camping/campgrounds/233794\">Hades</a>, <a href=\"https://www.recreation.gov/camping/campgrounds/233795?tab=campsites\">Iron Mine</a> and <a href=\"https://www.recreation.gov/camping/campgrounds/233792\">Aspen</a> campgrounds. The Saw Mill Flat Trailhead gives access to the High Uinta Wilderness and the <a href=\"https://dwrapps.utah.gov/fishing/?NA=Uinta%20Mountains,%20Duchesne%20River%20(Blue%20Ribbon)\">Duchesne River Drainage</a>. The <a href=\"https://www.fs.usda.gov/r04/ashley/recreation/grandview-trailhead\">Grand View Trailhead</a> leads to the Grandaddy Basin.</p></li>\n<li><p class=\"h5 mb-1\">Wolf Creek Pass and Mirror Lake Highway:</p><p>State Route 35 continues north and then west of Hanna along the West Fork of the Duchesne River. The scenic mountain route, known as <a href=\"https://www.gohebervalley.com/wolf-creek-highway/\">Wolf Creek Pass</a>, is usually closed during winter months, and comes out near <a href=\"kamas.html\">Kamas</a>. The road also provides access to the <a href=\"https://www.visitutah.com/things-to-do/road-trips/scenic-byways/mirror-lake\">Mirror Lake Highway</a>.</p></li>\n<li><p class=\"h5 mb-1\">Mill Hollow, Mirror Lake and Strawberry Snowmobile Complexes:</p><p>In winter, the closed Wolf Creek Highway becomes a <a href=\"https://www.visitutah.com/articles/snowmobiling-uinta-mountains\">snowmobile route</a>. The Wolf Creek Trail is part of the Mill Hollow Snowmobile Complex, which connects to the Mirror Lake and Strawberry complexes.</p><p>The Wolf Creek Trail meets the Soapstone Trail. From there, the <a href=\"https://www.utah.com/things-to-do/outdoor-recreation/snow-sports/snowmobiling/mirror-lake-snowmobiling/\">Mirror Lake Trail</a> leads to its namesake lake, the Whitney Trail ends at the Whitney Guard Station warming hut and the North Slope Trail ends near Mountain View, Wyoming.</p><p>The Lake Creek Trail leads to Heber and the Nobletts Trail to Francis. The Co-op Creek and Trout Creek trails lead to the Strawberry area and the Strawberry River Trail to Daniels Summit.</p></li>\n<li><p class=\"h5 mb-1\">Hanna Area OHV Trails:</p><p>Multiple <a href=\"https://utahdnr.maps.arcgis.com/apps/mapviewer/index.html?webmap=1ecca4c7e3fa41d19b2d5415916aa07d\">OHV routes</a> are located near Hanna. Murdock Basin, which connects to Haystack, is accessible from North Fork Road or Mirror Lake Highway. Soapstone is accessed from the North Fork Road or the Wolf Creek Pass or Mirror Lake highways.</p><p>Tabby Mountain connects from Tabby Swale Road between Hanna and Stockmore. A dirt road connects Hanna and Stockmore to Upper Stillwater. Burnt Ridge is accessible from Farm Creek Road.</p></li>\n</ul>\n<p><a class=\"btn btn-sm btn-light-box fw-bold\" href=\"tabiona.html\">See Tabiona for More to Do</a></p>"
       }
     ],
     "hide_sections": [
       "schools"
     ],
-    "growing_last": true
+    "history_sources_after_facts": true,
+    "growing_card": true
   },
   "Myton": {
     "lead": "Named in 1905 for Major H. P. Myton, former Indian agent at Fort Duchesne.",
@@ -604,7 +605,7 @@
       {
         "id": "local-services",
         "title": "Local Services",
-        "html": "<p>The Stockmore area is part of the <a href=\"https://www.hannawater.org/\">Hanna Water &amp; Sewer Improvement District</a>.</p>\n<p>The <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Tabiona-Hanna Volunteer Fire Department</a> and the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff's Department</a> protect Stockmore as well. The Ute Tribal Police Department maintains jurisdiction over tribal lands within the Uintah and Ouray Reservation.</p>"
+        "html": "<p>The Stockmore area is part of the <a href=\"https://www.hannawater.org/\">Hanna Water &amp; Sewer Improvement District</a>.</p>\n<p>The <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Tabiona-Hanna Volunteer Fire Department</a> and the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff's Department</a> protect Stockmore as well. The Ute Tribal Police Department maintains jurisdiction over tribal lands within the Uintah and Ouray Reservation.</p>\n<p>The member-owned <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> supplies power to the area. <a href=\"https://stratanetworks.com/\">Strata Networks</a>, also a cooperative, provides phone, cell and internet service.</p>"
       },
       {
         "id": "things-to-do",
@@ -615,7 +616,8 @@
     "hide_sections": [
       "schools"
     ],
-    "growing_last": true
+    "history_sources_after_facts": true,
+    "growing_card": true
   },
   "Tabiona": {
     "author": "Terence Larson",
@@ -651,11 +653,12 @@
         "html": "<ul>\n<li><p class=\"h5 mb-1\">Tabiona Fourth of July Celebration:</p><p>The town’s <a href=\"https://www.facebook.com/Tabionarodeo/\">celebration</a> features a rodeo, including bronc and bull riding, roping and barrel racing. There’s also a parade, little buckaroo rodeo, fireworks and dance.</p></li>\n<li><p class=\"h5 mb-1\">Tabby Mountain Wildlife Management Area:</p><p>It is the largest <a href=\"https://wildlife.utah.gov/wmas\">wildlife management area</a> in the state. The public also has access to the surrounding state trust lands through an agreement with Utah Division of Wildlife Resources.</p></li>\n<li><p class=\"h5 mb-1\">Tabiona Area OHV Trails:</p><p>Nearby <a href=\"https://utahdnr.maps.arcgis.com/apps/mapviewer/index.html?webmap=1ecca4c7e3fa41d19b2d5415916aa07d\">OHV trail systems</a> include Tabby Mountain, which connects to Currant Creek. Burnt Ridge can be reached from Farm Creek Road.</p></li>\n</ul>\n<p><a class=\"btn btn-sm btn-light-box fw-bold\" href=\"hanna.html\">See Hanna for More to Do</a></p>"
       }
     ],
-    "growing_last": true,
     "hide_soil": true,
     "hide_sections": [
       "schools"
-    ]
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true
   },
   "Mountain Home": {
     "add_sections": [
