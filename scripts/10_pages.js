@@ -2131,11 +2131,14 @@ function buildPage(t) {
   const growingLast = Boolean(custom && custom.growing_last);
   const growingSrc = [src.zone, src.precip, src.freeze, src.soil];
   // Sources listed in the order their data appears on the page
+  // "history_sources_after_facts" puts hand-written history sources after the Community Facts ones, matching a page whose lead isn't about history
+  const histLate = Boolean(custom && custom.history_sources_after_facts);
   const sources = [
-    src.history,
+    ...(histLate ? [] : [src.history]),
     src.gnis,
     src.pop,
     src.phone,
+    ...(histLate ? [src.history] : []),
     ...(growingLast ? [] : growingSrc),
     src.ugrc,
     src.fire,
