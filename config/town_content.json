@@ -137,7 +137,7 @@
     "founded": "Settled in 1907",
     "lead": "Bluebell is a small community in Duchesne County, located near <a href=\"altamont.html\">Altamont</a>. The Gales were the first family to settle the town in 1907. Others joined in 1908. School began in a granary in 1909, and a church house opened in 1910. The town was named for the wildflowers growing in the area.",
     "sources": [
-      "<strong>Settlement dates:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early history of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Settlement dates:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
       "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
       "<strong>Cemetery dates:</strong> <a href=\"https://gis.utah.gov/products/sgid/categories/\">UGRC</a> <small class=\"font-sans fst-italic text-secondary\">(<a href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"link-secondary\">CC-BY-4.0</a>)</small>"
     ],
@@ -188,8 +188,9 @@
     "founded": "Settled in 1907",
     "lead": "Boneta is located west of <a href=\"altamont.html\">Altamont</a> along Utah State Route 87 on a bench west of the Lake Fork River. To the north lies <a href=\"mountain-home.html\">Mountain Home</a>, and southwest is <a href=\"talmage.html\">Talmage</a>.",
     "sources": [
-      "<strong>Name origin, founding and survey dates:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
-      "<strong>Settlement, store, school, ward and road:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
+      "<strong>Location, church building and fire:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
+      "<strong>Settlement, store, school, ward and road:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
+      "<strong>Name origin, founding and survey dates:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
     ],
     "sections": [
       {
@@ -214,7 +215,10 @@
     "history_sources_after_facts": true,
     "growing_card": true,
     "author": "Terence Larson",
-    "description": "Boneta is a community along State Route 87 on a bench west of the Lake Fork River in Duchesne County."
+    "description": "Boneta is a community along State Route 87 on a bench west of the Lake Fork River in Duchesne County.",
+    "lead_sources": [
+      "<strong>Location, church building and fire:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>"
+    ]
   },
   "Bridgeland": {
     "founded": "Settled in 1908",
@@ -254,7 +258,7 @@
   "Cedarview": {
     "lead": "Cedarview is a small community, located in Duchesne County, along the Neola Highway, halfway between <a href=\"roosevelt.html\">Roosevelt</a> and <a href=\"neola.html\">Neola</a>. Cedarview shares connections with Crescent, Montwell and <a href=\"monarch.html\">Monarch</a>. Cedarview was once a fledgling town with stores, blacksmith shops, two schools, a post office, a creamery and a ward house. It's named for the juniper-covered hills it overlooks.",
     "sources": [
-      "<strong>Community history:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early history of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Community history:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
       "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
       "<strong>Cemetery dates:</strong> <a href=\"https://gis.utah.gov/products/sgid/categories/\">UGRC</a> <small class=\"font-sans fst-italic text-secondary\">(<a href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"link-secondary\">CC-BY-4.0</a>)</small>"
     ],
@@ -359,7 +363,7 @@
     "lead": "Neola is a town in Duchesne County, 10 miles north of <a href=\"roosevelt.html\">Roosevelt</a>. Founded in 1912, Neola's name is said to mean “last move” or “move no more” in a Native American language. Its location was chosen in place of another planned townsite called Packer, located two miles to the east. That plan was scrapped, and Packer's log schoolhouse was moved to Neola.",
     "sources": [
       "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
-      "<strong>Townsite history:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early history of Duchesne County, compiled by Mildred Miles Dillman</a>"
+      "<strong>Townsite history:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
     ],
     "sections": [
       {
@@ -476,10 +480,10 @@
     "lead": "Hanna is a farming community along State Route 35. The community consists of irrigated pastures and hayfields in the upper Duchesne River Valley at the base of the Uinta Mountains.",
     "description": "Hanna is a farming community along State Route 35, with irrigated pastures and hayfields in the upper Duchesne River Valley at the base of the Uintas.",
     "sources": [
-      "<strong>Community description:</strong> <a href=\"https://archive.org/details/in.ernet.dli.2015.178734/mode/2up\">Utah: A Guide to the State</a>",
+      "<strong>Community description:</strong> <a href=\"https://archive.org/details/in.ernet.dli.2015.178734/mode/2up\">Utah: A Guide to the State, by the Utah Writers’ Project</a>",
       "<strong>Indian agency and settlement date:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
-      "<strong>Early town history:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
-      "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+      "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Early town history:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
     ],
     "sections": [
       {
@@ -507,7 +511,10 @@
       "schools"
     ],
     "history_sources_after_facts": true,
-    "growing_card": true
+    "growing_card": true,
+    "lead_sources": [
+      "<strong>Community description:</strong> <a href=\"https://archive.org/details/in.ernet.dli.2015.178734/mode/2up\">Utah: A Guide to the State, by the Utah Writers’ Project</a>"
+    ]
   },
   "Myton": {
     "lead": "Named in 1905 for Major H. P. Myton, former Indian agent at Fort Duchesne.",
@@ -612,7 +619,8 @@
     "description": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona (or Tabby) serves as the social center of the surrounding valley, which includes the nearby community of Hanna.",
     "lead": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona (or Tabby) serves as the social center of the surrounding valley, which includes the nearby community of <a href=\"hanna.html\">Hanna</a>.",
     "sources": [
-      "<strong>Fort and town names:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>; and <a href=\"https://tabionatownut.gov/about-us\">Town of Tabiona</a>",
+      "<strong>Fort and town names:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Allotment purchase:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
       "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
       "<strong>Tabby, church and school:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
@@ -656,11 +664,12 @@
     "hide_sections": [
       "schools"
     ],
-    "history_sources_after_facts": true,
     "growing_card": true,
     "sources": [
-      "<strong>Settlement, ward and church history:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
-      "<strong>Early town, canal, post office and store:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, by Dillman</a>"
+      "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>",
+      "<strong>Location on a bench:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
+      "<strong>Early town, canal, post office and store:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Settlement, ward and church history:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
     "sections": [
       {
@@ -671,14 +680,19 @@
       {
         "id": "community-life",
         "title": "Community Life",
-        "html": "<p>Mountain Home Latter-day Saints attend the <a href=\"https://maps.churchofjesuschrist.org/wards/12718\">Moon Lake Ward</a>. The Mountain Home-Boneta Cemetery serves both communities. The community's students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>. <a href=\"https://mountainhomelodgeutah.com/\">Mountain Home Lodge</a> has six rooms and a shared kitchen. It also has a small store with ice cream, and gas.</p>"
+        "html": "<p>Mountain Home Latter-day Saints attend the <a href=\"https://maps.churchofjesuschrist.org/wards/12718\">Moon Lake Ward</a>. The Mountain Home-Boneta Cemetery serves both communities. The community's students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>. <a href=\"https://mountainhomelodgeutah.com/\">Mountain Home Lodge</a> has a small store with ice cream and gas. It also has six rooms for guests and a shared kitchen.</p>"
       },
       {
         "id": "area-services",
         "title": "Local Services",
         "html": "<p>Mountain Home is part of the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> serve the community. The Ute Tribal Police Department has jurisdiction over tribal land. <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a>, both cooperatives, provide power and phone, cell and internet service to the area.</p>"
       }
-    ]
+    ],
+    "lead_sources": [
+      "<strong>Location on a bench:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
+      "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>"
+    ],
+    "history_sources_after_facts": true
   },
   "Mount Emmons": {
     "add_sections": [

@@ -2041,7 +2041,10 @@ function buildPage(t) {
     const year = custom.founded || (t.founded ? t.founded.replace(/^(\w+) (\d{4})$/, "$1 in $2") : "");
     if (year) intro.push(`<p class="text-secondary mt-2 mb-2"><em>(${esc(year)})</em></p>`);
     if (custom.lead) intro.push(`<p class="lead mb-4 mb-lg-3">${customHtml(custom.lead)}</p>`);
-    src.history = [...(!custom.founded && t.founded ? [SOURCES.history(true, false)] : []), ...(custom.sources || [])]
+    // "lead_sources" are sources for facts in the lead, so they list first, in page order
+    const leadSrc = custom.lead_sources || [];
+    if (leadSrc.length) src.lead = leadSrc.map((x) => `<li>${x}</li>`).join("\n    ").replace(/^<li>|<\/li>$/g, "");
+    src.history = [...(!custom.founded && t.founded ? [SOURCES.history(true, false)] : []), ...(custom.sources || []).filter((x) => !leadSrc.includes(x))]
       .map((x) => `<li>${x}</li>`).join("\n    ").replace(/^<li>|<\/li>$/g, "");
   }
   if (pop) src.pop = SOURCES[pop.source];
@@ -2134,6 +2137,7 @@ function buildPage(t) {
   // "history_sources_after_facts" puts hand-written history sources after the Community Facts ones, matching a page whose lead isn't about history
   const histLate = Boolean(custom && custom.history_sources_after_facts);
   const sources = [
+    src.lead,
     ...(histLate ? [] : [src.history]),
     src.gnis,
     src.pop,
