@@ -2057,7 +2057,8 @@ function buildPage(t) {
     services,
     Boolean(t.hardinessZone || t.precipIn !== null || t.freezeFreeDays !== undefined || soilHtml(t)),
   );
-  if (services.labels.length) src.ugrc = SOURCES.ugrc(services.labels);
+  // New-template pages that keep only the cemetery credit use the cemetery date from it
+  if (services.labels.length) src.ugrc = custom && custom.growing_card && services.labels.join() === "cemetery" ? source("Cemetery date", "ugrc") : SOURCES.ugrc(services.labels);
   // A hand-set fire department (config/fire_departments.json) can name its own data page ("sourceUrl")
   const fdSrc = byTown(fireDepts, t);
   if (fdSrc && fdSrc.sourceUrl) {

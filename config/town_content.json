@@ -61,46 +61,40 @@
     ]
   },
   "Altonah": {
-    "founded": "Surveyed in 1906",
-    "lead": "Altonah, a scattered community located in Duchesne County's Upper Country, was first surveyed in 1906. Originally called Alexander, it received its current name, for its high elevation, in 1912.",
+    "author": "Terence Larson",
+    "founded": "Settled in 1905",
+    "description": "Altonah is a scattered Upper Country community on a bench above the Lake Fork River, west and north of the town of Altamont.",
+    "lead": "Altonah, a scattered Upper Country community on a bench above the Lake Fork River to the west and north of the town of <a href=\"altamont.html\">Altamont</a>.",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "lead_sources": [
+      "<strong>Lake Fork bench, settlement, post office, school and store:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
+    ],
     "sources": [
-      "<strong>Name origin, founding and survey dates:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+      "<strong>Lake Fork bench, settlement, post office, school and store:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Early names and townsite:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Allotment purchase:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
+      "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>",
+      "<strong>Branch, wards and creamery:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
     "sections": [
       {
-        "id": "government",
-        "title": "Government and Services",
-        "html": "<p>Altonah is served by the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. Altonah is also the location of a U.S. Forest Service <a href=\"https://opendata.gis.utah.gov/datasets/utah::utah-forest-service-stations/explore?location=39.495028%2C-111.392590%2C-1&amp;showTable=true\">guard station</a>, used as employee housing and as a work site.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>Homesteaders came to the area first called Queen City and Alexander in 1905. The Alexander Post Office opened in Clay Basin in 1910. The first school in the area opened in a log cabin that year as well.</p><p>An <a href=\"https://www.archives.gov/milestone-documents/dawes-act\">Indian allotment</a> was purchased, and a 40-acre townsite was laid out in 1912. The first store began operating that same year. Stake President William Smart created an LDS branch and renamed the community Altonah, for its high elevation.</p><p>A new school was constructed in 1914. A high school was located in Altonah until 1923. The Altonah Ward was organized in 1915. It merged with the Boneta Ward in 1957 to form the Altamont Ward. Calder Brothers operated a creamery in Altonah, beginning in 1933.</p>"
       },
       {
-        "id": "police-fire",
-        "title": "Public Safety",
-        "html": "<p>Altonah is served by the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> and the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff's Office</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation.</p>"
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>Altonah has its own <a href=\"https://ushpo.utah.gov/cemetery/\">cemetery</a>. Latter-day Saints are split between attending the <a href=\"https://maps.churchofjesuschrist.org/wards/178705\">Lake Fork Ward</a>, with its chapel in <a href=\"boneta.html\">Boneta</a>, and the <a href=\"https://maps.churchofjesuschrist.org/wards/12696\">Altamont First Ward</a>, with its chapel in the <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5033934-01-01\">stake center</a>. Students from Altonah attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in Altamont.</p><p><a href=\"https://www.hiddenspringsutah.com/\">Hidden Springs Ranch</a> is a lodge in Altonah available for large reunions and retreats. The lodge features a cabin, pond, pool and other recreation facilities. Altonah is also the location of a U.S. Forest Service <a href=\"https://opendata.gis.utah.gov/datasets/utah::utah-forest-service-stations/explore?location=39.495028%2C-111.392590%2C-1&showTable=true\">guard station</a>, used as employee housing and as a work site.</p>"
       },
       {
-        "id": "parks",
-        "title": "Parks and Recreation",
-        "html": "<p>Nearby <a href=\"altamont.html\">Altamont</a> has a <a href=\"https://www.ucrd.org/our-parks\">park</a> and rodeo arena.</p>"
-      },
-      {
-        "id": "cemeteries",
-        "title": "Cemetery",
-        "html": "<p>Altonah has its own <a href=\"https://ushpo.utah.gov/cemetery/\">cemetery</a>.</p>"
-      },
-      {
-        "id": "schools",
-        "title": "Schools",
-        "html": "<p>Kindergarten-12th grade students from Altonah attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>. The schools are part of the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
-      },
-      {
-        "id": "churches",
-        "title": "Churches",
-        "html": "<p>Altonah Latter-day Saints are split between attending the <a href=\"https://maps.churchofjesuschrist.org/wards/178705\">Lake Fork Ward</a>, with its chapel in <a href=\"boneta.html\">Boneta</a>, and the <a href=\"https://maps.churchofjesuschrist.org/wards/12696\">Altamont First Ward</a>, with its chapel in the stake center. Both wards are located within the <a href=\"https://maps.churchofjesuschrist.org/stakes/517488\">Altamont Stake</a>.</p>"
-      },
-      {
-        "id": "businesses",
-        "title": "Businesses and Services",
-        "html": "<p><a href=\"https://www.hiddenspringsutah.com/\">Hidden Springs Ranch</a> is a lodge in Altonah available for large reunions and retreats. The lodge features a cabin, pond, pool and other recreation facilities.</p>"
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>Altonah is part of the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. It’s served by the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> and the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff’s Office</a>. The Ute Tribal Police Department has jurisdiction over tribal land. The cooperatives <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provide power and phone, cell and internet service to the area.</p>"
       }
     ]
   },
@@ -622,7 +616,7 @@
       "<strong>Fort and town names:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
       "<strong>Allotment purchase:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
       "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
-      "<strong>Tabby, church and school:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
+      "<strong>Tabby, church and first school:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
     "sections": [
       {
@@ -667,7 +661,7 @@
     "growing_card": true,
     "sources": [
       "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>",
-      "<strong>Location on a bench:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
+      "<strong>Location:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
       "<strong>Early town, canal, post office and store:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
       "<strong>Settlement, ward and church history:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
@@ -689,7 +683,7 @@
       }
     ],
     "lead_sources": [
-      "<strong>Location on a bench:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
+      "<strong>Location:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
       "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>"
     ],
     "history_sources_after_facts": true
