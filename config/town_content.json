@@ -475,8 +475,8 @@
       }
     ],
     "sources": [
-      "<strong>Original name and renaming:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
-      "<strong>Fruit promotion and arid land:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
+      "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Land promoters:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
       "<strong>First school and commercial center:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
     ],
     "history_sources_after_facts": true,
@@ -1432,6 +1432,43 @@
     "schools_html": "<h3 class=\"h4 mt-0 mb-2\">Preschool and Elementary Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/creekview-elementary\">Creekview Elementary</a> (prekindergarten-5th) and <a href=\"https://www.carbonschools.org/o/castle-heights-elementary\">Castle Heights Elementary</a> (kindergarten-5th) are part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>.</p>\n    <h3 class=\"h4 mt-0 mb-2\">Middle and High Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/mont-harmon-middle-school/\">Mont Harmon Middle School</a> (6th-8th) and <a href=\"https://www.carbonschools.org/o/carbon-high-school/\">Carbon High School</a> (9th-12th) are part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>.</p>\n    <h3 class=\"h4 mt-0 mb-2\">Other Schools</h3>\n    <p><a href=\"https://www.carbonschools.org/o/castle-valley-center/\">Castle Valley Center</a> (prekindergarten-12th) is part of the <a href=\"https://www.carbonschools.org/\">Carbon School District</a>. <a href=\"http://www.pcaschool.com\">Pinnacle Canyon Academy</a> (prekindergarten-12th) is a charter school. <a href=\"https://www.rucd.org/schools/carbon-county/\">Rural Utah Child Development Head Start</a> is a prekindergarten program.</p>",
     "hide_sections": [
       "trails"
+    ]
+  },
+  "Utahn": {
+    "author": "Terence Larson",
+    "founded": "Settled in 1905",
+    "description": "Utahn is a small farming community along State Route 35 and the Duchesne River, about nine miles northwest of Duchesne.",
+    "lead": "Utahn is a scattered farming community located along State Route 35 and the Duchesne River, about nine miles northwest of the city of <a href=\"duchesne.html\">Duchesne</a>.",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "sources": [
+      "<strong>Founding and population:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>School closing:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
+    ],
+    "sections": [
+      {
+        "id": "history",
+        "title": "History",
+        "html": "<p>Utahn was founded in 1905 at the opening of the Uintah Basin to homesteading. Once a growing community, its population reached a high of 200 in 1920. The school closed in 1926, and students were transferred to Duchesne.</p>"
+      },
+      {
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>Utahn is a scattered farming community. The community has its own cemetery. Its Latter-day Saint residents are part of the <a href=\"https://maps.churchofjesuschrist.org/wards/11185\">Duchesne 2nd Ward</a>. Students attend <a href=\"https://des.dcsd.org/\">Duchesne Elementary</a> (prekindergarten-6th) and <a href=\"https://dhs.dcsd.org/\">Duchesne High</a> (7th-12th) nearby.</p>"
+      },
+      {
+        "id": "area-services",
+        "title": "Area Services",
+        "html": "<p>The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> serves the area, while the Ute Tribal Police Department has jurisdiction over tribal land. The <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Duchesne Fire Department</a> provides fire protection to Utahn. <a href=\"https://www.mlea.coop/\">Moon Lake Electric</a> provides power and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provides landline, mobile and internet service, both as cooperatives.</p>"
+      },
+      {
+        "id": "things-to-do",
+        "title": "Things to Do",
+        "html": "<ul>\n<li><p class=\"h5 mb-1\">Starvation Reservoir:</p><p>Starvation Reservoir has a <a href=\"https://stateparks.utah.gov/parks/starvation/\">state park</a> with <a href=\"https://dwrapps.utah.gov/fishing/?NA=Strawberry%20River,%20Starvation%20Reservoir%20through%20Duchesne%20(Blue%20Ribbon)\">fishing</a>, including ice fishing, a boat ramp, campgrounds and cabins.</p></li>\n<li><p class=\"h5 mb-1\">Uinta Mountains and Indian Canyon:</p><p>The Uinta Mountains provide multiple recreation opportunities. The <a href=\"tabiona.html\">Tabiona</a> and <a href=\"hanna.html\">Hanna</a> area, the <a href=\"altamont.html\">Altamont</a> area and the <a href=\"https://www.visitutah.com/things-to-do/road-trips/undiscovered/natural-history-ancient-art\">Indian Canyon</a> area, south of <a href=\"duchesne.html\">Duchesne</a>, are a short drive away.</p></li>\n</ul>"
+      }
     ]
   }
 }
