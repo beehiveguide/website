@@ -186,7 +186,7 @@
   },
   "Boneta": {
     "founded": "Settled in 1907",
-    "lead": "Boneta is located west of <a href=\"altamont.html\">Altamont</a> along Utah State Route 87 in Duchesne County. To the north lies <a href=\"mountain-home.html\">Mountain Home</a>, and southwest is <a href=\"talmage.html\">Talmage</a>.",
+    "lead": "Boneta is located west of <a href=\"altamont.html\">Altamont</a> along Utah State Route 87 on a bench west of the Lake Fork River. To the north lies <a href=\"mountain-home.html\">Mountain Home</a>, and southwest is <a href=\"talmage.html\">Talmage</a>.",
     "sources": [
       "<strong>Name origin, founding and survey dates:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
       "<strong>Settlement, store, school, ward and road:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
@@ -195,7 +195,7 @@
       {
         "id": "history",
         "title": "History",
-        "html": "<p>Boneta was settled in 1907. A store and a school in a residence also began that year. The community was named for the Spanish word “bonita,” meaning beautiful. The Boneta Ward was founded in 1910 and disbanded in 1957. The road connecting Boneta and Altamont was built as a project of the Works Progress Administration.</p>"
+        "html": "<p>Boneta was settled in 1907. A store and a school in a residence also began that year. The community was named for the Spanish word “bonita,” meaning beautiful. The Boneta Ward was founded and a church building was constructed in 1910. It burned down shortly after its completion. The Boneta Ward was disbanded in 1957.</p>"
       },
       {
         "id": "community-life",
@@ -214,7 +214,7 @@
     "history_sources_after_facts": true,
     "growing_card": true,
     "author": "Terence Larson",
-    "description": "Boneta is a community along State Route 87 near Altamont and Mountain Home in Duchesne County."
+    "description": "Boneta is a community along State Route 87 on a bench west of the Lake Fork River in Duchesne County."
   },
   "Bridgeland": {
     "founded": "Settled in 1908",
@@ -609,8 +609,8 @@
   },
   "Tabiona": {
     "author": "Terence Larson",
-    "description": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona serves as the social center of the surrounding valley, which includes the nearby community of Hanna.",
-    "lead": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona serves as the social center of the surrounding valley, which includes the nearby community of <a href=\"hanna.html\">Hanna</a>.",
+    "description": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona (or Tabby) serves as the social center of the surrounding valley, which includes the nearby community of Hanna.",
+    "lead": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona (or Tabby) serves as the social center of the surrounding valley, which includes the nearby community of <a href=\"hanna.html\">Hanna</a>.",
     "sources": [
       "<strong>Fort and town names:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>; and <a href=\"https://tabionatownut.gov/about-us\">Town of Tabiona</a>",
       "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
@@ -620,7 +620,7 @@
       {
         "id": "history",
         "title": "History",
-        "html": "<p>A military fort was built in the area in 1860. Later, a town was founded, first called Tabbyville or Tabby. Tabby was the name of a <a href=\"https://historytogo.utah.gov/post/tabby-to-kwanah/\">Ute leader</a> who was among the first to move with his people to the Uintah Reservation. The Tabby Branch of the Church of Jesus Christ of Latter-day Saints was established in 1910. It became a ward in 1911. A school was built in 1915.</p>"
+        "html": "<p>A military fort was built in the area in 1860. Later, a town was founded on an <a href=\"https://www.archives.gov/milestone-documents/dawes-act\">Indian allotment</a> purchased by settlers. The town was first called Tabbyville or Tabby. Tabby was the name of a <a href=\"https://historytogo.utah.gov/post/tabby-to-kwanah/\">Ute leader</a> who was among the first to move with his people to the Uintah Reservation. The Tabby Branch of the Church of Jesus Christ of Latter-day Saints was established in 1910. It became a ward in 1911. A school was built in 1915.</p>"
       },
       {
         "id": "community-life",
@@ -633,7 +633,7 @@
       {
         "id": "local-services",
         "title": "Local Services",
-        "html": "<p>Tabiona is incorporated with a <a href=\"https://tabionatownut.gov/\">town government</a>. The <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Tabiona-Hanna Fire Department</a> and the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> protect the town. The Ute Tribal Police maintain jurisdiction over tribal lands. The town has a small <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">medical clinic</a> open on Wednesdays.</p>\n<p>The town provides the community’s water system. <a href=\"https://www.mlea.coop/\">Moon Lake Electric</a> powers the town, and <a href=\"https://stratanetworks.com/\">Strata Networks</a> is the local telecom provider. The two companies are cooperatively owned.</p>"
+        "html": "<p>Tabiona is incorporated with a <a href=\"https://tabionatownut.gov/\">town government</a>. The <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Tabiona-Hanna Fire Department</a> and the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> protect the town. The Ute Tribal Police maintain jurisdiction over tribal lands. Tabiona also has a small <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">medical clinic</a> open on Wednesdays.</p>\n<p>The town provides the community’s water system. <a href=\"https://www.mlea.coop/\">Moon Lake Electric</a> powers the town, and <a href=\"https://stratanetworks.com/\">Strata Networks</a> is the local telecom provider. The two companies are cooperatively owned.</p>"
       },
       {
         "id": "things-to-do",
@@ -1449,7 +1449,7 @@
       },
       {
         "id": "area-services",
-        "title": "Area Services",
+        "title": "Local Services",
         "html": "<p>The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> serves the area, while the Ute Tribal Police Department has jurisdiction over tribal land. The <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Duchesne Fire Department</a> provides fire protection to Utahn. <a href=\"https://www.mlea.coop/\">Moon Lake Electric</a> provides power and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provides landline, mobile and internet service, both as cooperatives.</p>"
       },
       {
@@ -1482,11 +1482,11 @@
       {
         "id": "community-life",
         "title": "Community Life",
-        "html": "<p>Talmage has its own cemetery. Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/12718\">Moon Lake Ward</a>. Students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>.</p>"
+        "html": "<p>Talmage has its own cemetery. Latter-day Saints in the community still attend the <a href=\"https://maps.churchofjesuschrist.org/wards/12718\">Moon Lake Ward</a>. Students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>.</p>"
       },
       {
         "id": "area-services",
-        "title": "Area Services",
+        "title": "Local Services",
         "html": "<p>Talmage is served by the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. It’s protected by the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> supplies power, and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provides landline, cell and internet service. Both are cooperatives.</p>"
       }
     ]
