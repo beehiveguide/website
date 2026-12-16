@@ -186,47 +186,35 @@
   },
   "Boneta": {
     "founded": "Settled in 1907",
-    "lead": "Boneta is located west of <a href=\"altamont.html\">Altamont</a> along Utah State Route 87 in Duchesne County. To the north lies <a href=\"mountain-home.html\">Mountain Home</a>, and further west is <a href=\"talmage.html\">Talmage</a>. Boneta was settled in 1907 and named for the Spanish word “bonita,” meaning beautiful.",
+    "lead": "Boneta is located west of <a href=\"altamont.html\">Altamont</a> along Utah State Route 87 in Duchesne County. To the north lies <a href=\"mountain-home.html\">Mountain Home</a>, and southwest is <a href=\"talmage.html\">Talmage</a>.",
     "sources": [
-      "<strong>Name origin, founding and survey dates:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+      "<strong>Name origin, founding and survey dates:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Settlement, store, school, ward and road:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
     "sections": [
       {
-        "id": "government",
-        "title": "Government and Services",
-        "html": "<p>Boneta is served by the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>Boneta was settled in 1907. A store and a school in a residence also began that year. The community was named for the Spanish word “bonita,” meaning beautiful. The Boneta Ward was founded in 1910 and disbanded in 1957. The road connecting Boneta and Altamont was built as a project of the Works Progress Administration.</p>"
       },
       {
-        "id": "police-fire",
-        "title": "Public Safety",
-        "html": "<p>Boneta is served by the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff's Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation.</p>"
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>A Latter-day Saint <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5137195-01-01\">meetinghouse</a> is located in the area. Boneta’s residents attend the <a href=\"https://maps.churchofjesuschrist.org/wards/178705\">Lake Fork Ward</a>. Local students attend Altamont’s <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a>. Boneta shares a cemetery with Mountain Home.</p>\n<p>The Kinder Morgan Altamont natural gas liquids plant, in Boneta, processes <a href=\"https://www.kindermorgan.com/Operations/Natural-Gas/Index#tabs-gathering/processing\">80 million cubic feet per day</a> of natural gas, condensing out <a href=\"https://www.kindermorgan.com/Operations/Natural-Gas/Index#tabs-ngl\">4,000 barrels per day</a> of liquid byproducts (from the methane natural gas) and separating them into propane, butane and C5+.</p>\n<p><a href=\"https://www.quilts-n-fabrics.com/\">Quilts N Fabrics</a>, on 18750 W. (head south from the natural gas plant), sells fabric in-shop and online. It also offers in-person quilting classes and open sewing.</p>"
       },
       {
-        "id": "parks",
-        "title": "Parks and Recreation",
-        "html": "<p><a href=\"altamont.html\">Altamont</a>, nearby, has <a href=\"https://www.ucrd.org/our-parks\">a park</a> and rodeo arena.</p>"
-      },
-      {
-        "id": "cemeteries",
-        "title": "Cemetery",
-        "html": "<p>Boneta shares <a href=\"https://ushpo.utah.gov/cemetery/\">a cemetery</a> with <a href=\"mountain-home.html\">Mountain Home</a>.</p>"
-      },
-      {
-        "id": "schools",
-        "title": "Schools",
-        "html": "<p>Boneta's students attend school at <a href=\"https://aes.dcsd.org/\">Altamont elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> as part of the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
-      },
-      {
-        "id": "churches",
-        "title": "Church",
-        "html": "<p>Boneta is home to the <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5137195-01-01\">Latter-day Saint meetinghouse</a> for Boneta, <a href=\"talmage.html\">Talmage</a>, <a href=\"mountain-home.html\">Mountain Home</a> and parts of <a href=\"altonah.html\">Altonah</a>. It's part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/517488\">Altamont Utah Stake</a>.</p>"
-      },
-      {
-        "id": "businesses",
-        "title": "Businesses and Services",
-        "html": "<p>The Kinder Morgan Altamont natural gas liquids plant, in Boneta, processes <a href=\"https://www.kindermorgan.com/Operations/Natural-Gas/Index#tabs-gathering/processing\">80 million cubic feet per day</a> of natural gas, condensing out <a href=\"https://www.kindermorgan.com/Operations/Natural-Gas/Index#tabs-ngl\">4,000 barrels per day</a> of liquid byproducts (from the methane natural gas) and separating them into propane, butane and C5+.</p>\n    <p><a href=\"https://www.quilts-n-fabrics.com/\">Quilts N Fabrics</a>, on 18750 W. (head south from the natural gas plant), sells fabric in-shop and online. It also offers in-person quilting classes and open sewing.</p>"
+        "id": "local-services",
+        "title": "Local Services",
+        "html": "<p>Boneta is served by the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. The <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff's Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> protect the town. The Ute Tribal Police Department has jurisdiction over nearby tribal land. <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a>, both cooperatives, provide power and phone, cell and internet service.</p>"
       }
-    ]
+    ],
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "author": "Terence Larson",
+    "description": "Boneta is a community along State Route 87 near Altamont and Mountain Home in Duchesne County."
   },
   "Bridgeland": {
     "founded": "Settled in 1908",
@@ -502,7 +490,7 @@
       {
         "id": "community-life",
         "title": "Community Life",
-        "html": "<p>Hanna’s Latter-day Saint residents attend the <a href=\"https://maps.churchofjesuschrist.org/wards/2282496\">Hanna Ward</a>. Students attend <a href=\"https://tab.dcsd.org/\">elementary</a> and <a href=\"https://tab.dcsd.org/\">high school</a> in <a href=\"tabiona.html\">Tabiona</a>, about 4½ miles southeast. Tabiona is also home to a cemetery and Centennial Park, which has a rodeo arena and serves both towns. The Hanna Country store serves as a gas station, grocery and hardware store that also sells fishing supplies.</p>"
+        "html": "<p>Hanna’s Latter-day Saint residents attend the <a href=\"https://maps.churchofjesuschrist.org/wards/2282496\">Hanna Ward</a>. Students attend <a href=\"https://tab.dcsd.org/\">elementary</a> and <a href=\"https://tab.dcsd.org/\">high school</a> in <a href=\"tabiona.html\">Tabiona</a>, about 4½ miles southeast. The Hanna Country store serves as a gas station, grocery and hardware store that also sells fishing supplies.</p>"
       },
       {
         "id": "local-services",
