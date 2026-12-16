@@ -649,11 +649,34 @@
     "growing_card": true
   },
   "Mountain Home": {
-    "add_sections": [
+    "author": "Terence Larson",
+    "founded": "Settled in 1908",
+    "description": "Mountain Home is a community on a bench southeast of Boneta in Duchesne County.",
+    "lead": "Mountain Home is located on a bench above <a href=\"boneta.html\">Boneta</a> to the southeast. <a href=\"talmage.html\">Talmage</a> lies to the south and <a href=\"altonah.html\">Altonah</a> and the Lake Fork River to the west. Pigeon Water Creek is to the east. Lying at the base of the Uintas, the town is named for its mountainous location.",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "sources": [
+      "<strong>Settlement, ward and church history:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
+      "<strong>Early town, canal, post office and store:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, by Dillman</a>"
+    ],
+    "sections": [
       {
-        "id": "businesses",
-        "title": "Businesses and Services",
-        "html": "<p><a href=\"https://mountainhomelodgeutah.com/\">Mountain Home Lodge</a> has six rooms and a shared kitchen. It also has a small store with ice cream, and gas.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>Mountain Home grew out of the settlement of Boneta. At one point, there was talk of merging the two towns, but Mountain Home residents objected. The Farnsworth Canal was completed in 1911, bringing water from the Lake Fork River. The first post office and store in Mountain Home operated from a resident's home. The Mountain Home Ward was founded in 1913, and a chapel was constructed. The chapel burned in 1944. The Mountain Home and Talmage Wards combined in 1957.</p>"
+      },
+      {
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>Mountain Home Latter-day Saints attend the <a href=\"https://maps.churchofjesuschrist.org/wards/12718\">Moon Lake Ward</a>. The Mountain Home-Boneta Cemetery serves both communities. The community's students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>. <a href=\"https://mountainhomelodgeutah.com/\">Mountain Home Lodge</a> has six rooms and a shared kitchen. It also has a small store with ice cream, and gas.</p>"
+      },
+      {
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>Mountain Home is part of the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> serve the community. The Ute Tribal Police Department has jurisdiction over tribal land. <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a>, both cooperatives, provide power and phone, cell and internet service to the area.</p>"
       }
     ]
   },
