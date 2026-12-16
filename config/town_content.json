@@ -1483,18 +1483,18 @@
     "growing_card": true,
     "sources": [
       "<strong>Settlement, post office, school district and wards:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
-      "<strong>Platting and renaming:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+      "<strong>Survey and renaming:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
     ],
     "sections": [
       {
         "id": "history",
         "title": "History",
-        "html": "<p>Settlement to the Talmage area began around 1909. The Winn post office opened in 1911, and a townsite was platted in 1912, and the Winn School District was created. The town was renamed Talmage for Latter-day Saint Apostle James E. Talmage in 1914. A branch was created in 1913, and Talmage Ward was created c. 1916. The Ward was dissolved and merged into the Moon Lake Ward in 1957.</p>"
+        "html": "<p>Settlement to the Talmage area began around 1909. The Winn post office opened in 1911, and a townsite was surveyed in 1912, and the Winn School District was created. The town was renamed Talmage for Latter-day Saint Apostle James E. Talmage in 1914. A branch was created in 1913, and Talmage Ward was created c. 1916. It was dissolved and merged to form the Moon Lake Ward in 1957.</p>"
       },
       {
         "id": "community-life",
         "title": "Community Life",
-        "html": "<p>Talmage has its own cemetery. Latter-day Saints in the community attend the Moon Lake Ward. Students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>.</p>"
+        "html": "<p>Talmage has its own cemetery. Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/12718\">Moon Lake Ward</a>. Students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>.</p>"
       },
       {
         "id": "area-services",
