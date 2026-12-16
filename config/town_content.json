@@ -1457,7 +1457,7 @@
       {
         "id": "community-life",
         "title": "Community Life",
-        "html": "<p>Utahn is a scattered farming community. The community has its own cemetery. Its Latter-day Saint residents are part of the <a href=\"https://maps.churchofjesuschrist.org/wards/11185\">Duchesne 2nd Ward</a>. Students attend <a href=\"https://des.dcsd.org/\">Duchesne Elementary</a> (prekindergarten-6th) and <a href=\"https://dhs.dcsd.org/\">Duchesne High</a> (7th-12th) nearby.</p>"
+        "html": "<p>Utahn has its own cemetery. Its Latter-day Saint residents are part of the <a href=\"https://maps.churchofjesuschrist.org/wards/11185\">Duchesne 2nd Ward</a>. Students attend <a href=\"https://des.dcsd.org/\">Duchesne Elementary</a> and <a href=\"https://dhs.dcsd.org/\">Duchesne High</a>.</p>"
       },
       {
         "id": "area-services",
@@ -1468,6 +1468,38 @@
         "id": "things-to-do",
         "title": "Things to Do",
         "html": "<ul>\n<li><p class=\"h5 mb-1\">Starvation Reservoir:</p><p>Starvation Reservoir has a <a href=\"https://stateparks.utah.gov/parks/starvation/\">state park</a> with <a href=\"https://dwrapps.utah.gov/fishing/?NA=Strawberry%20River,%20Starvation%20Reservoir%20through%20Duchesne%20(Blue%20Ribbon)\">fishing</a>, including ice fishing, a boat ramp, campgrounds and cabins.</p></li>\n<li><p class=\"h5 mb-1\">Uinta Mountains and Indian Canyon:</p><p>The Uinta Mountains provide multiple recreation opportunities. The <a href=\"tabiona.html\">Tabiona</a> and <a href=\"hanna.html\">Hanna</a> area, the <a href=\"altamont.html\">Altamont</a> area and the <a href=\"https://www.visitutah.com/things-to-do/road-trips/undiscovered/natural-history-ancient-art\">Indian Canyon</a> area, south of <a href=\"duchesne.html\">Duchesne</a>, are a short drive away.</p></li>\n</ul>"
+      }
+    ]
+  },
+  "Talmage": {
+    "author": "Terence Larson",
+    "founded": "Settled in 1909",
+    "description": "Talmage is a farming community off State Route 87 near Boneta and Mountain Home in Duchesne County.",
+    "lead": "Talmage is a farming community off State Route 87 near <a href=\"boneta.html\">Boneta</a> and <a href=\"mountain-home.html\">Mountain Home</a>.",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "sources": [
+      "<strong>Settlement, post office, school district and wards:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
+      "<strong>Platting and renaming:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+    ],
+    "sections": [
+      {
+        "id": "history",
+        "title": "History",
+        "html": "<p>Settlement to the Talmage area began around 1909. The Winn post office opened in 1911, and a townsite was platted in 1912, and the Winn School District was created. The town was renamed Talmage for Latter-day Saint Apostle James E. Talmage in 1914. A branch was created in 1913, and Talmage Ward was created c. 1916. The Ward was dissolved and merged into the Moon Lake Ward in 1957.</p>"
+      },
+      {
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>Talmage has its own cemetery. Latter-day Saints in the community attend the Moon Lake Ward. Students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>.</p>"
+      },
+      {
+        "id": "area-services",
+        "title": "Area Services",
+        "html": "<p>Talmage is served by the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. It’s protected by the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> supplies power, and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provides landline, cell and internet service. Both are cooperatives.</p>"
       }
     ]
   }
