@@ -2059,6 +2059,11 @@ function buildPage(t) {
   );
   // New-template pages that keep only the cemetery credit use the cemetery date from it
   if (services.labels.length) src.ugrc = custom && custom.growing_card && services.labels.join() === "cemetery" ? source("Cemetery date", "ugrc") : SOURCES.ugrc(services.labels);
+  // When the population and the cemetery date both come from UGRC, list the source once
+  if (src.pop && pop && pop.source === "ugrcPop" && src.ugrc && src.ugrc.startsWith("<strong>Cemetery date:</strong>")) {
+    src.pop = source("Population and cemetery date", "ugrcPop");
+    delete src.ugrc;
+  }
   // A hand-set fire department (config/fire_departments.json) can name its own data page ("sourceUrl")
   const fdSrc = byTown(fireDepts, t);
   if (fdSrc && fdSrc.sourceUrl) {
