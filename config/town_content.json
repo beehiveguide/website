@@ -63,8 +63,8 @@
   "Altonah": {
     "author": "Terence Larson",
     "founded": "Settled in 1905",
-    "description": "Altonah is a scattered Upper Country community on a bench above the Lake Fork River, west and north of the town of Altamont.",
-    "lead": "Altonah, a scattered Upper Country community on a bench above the Lake Fork River to the west and north of the town of <a href=\"altamont.html\">Altamont</a>.",
+    "description": "Altonah, a scattered Upper Country community in Duchesne County, on a bench above the Lake Fork River to the west and north of the town of Altamont.",
+    "lead": "Altonah, a scattered Upper Country community in Duchesne County, on a bench above the Lake Fork River to the west and north of the town of <a href=\"altamont.html\">Altamont</a>.",
     "hide_sections": [
       "schools"
     ],
@@ -77,7 +77,7 @@
       "<strong>Lake Fork bench, settlement, post office, school and store:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
       "<strong>Early names and townsite:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
       "<strong>Allotment purchase:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
-      "<strong>Name date:</strong> A Harvest of Memories, 1905 to 1988",
+      "<strong>Name date:</strong> <a href=\"https://catalog.duchesnelibraries.org/GroupedWork/24276827-5428-bf58-de22-954977ea4747-eng/Home\">A Harvest of Memories, 1905 to 1988</a>",
       "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>",
       "<strong>Wards and creamery:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
@@ -130,58 +130,42 @@
   },
   "Bluebell": {
     "founded": "Settled in 1907",
-    "lead": "Bluebell is a small community in Duchesne County, located near <a href=\"altamont.html\">Altamont</a>. The Gales were the first family to settle the town in 1907. Others joined in 1908. School began in a granary in 1909, and a church house opened in 1910. The town was named for the wildflowers growing in the area.",
+    "lead": "Bluebell is a small community in Duchesne County, located in the Upper Country east of <a href=\"altamont.html\">Altamont</a> and north of <a href=\"upalco.html\">Upalco</a>. It was named for the wildflowers growing in the area.",
     "sources": [
-      "<strong>Settlement dates:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
-      "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
-      "<strong>Cemetery dates:</strong> <a href=\"https://gis.utah.gov/products/sgid/categories/\">UGRC</a> <small class=\"font-sans fst-italic text-secondary\">(<a href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"link-secondary\">CC-BY-4.0</a>)</small>"
+      "<strong>Name origin, settlement, school, church, irrigation and chapel:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
     ],
     "sections": [
       {
-        "id": "government",
-        "title": "Government and Services",
-        "html": "<p>Bluebell is served by the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>The Gales were the first family to settle the town in 1907. Others joined in 1908. School began in a granary the next year, and a church house opened in 1910.</p><p>The Farmer’s Irrigation Company was organized in 1910, bringing water from the Lake Fork River. The company merged with the Dry Gulch Irrigation Company in 1945.</p><p>Construction on a new chapel began in 1939, but it burned just before it was finished. A new building was completed in spring 1941.</p>"
       },
       {
-        "id": "police-fire",
-        "title": "Public Safety",
-        "html": "<p>Bluebell is served by the <a href=\"https://www.facebook.com/p/Duchesne-County-Sheriffs-Office-100064574928585/\">Duchesne County Sheriff's Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation.</p>"
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>The <a href=\"https://local.churchofjesuschrist.org/en/units/us/ut/bluebell-ward\">Bluebell Ward</a> of The Church of Jesus Christ of Latter-day Saints holds meetings at the <a href=\"https://maps.churchofjesuschrist.org/stakes/517488\">stake center</a> in <a href=\"altamont.html\">Altamont</a>. Bluebell’s young people attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in Altamont. The <a href=\"https://ushpo.utah.gov/cemetery/\">Bluebell Cemetery</a>, which dates to 1913, lies just west of town.</p><p>The <a href=\"https://www.facebook.com/groups/488686317946502/\">Bluebell Community Park</a> has a pavilion, playground, sports field, volleyball pit, basketball court and walking track. Bluebell’s Independence Day celebration includes a breakfast and flag ceremony at the park.</p><p>The <a href=\"https://www.facebook.com/p/The-Bluebell-Store-Grill-100057573575104/\">Bluebell Store &amp; Grille</a> was established as a general store in 1915. Today, it hosts a convenience store, <a href=\"https://tools.usps.com/locations/details/1355270\">post office</a> and grill that serves breakfast, lunch and dinner. The <a href=\"https://www.bluebellcornmaze.com/\">Bluebell Corn Maze</a> also draws visitors to the town each fall.</p>",
+        "keep_sources": [
+          "cemetery"
+        ]
       },
       {
-        "id": "events",
-        "title": "Community Events",
-        "html": "<p>Bluebell's Independence Day celebration includes a breakfast and flag ceremony at the park. The <a href=\"https://www.bluebellcornmaze.com/\">Bluebell Corn Maze</a> also draws visitors to the town each fall.</p>"
-      },
-      {
-        "id": "parks",
-        "title": "Parks and Recreation",
-        "html": "<p>The <a href=\"https://www.facebook.com/groups/488686317946502/\">Bluebell Community Park</a> has a pavilion, playground, sports field, volleyball pit, basketball court and walking track.</p>"
-      },
-      {
-        "id": "cemeteries",
-        "title": "Cemetery",
-        "html": "<p>The <a href=\"https://ushpo.utah.gov/cemetery/\">Bluebell Cemetery</a>, which dates to 1913, lies just west of town.</p>"
-      },
-      {
-        "id": "schools",
-        "title": "Schools",
-        "html": "<p>Bluebell's young people attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>, as part of the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
-      },
-      {
-        "id": "churches",
-        "title": "Church",
-        "html": "<p>The <a href=\"https://local.churchofjesuschrist.org/en/units/us/ut/bluebell-ward\">Bluebell Ward</a> of The Church of Jesus Christ of Latter-day Saints holds meetings at the <a href=\"https://maps.churchofjesuschrist.org/stakes/517488?\">stake center</a> in <a href=\"altamont.html\">Altamont</a>.</p>"
-      },
-      {
-        "id": "businesses",
-        "title": "Businesses and Services",
-        "html": "<p>The <a href=\"https://www.facebook.com/p/The-Bluebell-Store-Grill-100057573575104/\">Bluebell Store &amp; Grille</a> was established as a general store in 1915. Today, it hosts a convenience store, <a href=\"https://tools.usps.com/locations/details/1355270\">post office</a> and grill that serves breakfast, lunch and dinner.</p>"
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>Bluebell is served by the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>.</p><p>The <a href=\"https://www.facebook.com/p/Duchesne-County-Sheriffs-Office-100064574928585/\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> protect the town. The Ute Tribal Police Department has jurisdiction over nearby tribal land.</p><p>The local cooperatives <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provide power and phone, cell and internet service to the area.</p>"
       }
-    ]
+    ],
+    "author": "Terence Larson",
+    "hide_sections": [
+      "schools"
+    ],
+    "hide_soil": true,
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "description": "Bluebell is a small community in Duchesne County, located in the Upper Country east of Altamont and north of Upalco. It was named for the wildflowers growing in the area."
   },
   "Boneta": {
     "founded": "Settled in 1907",
-    "lead": "Boneta is located west of <a href=\"altamont.html\">Altamont</a> along Utah State Route 87 on a bench west of the Lake Fork River. To the north lies <a href=\"mountain-home.html\">Mountain Home</a>, and southwest is <a href=\"talmage.html\">Talmage</a>.",
+    "lead": "Boneta is located west of <a href=\"altamont.html\">Altamont</a> along Utah State Route 87 on a bench west of the Lake Fork River in Duchesne County. To the north lies <a href=\"mountain-home.html\">Mountain Home</a>, and southwest is <a href=\"talmage.html\">Talmage</a>.",
     "sources": [
       "<strong>Location, church building and fire:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
       "<strong>Settlement, store, school, ward and road:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
@@ -210,7 +194,7 @@
     "history_sources_after_facts": true,
     "growing_card": true,
     "author": "Terence Larson",
-    "description": "Boneta is a community along State Route 87 on a bench west of the Lake Fork River in Duchesne County.",
+    "description": "Boneta is located west of Altamont along Utah State Route 87 on a bench west of the Lake Fork River in Duchesne County. To the north lies Mountain Home, and southwest is Talmage.",
     "lead_sources": [
       "<strong>Location, church building and fire:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>"
     ]
@@ -430,8 +414,8 @@
   "Fruitland": {
     "author": "Terence Larson",
     "founded": "Settled in 1907",
-    "description": "Fruitland is a small community along Highway 40 between Strawberry and Duchesne, surrounded by miles of scattered homes and properties.",
-    "lead": "Fruitland sits along Highway 40 on the west end of Duchesne County, between Strawberry and Duchesne. It’s a small central community surrounded by miles of scattered homes and properties across the local terrain.",
+    "description": "Fruitland sits along Highway 40 on the west end of Duchesne County, between Strawberry and Duchesne. It’s a small central community surrounded by miles of scattered homes and properties.",
+    "lead": "Fruitland sits along Highway 40 on the west end of Duchesne County, between Strawberry and Duchesne. It’s a small central community surrounded by miles of scattered homes and properties.",
     "hide_soil": true,
     "hide_sections": [
       "schools"
@@ -472,8 +456,8 @@
   "Hanna": {
     "author": "Terence Larson",
     "founded": "Settled in 1905",
-    "lead": "Hanna is a farming community along State Route 35. The community consists of irrigated pastures and hayfields in the upper Duchesne River Valley at the base of the Uinta Mountains.",
-    "description": "Hanna is a farming community along State Route 35, with irrigated pastures and hayfields in the upper Duchesne River Valley at the base of the Uintas.",
+    "lead": "Hanna is a farming community along State Route 35 in Duchesne County. The community consists of irrigated pastures and hayfields in the upper Duchesne River Valley at the base of the Uinta Mountains.",
+    "description": "Hanna is a farming community along State Route 35 in Duchesne County. The community consists of irrigated pastures and hayfields in the upper Duchesne River Valley at the base of the Uinta Mountains.",
     "sources": [
       "<strong>Community description:</strong> <a href=\"https://archive.org/details/in.ernet.dli.2015.178734/mode/2up\">Utah: A Guide to the State, by the Utah Writers’ Project</a>",
       "<strong>Indian agency and settlement date:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
@@ -574,8 +558,8 @@
   "Stockmore": {
     "author": "Terence Larson",
     "founded": "Settled in 1905",
-    "description": "Stockmore is a historic townsite, originally founded as part of a land scheme, at the north end of the Tabby Valley, near Hanna.",
-    "lead": "Stockmore is a historic townsite, originally founded as part of a land scheme, at the north end of the Tabby Valley, near <a href=\"hanna.html\">Hanna</a>.",
+    "description": "Stockmore is a historic townsite in Duchesne County, originally founded as part of a land scheme, at the north end of the Tabby Valley, near Hanna.",
+    "lead": "Stockmore is a historic townsite in Duchesne County, originally founded as part of a land scheme, at the north end of the Tabby Valley, near <a href=\"hanna.html\">Hanna</a>.",
     "sources": [
       "<strong>Land scheme:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
       "<strong>Name origin and townsite:</strong> <a href=\"https://npgallery.nps.gov/GetAsset/c6ee08bb-6d54-44dc-b84d-5734118adbd3\">Stockmore Ranger Station, National Register of Historic Places nomination</a>",
@@ -611,8 +595,8 @@
   },
   "Tabiona": {
     "author": "Terence Larson",
-    "description": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona (or Tabby) serves as the social center of the surrounding valley, which includes the nearby community of Hanna.",
-    "lead": "Located at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona (or Tabby) serves as the social center of the surrounding valley, which includes the nearby community of <a href=\"hanna.html\">Hanna</a>.",
+    "description": "Located in Duchesne County at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona (or Tabby) serves as the social center of the surrounding valley, which includes the nearby community of Hanna.",
+    "lead": "Located in Duchesne County at the foot of Tabby Mountain, along the Duchesne River, off State Road 35, Tabiona (or Tabby) serves as the social center of the surrounding valley, which includes the nearby community of <a href=\"hanna.html\">Hanna</a>.",
     "sources": [
       "<strong>Fort and town names:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
       "<strong>Allotment purchase:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>",
@@ -654,8 +638,8 @@
   "Mountain Home": {
     "author": "Terence Larson",
     "founded": "Settled in 1908",
-    "description": "Mountain Home is a community on a bench southeast of Boneta in Duchesne County.",
-    "lead": "Mountain Home is located on a bench above <a href=\"boneta.html\">Boneta</a> to the southeast. <a href=\"talmage.html\">Talmage</a> lies to the south and <a href=\"altonah.html\">Altonah</a> and the Lake Fork River to the west. Pigeon Water Creek is to the east. Lying at the base of the Uintas, the town is named for its mountainous location.",
+    "description": "Mountain Home is a community in Duchesne County, located on a bench above Boneta to the southeast. Talmage lies to the south and Altonah and the Lake Fork River to the west. Pigeon Water Creek is to the east. Lying at the base of the Uintas, the town is named for its mountainous location.",
+    "lead": "Mountain Home is a community in Duchesne County, located on a bench above <a href=\"boneta.html\">Boneta</a> to the southeast. <a href=\"talmage.html\">Talmage</a> lies to the south and <a href=\"altonah.html\">Altonah</a> and the Lake Fork River to the west. Pigeon Water Creek is to the east. Lying at the base of the Uintas, the town is named for its mountainous location.",
     "hide_sections": [
       "schools"
     ],
@@ -690,14 +674,38 @@
     "history_sources_after_facts": true
   },
   "Mount Emmons": {
-    "add_sections": [
+    "author": "Terence Larson",
+    "founded": "Settled in 1906",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "sources": [
+      "<strong>Settlement, branch, meetings, name vote and ward:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Townsite:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>",
+      "<strong>Chapel:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
+    ],
+    "sections": [
       {
-        "id": "cemetery",
-        "title": "Cemetery",
-        "before": "churches",
-        "html": "<p>The <a href=\"https://ushpo.utah.gov/cemetery/\">Altamont-Mount Emmons Cemetery</a> is located off State Route 87 just west of <a href=\"altamont.html\">Altamont</a>.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>The first settlers moved to the Mount Emmons area in 1906. A Latter-day Saint branch was formed in 1913. Church meetings were held in the Cataract Schoolhouse. A townsite was laid out in 1914 and named Banner. In 1915, residents renamed the community Mount Emmons, after a peak north of town. The Mount Emmons Ward was organized in 1916. Members dedicated a chapel in 1924.</p>"
+      },
+      {
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>Latter-day Saints in Mount Emmons attend the <a href=\"https://maps.churchofjesuschrist.org/wards/12696\">Altamont 1st Ward</a>. Students from the area attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>. The <a href=\"https://ushpo.utah.gov/cemetery/\">Altamont-Mount Emmons Cemetery</a> is located off State Route 87 just west of <a href=\"altamont.html\">Altamont</a>.</p>"
+      },
+      {
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>Mount Emmons is part of the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> provide protection. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. The local cooperatives <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provide power and phone, cell and internet service to the area.</p>"
       }
-    ]
+    ],
+    "lead": "Mount Emmons is a community along State Route 86 in Duchesne County. It’s located in the Upper Country, southeast of <a href=\"altamont.html\">Altamont</a> and <a href=\"altonah.html\">Altonah</a>, west of <a href=\"bluebell.html\">Bluebell</a> and northwest of <a href=\"upalco.html\">Upalco</a>.",
+    "description": "Mount Emmons is a community along State Route 86 in Duchesne County. It’s located in the Upper Country, southeast of Altamont and Altonah, west of Bluebell and northwest of Upalco."
   },
   "Whiterocks": {
     "schools_html": "<p><a href=\"https://www.utetribe.com/departments/head-start.html\">Whiterocks Head Start Center</a> (prekindergarten) is a preschool operated by the Ute Tribe.</p>",
@@ -1457,8 +1465,8 @@
   "Utahn": {
     "author": "Terence Larson",
     "founded": "Settled in 1905",
-    "description": "Utahn is a small farming community along State Route 35 and the Duchesne River, about nine miles northwest of Duchesne.",
-    "lead": "Utahn is a scattered farming community located along State Route 35 and the Duchesne River, about nine miles northwest of the city of <a href=\"duchesne.html\">Duchesne</a>.",
+    "description": "Utahn is a scattered farming community in Duchesne County, located along State Route 35 and the Duchesne River, about nine miles northwest of the city of Duchesne.",
+    "lead": "Utahn is a scattered farming community in Duchesne County, located along State Route 35 and the Duchesne River, about nine miles northwest of the city of <a href=\"duchesne.html\">Duchesne</a>.",
     "hide_sections": [
       "schools"
     ],
@@ -1495,7 +1503,7 @@
     "author": "Terence Larson",
     "founded": "Settled in 1909",
     "description": "Talmage is a farming community off State Route 87 near Boneta and Mountain Home in Duchesne County.",
-    "lead": "Talmage is a farming community off State Route 87 near <a href=\"boneta.html\">Boneta</a> and <a href=\"mountain-home.html\">Mountain Home</a>.",
+    "lead": "Talmage is a farming community off State Route 87 near <a href=\"boneta.html\">Boneta</a> and <a href=\"mountain-home.html\">Mountain Home</a> in Duchesne County.",
     "hide_sections": [
       "schools"
     ],
