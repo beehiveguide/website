@@ -273,32 +273,42 @@
     ]
   },
   "Ioka": {
-    "founded": "Settled in 1907",
-    "lead": "Ioka is a scattered community, located between Highway 40 and <a href=\"upalco.html\">Upalco</a> along Utah State Route 87 (the stretch there is called Ioka Lane). Ioka was settled in 1907 and named after a Ute leader.",
+    "author": "Terence Larson",
+    "founded": "Settled in 1906",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "lead": "Ioka is a community, located in Duchesne County along Utah State Route 87 about five miles northwest of <a href=\"myton.html\">Myton</a>. It was named after a Ute leader.",
+    "description": "Ioka is a community, located in Duchesne County along Utah State Route 87 about five miles northwest of Myton. It was named after a Ute leader.",
+    "lead_sources": [
+      "<strong>Settlement, school and mercantile:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Location and name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+    ],
     "sources": [
-      "<strong>Name origin, founding and survey dates:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
-      "<strong>Cemetery dates:</strong> <a href=\"https://gis.utah.gov/products/sgid/categories/\">UGRC</a> <small class=\"font-sans fst-italic text-secondary\">(<a href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"link-secondary\">CC-BY-4.0</a>)</small>"
+      "<strong>Settlement, school and mercantile:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Location and name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Post office, church house and trading center:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=9633707\">The Roosevelt Standard, Dec. 8, 1938</a>"
     ],
     "sections": [
       {
-        "id": "police-fire",
-        "title": "Public Safety",
-        "html": "<p>Most of Ioka is served by the <a href=\"https://www.rooseveltcity.gov/154/Fire\">Roosevelt Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>The first homesteaders came to Ioka in 1906. A frame schoolhouse was built in 1907. A mercantile opened in 1908. The town once had its own post office and church house. It was also a small trading center.</p>"
       },
       {
-        "id": "cemeteries",
-        "title": "Cemeteries",
-        "html": "<p>Ioka has two <a href=\"https://ushpo.utah.gov/cemetery/\">cemeteries</a>, both located on the bench south of the community: the Ioka Memorial Park (1926) and the Old Ioka Cemetery (1906).</p>"
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>The <a href=\"https://maps.churchofjesuschrist.org/wards/1727400\">Ioka Ward</a> of The Church of Jesus Christ of Latter-day Saints meets in <a href=\"myton.html\">Myton</a>. Ioka students are assigned to <a href=\"https://ces.dcsd.org/\">Centennial Elementary</a>, <a href=\"https://rjhs.dcsd.org/\">Roosevelt Junior High</a> and <a href=\"https://uhs.dcsd.org/\">Union High</a> in Roosevelt. Ioka has two cemeteries, both located on the bench south of the community: the Ioka Memorial Park (1926) and the Old Ioka Cemetery (1906).</p>",
+        "keep_sources": [
+          "cemetery"
+        ]
       },
       {
-        "id": "schools",
-        "title": "Schools",
-        "html": "<p>Ioka students attend <a href=\"https://ces.dcsd.org/\">Centennial Elementary</a>, <a href=\"https://rjhs.dcsd.org/\">Roosevelt Junior High</a> and <a href=\"https://uhs.dcsd.org/\">Union High</a> in <a href=\"roosevelt.html\">Roosevelt</a>. Ioka is located in the <a href=\"https://www.dcsd.org/\">Duchesne County School District</a>.</p>"
-      },
-      {
-        "id": "churches",
-        "title": "Church",
-        "html": "<p>The <a href=\"https://maps.churchofjesuschrist.org/wards/1727400\">Ioka Ward</a> of The Church of Jesus Christ of Latter-day Saints meets in <a href=\"myton.html\">Myton</a>. It's part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500844\">Roosevelt Stake</a>.</p>"
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>Law enforcement is provided by the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Department</a> and, on tribal lands, the Ute Tribe’s Police Department. The local cooperatives <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provide power and phone, cell and internet service to the area.</p>"
       }
     ]
   },
