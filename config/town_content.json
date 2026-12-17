@@ -161,7 +161,10 @@
     "hide_soil": true,
     "history_sources_after_facts": true,
     "growing_card": true,
-    "description": "Bluebell is a small community in Duchesne County, located in the Upper Country east of Altamont and north of Upalco. It was named for the wildflowers growing in the area."
+    "description": "Bluebell is a small community in Duchesne County, located in the Upper Country east of Altamont and north of Upalco. It was named for the wildflowers growing in the area.",
+    "lead_sources": [
+      "<strong>Name origin, settlement, school, church, irrigation and chapel:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
+    ]
   },
   "Boneta": {
     "founded": "Settled in 1907",
@@ -705,7 +708,10 @@
       }
     ],
     "lead": "Mount Emmons is a community along State Route 86 in Duchesne County. It’s located in the Upper Country, southeast of <a href=\"altamont.html\">Altamont</a> and <a href=\"altonah.html\">Altonah</a>, west of <a href=\"bluebell.html\">Bluebell</a> and northwest of <a href=\"upalco.html\">Upalco</a>.",
-    "description": "Mount Emmons is a community along State Route 86 in Duchesne County. It’s located in the Upper Country, southeast of Altamont and Altonah, west of Bluebell and northwest of Upalco."
+    "description": "Mount Emmons is a community along State Route 86 in Duchesne County. It’s located in the Upper Country, southeast of Altamont and Altonah, west of Bluebell and northwest of Upalco.",
+    "lead_sources": [
+      "<strong>Settlement, branch, meetings, name vote and ward:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
+    ]
   },
   "Whiterocks": {
     "schools_html": "<p><a href=\"https://www.utetribe.com/departments/head-start.html\">Whiterocks Head Start Center</a> (prekindergarten) is a preschool operated by the Ute Tribe.</p>",
