@@ -1536,5 +1536,46 @@
         "html": "<p>Talmage is served by the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. It’s protected by the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> supplies power, and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provides landline, cell and internet service. Both are cooperatives.</p>"
       }
     ]
+  },
+  "Upalco": {
+    "author": "Terence Larson",
+    "founded": "Settled in 1905",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "lead": "Upalco is a small community in Duchesne County about 7½ miles southeast of <a href=\"altamont.html\">Altamont</a>.",
+    "description": "Upalco is a small community in Duchesne County about 7½ miles southeast of Altamont.",
+    "lead_sources": [
+      "<strong>Settlement, stores, school, name and church hall:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Distance from Altamont:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+    ],
+    "sources": [
+      "<strong>Settlement, stores, school, name and church hall:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Distance from Altamont:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Name origin:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>",
+      "<strong>Branch and ward:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
+    ],
+    "sections": [
+      {
+        "id": "history",
+        "title": "History",
+        "html": "<p>The first settlers came to the Upalco area in 1905. A tent store opened in 1907, followed by a rock store in 1908. The area was first called Lake Fork. About 1913, a power plant was built nearby. The community was renamed Upalco, a contraction of the Uintah Power and Light Company.</p><p>A shanty served as the first schoolhouse in 1909. Settlers finished a new school the next spring. The Lake Fork Branch was organized in 1915. It became the Upalco Ward in 1917. Work began on a church and hall in 1919. The Upalco Ward combined with the Mount Emmons Ward in 1957.</p>"
+      },
+      {
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>Upalco’s students attend <a href=\"https://aes.dcsd.org/\">elementary</a> and <a href=\"https://ahs.dcsd.org/\">high school</a> in <a href=\"altamont.html\">Altamont</a>. Latter-day Saints in the community attend the <a href=\"https://maps.churchofjesuschrist.org/wards/10642\">Altamont 2nd Ward</a>. The <a href=\"https://ushpo.utah.gov/cemetery/\">Upalco Cemetery</a> dates to 1918.</p>",
+        "keep_sources": [
+          "cemetery"
+        ]
+      },
+      {
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>Upalco is part of the <a href=\"https://www.waterrights.utah.gov/asp_apps/viewEditPWS/pwsView.asp?SYSTEM_ID=1021\">Johnson Water District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> serve the community. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. The cooperatives <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provide power and phone, cell and internet service to the area.</p>"
+      }
+    ]
   }
 }
