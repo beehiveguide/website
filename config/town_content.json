@@ -100,31 +100,41 @@
     ]
   },
   "Arcadia": {
+    "author": "Terence Larson",
     "founded": "Settled in 1906",
-    "lead": "Arcadia is a scattered community in Duchesne County. It was first settled in 1906 and previously called Red Cap, after a Ute leader. Its current name comes from the Arcadian region of Greece.",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "lead": "Arcadia is a scattered community in Duchesne County about 4½ miles north of <a href=\"bridgeland.html\">Bridgeland</a>. The community is surrounded by high bluffs. To the north and northeast, the Lake Fork River runs along their base. <a href=\"upalco.html\">Upalco</a> and <a href=\"ioka.html\">Ioka</a> sit at the top.",
+    "description": "Arcadia is a scattered community in Duchesne County about 4½ miles north of Bridgeland. The community is surrounded by high bluffs. To the north and northeast, the Lake Fork River runs along their base. Upalco and Ioka sit at the top.",
+    "lead_sources": [
+      "<strong>Settlement, school, post office, wards and chapel:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Distance from Bridgeland:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Bluffs:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>"
+    ],
     "sources": [
-      "<strong>Name origin, founding and survey dates:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+      "<strong>Settlement, school, post office, wards and chapel:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Distance from Bridgeland:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Bluffs:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>",
+      "<strong>Reservoir:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
     "sections": [
       {
-        "id": "government",
-        "title": "Government and Services",
-        "html": "<p>Arcadia is part of the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a> and within the boundaries of the <a href=\"https://www.eastduchesnewater.gov/\">East Duchesne Culinary Water Improvement District</a>.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>The Arcadia area was first settled in 1906 and originally called Red Cap, after a Ute leader who lived along the Lake Fork River. Eventually the community got a one-room schoolhouse and a post office.</p><p>Originally settlers attended the branch in Midview to the southeast. The North Midview branch was created in 1914. The ward became the Arcadia Ward in 1917. It was named for the Arcadian region of Greece. A chapel was constructed in 1923.</p><p>In 1937, the Midview Reservoir (Lake Boreham) was completed in the area, a project of the Civilian Conservation Corps.</p>"
       },
       {
-        "id": "police-fire",
-        "title": "Public Safety",
-        "html": "<p>Law enforcement is provided by the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff's Office</a>. Fire service is provided by the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Myton Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation.</p>"
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>The old Redcap Cemetery, located in the community, retains Arcadia’s former name. Most of the community lies within the boundaries of the <a href=\"https://maps.churchofjesuschrist.org/wards/10642\">Altamont 2nd Ward</a>. School assignments are split between several different schools in the Duchesne County District.</p><p><a href=\"https://chucksmeatinc.com/\">Chuck’s Meats</a> maintains a processing plant in Arcadia. Its <a href=\"https://chucksmeatinc.com/retail-stores/\">retail store</a> is located in <a href=\"duchesne.html\">Duchesne</a>.</p>"
       },
       {
-        "id": "cemeteries",
-        "title": "Cemetery",
-        "html": "<p>The old <a href=\"https://ushpo.utah.gov/cemetery/\">Red Cap Cemetery</a> is located in Arcadia.</p>"
-      },
-      {
-        "id": "businesses",
-        "title": "Businesses and Services",
-        "html": "<p><a href=\"https://chucksmeatinc.com/\">Chuck's Meats</a> maintains a processing plant in Arcadia. Its <a href=\"https://chucksmeatinc.com/retail-stores/\">retail store</a> is located in <a href=\"duchesne.html\">Duchesne</a>.</p>"
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>Arcadia is part of the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a> and within the <a href=\"https://www.eastduchesnewater.gov/\">East Duchesne Culinary Water Improvement District</a>. Law enforcement is provided by the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff’s Office</a> and fire protection by the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Myton Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land.</p>"
       }
     ]
   },
@@ -300,7 +310,7 @@
       {
         "id": "community-life",
         "title": "Community Life",
-        "html": "<p>The <a href=\"https://maps.churchofjesuschrist.org/wards/1727400\">Ioka Ward</a> of The Church of Jesus Christ of Latter-day Saints meets in <a href=\"myton.html\">Myton</a>. Ioka students are assigned to <a href=\"https://ces.dcsd.org/\">Centennial Elementary</a>, <a href=\"https://rjhs.dcsd.org/\">Roosevelt Junior High</a> and <a href=\"https://uhs.dcsd.org/\">Union High</a> in Roosevelt. Ioka has two cemeteries, both located on the bench south of the community: the Ioka Memorial Park (1926) and the Old Ioka Cemetery (1906).</p>",
+        "html": "<p>The <a href=\"https://maps.churchofjesuschrist.org/wards/1727400\">Ioka Ward</a> of The Church of Jesus Christ of Latter-day Saints meets in Myton. Ioka students are generally assigned to <a href=\"https://ces.dcsd.org/\">Centennial Elementary</a>, <a href=\"https://rjhs.dcsd.org/\">Roosevelt Junior High</a> and <a href=\"https://uhs.dcsd.org/\">Union High</a> in Roosevelt. Ioka has two cemeteries, both located on the bench south of the community: the Ioka Memorial Park (1926) and the Old Ioka Cemetery (1906).</p>",
         "keep_sources": [
           "cemetery"
         ]
@@ -308,7 +318,7 @@
       {
         "id": "area-services",
         "title": "Local Services",
-        "html": "<p>Law enforcement is provided by the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Department</a> and, on tribal lands, the Ute Tribe’s Police Department. The local cooperatives <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provide power and phone, cell and internet service to the area.</p>"
+        "html": "<p>Most of Ioka is served by the <a href=\"https://www.rooseveltcity.gov/154/Fire\">Roosevelt Fire Department</a>. Law enforcement is provided by the <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Department</a> and, on tribal lands, the Ute Tribe’s Police Department. The local cooperatives <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provide power and phone, cell and internet service to the area.</p>"
       }
     ]
   },
