@@ -514,44 +514,6 @@
       "cta": "Shop Steadfast Golf"
     },
     {
-      "brand": "Triple Bristle",
-      "name": "Clean smarter 728x90",
-      "width": 728,
-      "height": 90,
-      "shape": "banner",
-      "href": "https://www.awin1.com/cread.php?s=4570385&v=121760&q=586578&r=3149357",
-      "src": "https://www.awin1.com/cshow.php?s=4570385&v=121760&q=586578&r=3149357",
-      "alt": "Triple Bristle 3-sided toothbrush",
-      "verified": true,
-      "sizeKb": 36,
-      "disabled": true
-    },
-    {
-      "brand": "Triple Bristle",
-      "name": "3-sided clean 728x90",
-      "width": 728,
-      "height": 90,
-      "shape": "banner",
-      "href": "https://www.awin1.com/cread.php?s=4570383&v=121760&q=586578&r=3149357",
-      "src": "https://www.awin1.com/cshow.php?s=4570383&v=121760&q=586578&r=3149357",
-      "alt": "Triple Bristle 3-sided toothbrush",
-      "verified": true,
-      "sizeKb": 38
-    },
-    {
-      "brand": "Triple Bristle",
-      "name": "Clean smarter 300x250",
-      "width": 300,
-      "height": 250,
-      "shape": "side",
-      "href": "https://www.awin1.com/cread.php?s=4570375&v=121760&q=586578&r=3149357",
-      "src": "https://www.awin1.com/cshow.php?s=4570375&v=121760&q=586578&r=3149357",
-      "alt": "Triple Bristle 3-sided toothbrush",
-      "verified": true,
-      "sizeKb": 32,
-      "bare": true
-    },
-    {
       "brand": "Sunjoy",
       "name": "Outdoor living 728x90",
       "width": 728,
@@ -1120,9 +1082,6 @@
       "general"
     ],
     "Steadfast Golf": [
-      "general"
-    ],
-    "Triple Bristle": [
       "general"
     ],
     "Sunjoy": [

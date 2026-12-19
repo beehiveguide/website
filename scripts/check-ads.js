@@ -22,6 +22,8 @@ async function get(url, wantImage) {
     if (wantImage === "link") return r.status < 400 ? "ok" : `HTTP ${r.status}`;
     if (r.status !== 200) return `HTTP ${r.status}`;
     if (wantImage && !/^image\//.test(r.headers.get("content-type") || "")) return "not an image";
+    // A removed Awin creative can still answer 200 with a blank 1-pixel image
+    if (wantImage && (await r.arrayBuffer()).byteLength < 1000) return "blank picture";
     return "ok";
   } catch (e) {
     return "ERROR";

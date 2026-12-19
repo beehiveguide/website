@@ -19,6 +19,18 @@
   D.banners = notEnded(D.banners);
   D.tall = notEnded(D.tall);
   D.text = notEnded(D.text);
+  // A sponsor whose pictures come back blank or missing (it left Awin) is
+  // remembered in this browser, and all of its ads are skipped from then on
+  const deadKey = "bh-dead-brands";
+  let dead = [];
+  try {
+    dead = JSON.parse(localStorage.getItem(deadKey) || "[]");
+  } catch (e) {}
+  const alive = (list) => (list || []).filter((x) => !dead.includes(x.brand));
+  D.images = alive(D.images);
+  D.banners = alive(D.banners);
+  D.tall = alive(D.tall);
+  D.text = alive(D.text);
   // Default spots use Awin brands tagged "general" (broad interest); if none are tagged, all
   const general = (list) => {
     const g = (list || []).filter((x) => (x.topics || []).includes("general"));
@@ -72,7 +84,7 @@
   // A card: picture, a rule, then title, a line of copy and a link, all one
   // link to the sponsor (copy comes from brandCopy in config/awin.json)
   const picture = (a, tall) =>
-    `<a class="ad-card-link" rel="sponsored" href="${esc(a.href)}"><span class="ad-card-img${a.logo ? " ad-card-logo" : ""}${a.pad ? " ad-card-img-pad" : ""}${a.trim && !tall ? " ad-card-img-trim" : ""}${tall && !a.native ? " ad-card-img-tall" : ""}${a.native ? " ad-card-img-native" : ""}"${typeof a.pad === "number" ? ` style="padding:${a.pad}rem"` : ""}><img src="${esc(a.src)}" width="${a.width}" height="${a.height}" alt="${esc(a.alt)}" ${a.logo && a.width <= 400 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'}${a.logo && a.logoWidth ? ` style="width:${a.logoWidth}px;max-width:90%;height:auto"` : ""}></span>${a.title || a.blurb || a.cta ? `<span class="ad-card-text">${a.title ? `<strong class="font-zilla ad-card-title">${esc(a.title)}</strong>` : ""}${a.blurb ? `<span class="font-sans ad-card-body">${esc(a.blurb)}</span>` : ""}${a.cta ? `<span class="font-arial link-secondary ad-card-cta">${esc(a.cta)}</span>` : ""}</span>` : ""}</a>`;
+    `<a class="ad-card-link" rel="sponsored" href="${esc(a.href)}"><span class="ad-card-img${a.logo ? " ad-card-logo" : ""}${a.pad ? " ad-card-img-pad" : ""}${a.trim && !tall ? " ad-card-img-trim" : ""}${tall && !a.native ? " ad-card-img-tall" : ""}${a.native ? " ad-card-img-native" : ""}"${typeof a.pad === "number" ? ` style="padding:${a.pad}rem"` : ""}><img data-brand="${esc(a.brand)}" src="${esc(a.src)}" width="${a.width}" height="${a.height}" alt="${esc(a.alt)}" ${a.logo && a.width <= 400 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'}${a.logo && a.logoWidth ? ` style="width:${a.logoWidth}px;max-width:90%;height:auto"` : ""}></span>${a.title || a.blurb || a.cta ? `<span class="ad-card-text">${a.title ? `<strong class="font-zilla ad-card-title">${esc(a.title)}</strong>` : ""}${a.blurb ? `<span class="font-sans ad-card-body">${esc(a.blurb)}</span>` : ""}${a.cta ? `<span class="font-arial link-secondary ad-card-cta">${esc(a.cta)}</span>` : ""}</span>` : ""}</a>`;
   // Bookshop's widget writes itself into the page as it loads, which doesn't
   // work for a script added later. So each book goes in its own small frame
   // that loads the widget normally (a book is about 250 px tall, a featured
@@ -228,8 +240,8 @@
     used.add(bn.brand);
     const bannerHtml = D.live
       ? bn.logoSrc
-        ? `<div class="ad-label font-sans">Advertisement</div><a class="affiliate-banner-box affiliate-banner-pair" rel="sponsored" href="${esc(bn.href)}"><img class="affiliate-pair-logo" src="${esc(bn.logoSrc)}" width="${bn.logoWidth}" height="${bn.logoHeight}" alt="${esc(bn.alt)}" loading="eager" fetchpriority="high"><img class="affiliate-pair-pic" src="${esc(bn.src)}" width="${bn.width}" height="${bn.height}" alt="" loading="lazy" decoding="async"></a>`
-        : `<div class="ad-label font-sans">Advertisement</div><a class="affiliate-banner-box${bn.flip ? " affiliate-banner-flip" : ""}${bn.width > 728 && !bn.text ? " affiliate-banner-wide" : ""}"${!bn.text && bn.width <= 728 ? ` style="width:${bn.width + 2}px"` : ""} rel="sponsored" href="${esc(bn.href)}"><img class="affiliate-banner${bn.text ? " affiliate-banner-logo" : ""}" src="${esc(bn.src)}" width="${bn.width}" height="${bn.height}" alt="${esc(bn.alt)}" ${bn.text && bn.width <= 400 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'}>${bn.text ? `<span class="affiliate-banner-copy">${bn.title ? `<strong class="font-zilla affiliate-banner-title">${esc(bn.title)}</strong>` : ""}<span class="font-arial affiliate-banner-text">${esc(bn.text)}</span></span>` : ""}</a>`
+        ? `<div class="ad-label font-sans">Advertisement</div><a class="affiliate-banner-box affiliate-banner-pair" rel="sponsored" href="${esc(bn.href)}"><img data-brand="${esc(bn.brand)}" class="affiliate-pair-logo" src="${esc(bn.logoSrc)}" width="${bn.logoWidth}" height="${bn.logoHeight}" alt="${esc(bn.alt)}" loading="eager" fetchpriority="high"><img data-brand="${esc(bn.brand)}" class="affiliate-pair-pic" src="${esc(bn.src)}" width="${bn.width}" height="${bn.height}" alt="" loading="lazy" decoding="async"></a>`
+        : `<div class="ad-label font-sans">Advertisement</div><a class="affiliate-banner-box${bn.flip ? " affiliate-banner-flip" : ""}${bn.width > 728 && !bn.text ? " affiliate-banner-wide" : ""}"${!bn.text && bn.width <= 728 ? ` style="width:${bn.width + 2}px"` : ""} rel="sponsored" href="${esc(bn.href)}"><img data-brand="${esc(bn.brand)}" class="affiliate-banner${bn.text ? " affiliate-banner-logo" : ""}" src="${esc(bn.src)}" width="${bn.width}" height="${bn.height}" alt="${esc(bn.alt)}" ${bn.text && bn.width <= 400 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'}>${bn.text ? `<span class="affiliate-banner-copy">${bn.title ? `<strong class="font-zilla affiliate-banner-title">${esc(bn.title)}</strong>` : ""}<span class="font-arial affiliate-banner-text">${esc(bn.text)}</span></span>` : ""}</a>`
       : `<div class="ad-label font-sans">Advertisement</div><div class="ad-box ad-banner house-placeholder"><span>Awin banner: ${esc(bn.brand)}</span><small>wide, live on deploy</small></div>`;
     // The top spot is seen on load, so its pictures load first; lower spots stay lazy
     spot.innerHTML = si === 0 ? bannerHtml.replace(/loading="(lazy|eager)"/g, 'loading="eager" fetchpriority="high"').replace(/ fetchpriority="high" fetchpriority="high"/g, ' fetchpriority="high"') : bannerHtml;
@@ -273,9 +285,33 @@
     }
   }
 
-  // A picture that fails to load (removed by the advertiser, blocked) hides its ad
-  all(".ad-card-img img, .affiliate-banner, .affiliate-pair-logo, .affiliate-pair-pic").forEach((img) => {
-    if (img.complete && img.naturalWidth === 0 && img.getAttribute("src")) hideAd(img);
-    else img.addEventListener("error", () => hideAd(img));
-  });
+  // A picture that fails to load, or loads as a blank 1-pixel image (the
+  // advertiser removed it or left Awin) marks its whole brand dead. Its ad
+  // is swapped for another sponsor's card, or hidden if nothing fits.
+  const failed = (img) => {
+    const brand = img.dataset.brand;
+    if (brand && !dead.includes(brand)) {
+      dead.push(brand);
+      try {
+        localStorage.setItem(deadKey, JSON.stringify(dead));
+      } catch (e) {}
+    }
+    const cellEl = img.closest("[data-ad-cell]");
+    const spare = D.images.find((i) => !dead.includes(i.brand) && !rowBrands.has(i.brand));
+    if (cellEl && spare) {
+      rowBrands.add(spare.brand);
+      cellEl.innerHTML = cell(picture(spare));
+      watch(cellEl);
+    } else hideAd(img);
+  };
+  const bad = (img) => img.complete && img.getAttribute("src") && img.naturalWidth <= 1;
+  const watch = (root) =>
+    [...root.querySelectorAll(".ad-card-img img, .affiliate-banner, .affiliate-pair-logo, .affiliate-pair-pic")].forEach((img) => {
+      if (bad(img)) failed(img);
+      else {
+        img.addEventListener("error", () => failed(img));
+        img.addEventListener("load", () => bad(img) && failed(img));
+      }
+    });
+  watch(document);
 })();
