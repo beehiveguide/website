@@ -124,7 +124,7 @@
       {
         "id": "history",
         "title": "History",
-        "html": "<p>The Arcadia area was first settled in 1906 and originally called Red Cap, after a Ute leader who lived along the Lake Fork River. Red Cap was known for <a href=\"https://www.wyohistory.org/encyclopedia/flight-utes\">leading a group of Utes</a> to the Sioux reservation in South Dakota in protest of the opening of the reservation to settlement. The group returned about two years later.</p><p>Eventually the community got a one-room schoolhouse and a post office. Originally Latter-day Saint settlers attended the branch in Midview to the southeast. The North Midview branch was created in 1914. The ward became the Arcadia Ward in 1917. The post office was also renamed to Arcadia. The new name came from the Arcadian region of Greece. A chapel was constructed in 1923.</p><p>In 1937, the Midview Reservoir (Lake Boreham) was completed in the area, a project of the Civilian Conservation Corps.</p>"
+        "html": "<p>The Arcadia area was first settled in 1906 and originally called Red Cap, after a Ute leader who lived along the Lake Fork River. Red Cap was known for <a href=\"https://www.wyohistory.org/encyclopedia/flight-utes\">leading a group of Utes</a> to the Sioux reservation in South Dakota in protest of the opening of the reservation to settlement. The group returned about two years later.</p><p>Eventually the community got a one-room schoolhouse and a post office. Originally Latter-day Saint settlers attended the branch in Midview to the southeast. The North Midview branch was created in 1914. The ward became the Arcadia Ward in 1917. The post office was also renamed to Arcadia. The new name came from the Arcadian region of Greece. A chapel was constructed in 1929.</p><p>In 1937, <a href=\"https://livingnewdeal.org/sites/midview-dam-lake-boreham-myton-ut/\">Midview Dam</a> (Lake Boreham) was completed in the area, a project of the Civilian Conservation Corps.</p>"
       },
       {
         "id": "community-life",
@@ -213,37 +213,46 @@
     ]
   },
   "Bridgeland": {
+    "author": "Terence Larson",
     "founded": "Settled in 1908",
-    "lead": "Bridgeland, in Duchesne County, is located along the Duchesne River, 10 miles east of the town of <a href=\"duchesne.html\">Duchesne</a>. Bridgeland is a scattered community along River Road, which branches from Highway 40 west of <a href=\"myton.html\">Myton</a> and reconnects in Duchesne. To the north of Bridgeland is <a href=\"arcadia.html\">Arcadia</a>. Settled in 1908, Bridgeland was named for the metal truss bridge that spanned the river there.",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "lead": "Bridgeland is a scattered community in Duchesne County along the Duchesne River, east of <a href=\"duchesne.html\">Duchesne</a>. <a href=\"arcadia.html\">Arcadia</a> lies to the north.",
+    "description": "Bridgeland is a scattered community in Duchesne County along the Duchesne River, east of Duchesne. Arcadia lies to the north.",
+    "lead_sources": [
+      "<strong>Midview, Antelope and Juanita:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Community description:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+    ],
     "sources": [
-      "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
-      "<strong>Cemetery dates:</strong> <a href=\"https://gis.utah.gov/products/sgid/categories/\">UGRC</a> <small class=\"font-sans fst-italic text-secondary\">(<a href=\"https://creativecommons.org/licenses/by/4.0/\" class=\"link-secondary\">CC-BY-4.0</a>)</small>"
+      "<strong>Midview, Antelope and Juanita:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>",
+      "<strong>Community description:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Settlement date and name:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/528621-origins-of-utah-place-names\">Origins of Utah Place Names, by the Utah Writers’ Project</a>",
+      "<strong>Post office:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=20680624\">Uintah Basin Record, April 1, 1932</a>",
+      "<strong>Midview Ward and 1930 committee:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=20812192\">Duchesne Courier, Jan. 10, 1930</a>",
+      "<strong>Bridgeland Ward:</strong> <a href=\"https://newspapers.lib.utah.edu/details?id=20720690\">Uintah Basin Record, Aug. 18, 1933</a>",
+      "<strong>Midview Dam:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>"
     ],
     "sections": [
       {
-        "id": "government",
-        "title": "Government and Services",
-        "html": "<p>Bridgeland is part of the <a href=\"https://www.eastduchesnewater.gov/\">East Duchesne Culinary Water Improvement District</a>.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>The Bridgeland area was first settled in 1908. It was originally part of the Midview congregation of The Church of Jesus Christ of Latter-day Saints. The <a href=\"https://newspapers.lib.utah.edu/details?id=20680624\">Bridgeland post office</a> opened in April 1932 in a building next to a store. The name Bridgeland came from the metal truss bridge that spanned the river in the area. The Midview Ward was also renamed the Bridgeland Ward around the same time.</p>\n<p>Midview was a townsite located between the Lake Fork and Duchesne rivers. It was first settled in about 1906 and surveyed in 1913. A post office opened in a home, and its Latter-day Saint congregation was founded in 1907. <a href=\"https://livingnewdeal.org/sites/midview-dam-lake-boreham-myton-ut/\">Midview Dam</a> (Lake Boreham), in the area, was constructed by the Civilian Conservation Corps and completed in 1937.</p>\n<p>Another community, Antelope, was located at the mouth of Antelope Canyon and named for Antelope Creek running through the area. Juanita was another settlement, located along the old county road 6 miles east of Duchesne. It once had a red school house dating from 1914. In 1930, a committee began seeking a more central community between Midview and Antelope. The area near the bridge on the Duchesne River was chosen. Midview, Antelope and Juanita largely dropped off the map.</p>"
       },
       {
-        "id": "police-fire",
-        "title": "Public Safety",
-        "html": "<p>Bridgeland is served by the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff's Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Duchesne Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation.</p>"
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>The <a href=\"https://maps.churchofjesuschrist.org/wards/11037\">Bridgeland Ward</a> of The Church of Jesus Christ of Latter-day Saints meets in the community. Bridgeland has its own <a href=\"https://ushpo.utah.gov/cemetery/\">cemetery</a>, located off the road to <a href=\"arcadia.html\">Arcadia</a>. It dates to 1922. Students attend <a href=\"https://des.dcsd.org/\">elementary</a> and <a href=\"https://dhs.dcsd.org/\">high school</a> in <a href=\"duchesne.html\">Duchesne</a>.</p>",
+        "keep_sources": [
+          "cemetery"
+        ]
       },
       {
-        "id": "cemeteries",
-        "title": "Cemetery",
-        "html": "<p>Bridgeland has its own <a href=\"https://ushpo.utah.gov/cemetery/\">cemetery</a>, located along the road to <a href=\"arcadia.html\">Arcadia</a>. It dates to 1922.</p>"
-      },
-      {
-        "id": "schools",
-        "title": "Schools",
-        "html": "<p>Bridgeland students attend <a href=\"https://des.dcsd.org/\">elementary</a> and <a href=\"https://dhs.dcsd.org/\">high school</a> in <a href=\"duchesne.html\">Duchesne</a>. The schools are part of the <a href=\"https://www.dcsd.org/\">Duchesne County School District</a>.</p>"
-      },
-      {
-        "id": "churches",
-        "title": "Church",
-        "html": "<p>The <a href=\"https://maps.churchofjesuschrist.org/wards/11037\">Bridgeland Ward</a> meets at a Latter-day Saint meetinghouse in the community. It's part of the <a href=\"https://maps.churchofjesuschrist.org/stakes/500623\">Duchesne Stake</a>.</p>"
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>Bridgeland is part of the <a href=\"https://www.eastduchesnewater.gov/\">East Duchesne Culinary Water Improvement District</a>. The community is served by the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Duchesne Fire Department</a>. The Ute Tribal Police Department has jurisdiction over tribal land. <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> supplies power, and <a href=\"https://stratanetworks.com/\">Strata Networks</a> supplies phone, cell and internet service. Both are local cooperatives.</p>"
       }
     ]
   },
@@ -1581,7 +1590,7 @@
       {
         "id": "history",
         "title": "History",
-        "html": "<p>The first settlers came to the Upalco area in 1905. A tent store opened in 1907, followed by a rock store in 1908. The area was first called Lake Fork. About 1913, a power plant was built nearby. The community was renamed Upalco, a contraction of the Uintah Power and Light Company. The company’s plant brought electricity to Roosevelt and Myton.</p><p>A shanty served as the first schoolhouse in 1909. Settlers finished a new school the next spring. The Lake Fork Branch was organized in 1915. It became the Upalco Ward in 1917. Work began on a church and hall in 1919. The Upalco Ward combined with the Mount Emmons Ward in 1957.</p>"
+        "html": "<p>The first settlers came to the Upalco area in 1905. A tent store opened in 1907, followed by a rock store in 1908. The area was first called Lake Fork for the nearby river. About 1913, a power plant was built nearby. The community was renamed Upalco, a contraction of the Uintah Power and Light Company. The company’s plant brought electricity to Roosevelt and Myton.</p><p>A shanty served as the first schoolhouse in 1909. Settlers finished a new school the next spring. The Lake Fork Branch was organized in 1915. It became the Upalco Ward in 1917. Work began on a church and hall in 1919. The Upalco Ward combined with the Mount Emmons Ward in 1957.</p>"
       },
       {
         "id": "community-life",
@@ -1595,6 +1604,11 @@
         "id": "area-services",
         "title": "Local Services",
         "html": "<p>Upalco is part of the <a href=\"https://www.waterrights.utah.gov/asp_apps/viewEditPWS/pwsView.asp?SYSTEM_ID=1021\">Johnson Water District</a> and the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a>. The <a href=\"https://www.duchesne.utah.gov/sheriff\">Duchesne County Sheriff’s Office</a> and the <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">Altamont Fire Department</a> serve the community. The Ute Tribal Police Department has jurisdiction over tribal land within the Uintah and Ouray Reservation. The cooperatives <a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> and <a href=\"https://stratanetworks.com/\">Strata Networks</a> provide power and phone, cell and internet service to the area.</p>"
+      },
+      {
+        "id": "things-to-do",
+        "title": "Things to Do",
+        "html": "<ul>\n<li><p class=\"h5 mb-1\">Big Sand Wash Reservoir:</p><p>The <a href=\"https://dwrapps.utah.gov/fishing/?NA=Big%20Sand%20Wash\">reservoir</a> contains rainbow trout, smallmouth bass, walleye, yellow perch, brown trout and largemouth bass. It also has a boat ramp, dock and restrooms.</p></li>\n</ul>"
       }
     ]
   }
