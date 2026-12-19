@@ -1,64 +1,43 @@
 {
   "_note": "Hand-written content that replaces the generated parts of a town page. Keys are town names. Fields: founded, lead (HTML), sources (HTML list items), sections (ordered: id, title, html). Links to other town pages are written as 'name.html' and adjusted by the build.",
   "Altamont": {
+    "author": "Terence Larson",
     "founded": "Established in 1935",
-    "lead": "Altamont is a small town in Duchesne County, with a population of just over 200. It sits along State Route 87 and serves as the hub of the Upper Country. Established as a centralized location for a new high school in 1935, the town’s name combines those of nearby <a href=\"https://web.archive.org/web/20260723234006/http://uintahmeridian.com/community-guides/altonah\">Altonah</a> and <a href=\"https://web.archive.org/web/20260723234006/http://uintahmeridian.com/community-guides/mount-emmons\">Mount Emmons</a>.",
+    "hide_sections": [
+      "schools"
+    ],
+    "history_sources_after_facts": true,
+    "growing_card": true,
+    "description": "Altamont is a small town in Duchesne County, with a population of just over 200. It sits along State Route 87 and serves as the hub of the Upper Country communities of Altonah, Bluebell, Boneta, Mountain Home, Mount Emmons, Talmage and Upalco as well as Arcadia.",
+    "lead": "Altamont is a small town in Duchesne County, with a population of just over 200. It sits along State Route 87 and serves as the hub of the Upper Country communities of <a href=\"altonah.html\">Altonah</a>, <a href=\"bluebell.html\">Bluebell</a>, <a href=\"boneta.html\">Boneta</a>, <a href=\"mountain-home.html\">Mountain Home</a>, <a href=\"mount-emmons.html\">Mount Emmons</a>, <a href=\"talmage.html\">Talmage</a> and <a href=\"upalco.html\">Upalco</a> as well as <a href=\"arcadia.html\">Arcadia</a>.",
     "sources": [
-      "<strong>Establishment year:</strong> <a href=\"https://usu.locate.ebsco.com/instances/a3ff639d-f88b-5f33-8ea8-ff42d6491a04\">Harvest of Memories: 1905 to 1988</a>",
-      "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>"
+      "<strong>High school and town history:</strong> <a href=\"https://issuu.com/utah10/docs/duchesnecountyhistory\">A History of Duchesne County, by John D. Barton</a>",
+      "<strong>Name origin:</strong> <a href=\"https://archive.org/details/utahplacenamesco0000vanc/mode/2up\">Utah Place Names, by John W. Van Cott</a>",
+      "<strong>Early high schools:</strong> <a href=\"https://www.familysearch.org/library/books/records/item/812119-redirect\">Early History of Duchesne County, compiled by Mildred Miles Dillman</a>"
     ],
     "sections": [
       {
-        "id": "government",
-        "title": "Town Government and Services",
-        "html": "<p>The <a href=\"https://altamontutah.gov/\">Town of Altamont</a> has a mayor and <a href=\"https://www.utah.gov/pmn/sitemap/publicbody/2730.html\">town council</a>. It's served by the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a> and the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a>.</p>"
+        "id": "history",
+        "title": "History",
+        "html": "<p>Established as a centralized location for a new high school in 1935, Altamont’s name combines those of nearby Altonah and Mount Emmons. Before Altamont High, the only high school in the county was in <a href=\"roosevelt.html\">Roosevelt</a>. A high school then opened in Talmage, followed by Central High School, which began in the Boneta area. Central High then moved to Mount Emmons. However, in each of those locations, distance was a hardship for students at the opposite end of the Upper Country.</p>\n    <p>A cafe and filling station operated in the area for years before a store opened in 1951. A bank branch followed in 1974. The Altamont post office opened, and the town incorporated in 1953. In 1957, members from Altonah and Boneta joined to form the Altamont Ward. A chapel and stake center was completed in 1966.</p>"
       },
       {
-        "id": "police-fire",
-        "title": "Public Safety",
-        "html": "<p>Law enforcement is provided by the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff's Office</a>. Altamont also has a <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">fire department</a>, which it shares with the other Upper Country communities.</p>"
-      },
-      {
-        "id": "events",
-        "title": "Community Events",
-        "html": "<p><a href=\"https://www.facebook.com/groups/538575086199079\">Longhorn Days</a>, held around Pioneer Day in mid-to-late July, is Altamont's biggest yearly celebration, with a rodeo, parade, pageant, fireworks show and week of activities.</p>"
-      },
-      {
-        "id": "parks",
-        "title": "Parks and Recreation",
-        "html": "<p><a href=\"https://www.ucrd.org/our-parks\">Altamont's park</a> features a playground, ball diamonds, outdoor basketball courts, a pavilion and restrooms. Altamont also has a rodeo arena off State Route 87 just west of town.</p>\n    <p>The <a href=\"https://www.hmdb.org/m.asp?m=277140\">Altamont War Veterans Memorial</a> honors those from the area who've served their country. The memorial is located in front of Altamont High.</p>"
-      },
-      {
-        "id": "cemeteries",
-        "title": "Cemetery",
-        "html": "<p>The <a href=\"https://ushpo.utah.gov/cemetery/\">Altamont-Mount Emmons Cemetery</a> is located off State Route 87 just west of town.</p>"
-      },
-      {
-        "id": "schools",
-        "title": "Schools",
-        "html": "<p><a href=\"https://aes.dcsd.org/\">Altamont Elementary School</a> serves kindergarten-6th grade. A new elementary school is being built to replace the current one. <a href=\"https://ahs.dcsd.org/\">Altamont High School</a> serves 7th-12th grade. It was rebuilt in 2012. The schools belong to the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>"
-      },
-      {
-        "id": "libraries",
-        "title": "Library",
-        "html": "<p>The <a href=\"https://duchesne.utah.gov/gov/dept/library/\">Duchesne County Library</a> hosts <a href=\"https://duchesne.utah.gov/gov/dept/library/offsite/\">library nights</a> in Altamont for returns, pickups, checkouts and opening new accounts. There's also a <a href=\"https://duchesne.utah.gov/gov/dept/library/boxes/\">library drop box</a> at the Upper Country Market.</p>"
-      },
-      {
-        "id": "churches",
-        "title": "Church",
-        "html": "<p>Altamont is home to the <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5033934-01-01\">Altamont Stake Center</a>, which serves the members of The Church of Jesus Christ of Latter-day Saints in Altamont and surrounding communities. The stake center also hosts a <a href=\"https://locations.familysearch.org/en/us/ut/altamont/hwy-87\">family history center</a>. A seminary building serves the high school's Latter-day Saint students.</p>"
-      },
-      {
-        "id": "healthcare",
-        "title": "Healthcare",
-        "html": "<p>Altamont is home to a small <a href=\"https://ubh.org/altamont-clinic/\">medical clinic</a>, with limited hours, operated by <a href=\"https://ubh.org/\">Uintah Basin Healthcare</a>. Hospital, emergency and other medical services are available in <a href=\"roosevelt.html\">Roosevelt</a>, 18 miles away.</p>"
+        "id": "community-life",
+        "title": "Community Life",
+        "html": "<p>The <a href=\"https://maps.churchofjesuschrist.org/meetinghouses/5033934-01-01\">Altamont Stake Center</a> continues to serve the members of The Church of Jesus Christ of Latter-day Saints in the town and its surrounding communities. The stake center also hosts a <a href=\"https://locations.familysearch.org/en/us/ut/altamont/hwy-87\">family history center</a>. A seminary building serves the high school's Latter-day Saint students.</p>\n    <p><a href=\"https://aes.dcsd.org/\">Altamont Elementary School</a> serves kindergarten through 6th grade. A new elementary school is being built to replace the current one. <a href=\"https://ahs.dcsd.org/\">Altamont High School</a> serves 7th through 12th grade. It was rebuilt in 2012. The schools belong to the <a href=\"https://dcsd.org/\">Duchesne County School District</a>.</p>\n    <p>The <a href=\"https://duchesne.utah.gov/gov/dept/library/\">Duchesne County Library</a> hosts <a href=\"https://duchesne.utah.gov/gov/dept/library/offsite/\">library nights</a> in Altamont for returns, pickups, checkouts and opening new accounts. There's also a <a href=\"https://duchesne.utah.gov/gov/dept/library/boxes/\">library drop box</a> at the Upper Country Market.</p>\n    <p><a href=\"https://www.ucrd.org/our-parks\">Altamont's park</a> features a playground, ball diamonds, outdoor basketball courts, a pavilion and restrooms. The Altamont Rodeo Arena and the <a href=\"https://ushpo.utah.gov/cemetery/\">Altamont-Mount Emmons Cemetery</a> sit off State Route 87 just west of town. The <a href=\"https://www.hmdb.org/m.asp?m=277140\">Altamont War Veterans Memorial</a> honors those from the area who have served their country. The memorial stands in front of Altamont High.</p>\n    <p><a href=\"https://www.facebook.com/groups/538575086199079\">Longhorn Days</a>, held around Pioneer Day in mid-to-late July, is Altamont's biggest yearly celebration, with a rodeo, parade, pageant, fireworks show and week of activities.</p>"
       },
       {
         "id": "businesses",
-        "title": "Businesses and Services",
-        "html": "<p>Altamont is the commercial, religious and educational center of the Upper Country communities of <a href=\"altonah.html\">Altonah</a>, <a href=\"boneta.html\">Boneta</a>, <a href=\"bluebell.html\">Bluebell</a>, <a href=\"mount-emmons.html\">Mount Emmons</a>, <a href=\"mountain-home.html\">Mountain Home</a>, <a href=\"talmage.html\">Talmage</a> and <a href=\"upalco.html\">Upalco</a>, along with <a href=\"arcadia.html\">Arcadia</a>.</p>\n    <p><a href=\"http://uppercountrymarket.com/\">Upper Country Market</a> is a grocery store with hardware and sporting goods sections. The store features a hot and cold case deli for grab-and-go meals. It also hosts a branch of <a href=\"https://www.macu.com/branch-locations/utah/duchesne-county/altamont-branch\">Mountain America Credit Union</a>, open three days a week. The only gas station in town is <a href=\"https://stations.sinclairoil.com/ut/altamont/350-e-main-st\">Swasey's Other Place</a>, a Sinclair station.</p>\n    <p><a href=\"https://share.google/qWznj07IJ4ut5ptnl\">Trent's Grill</a> serves burgers, fries, drinks, ice cream and more. The <a href=\"https://www.facebook.com/p/The-Bluebell-Store-Grill-100057573575104/\">Bluebell Store &amp; Grille</a>, another nearby dining option, serves breakfast, lunch and dinner.</p>\n    <p><a href=\"https://www.altamontutahmotel.com/\">Altamont Motel</a> is a small hotel with rooms containing kitchenettes. The <a href=\"https://resnexus.com/resnexus/reservations/book/D66B22E7-6DC3-4D79-B630-B3844071F7A1\">Mountain Home Lodge</a> and <a href=\"https://www.falconsledge.com/\">Falcon's Ledge</a> offer additional lodging options close to Altamont.</p>\n    <p><a href=\"https://www.altamonttheatre.com/\">Altamont Theatre</a> is a recently renovated movie theater showing classic movies and holding plays, classes and other events. <a href=\"https://country-flair-fashion.myshopify.com/\">Country Flair</a> is a western-themed clothing boutique focused on women's clothing. Altamont is also home to <a href=\"https://www.facebook.com/Branded.BoutiqueandSalon/\">Branded Boutique and Salon</a>, a hair salon that carries women's clothing.</p>"
+        "title": "Businesses",
+        "html": "<p><a href=\"http://uppercountrymarket.com/\">Upper Country Market</a> is a grocery store with hardware and sporting goods sections. The store features a hot and cold case deli for grab-and-go meals. It also hosts a branch of <a href=\"https://www.macu.com/branch-locations/utah/duchesne-county/altamont-branch\">Mountain America Credit Union</a>, open three days a week. The only gas station in town is <a href=\"https://stations.sinclairoil.com/ut/altamont/350-e-main-st\">Swasey's Other Place</a>, a Sinclair station.</p>\n    <p><a href=\"https://www.facebook.com/trentsgrill/\">Trent's Grill</a> serves burgers, fries, drinks, ice cream and more. The <a href=\"https://www.facebook.com/p/The-Bluebell-Store-Grill-100057573575104/\">Bluebell Store &amp; Grille</a>, another nearby dining option, serves breakfast, lunch and dinner. <a href=\"https://www.altamontutahmotel.com/\">Altamont Motel</a> offers lodging with rooms containing kitchenettes. The <a href=\"https://resnexus.com/resnexus/reservations/book/D66B22E7-6DC3-4D79-B630-B3844071F7A1\">Mountain Home Lodge</a> and <a href=\"https://www.falconsledge.com/\">Falcon's Ledge</a> offer additional lodging options close to Altamont.</p>\n    <p><a href=\"https://www.altamonttheatre.com/\">Altamont Theatre</a> is a recently renovated movie theater showing classic movies and holding plays, classes and other events. <a href=\"https://country-flair-fashion.myshopify.com/\">Country Flair</a> is a western-themed clothing boutique focused on women's clothing. Altamont is also home to <a href=\"https://www.facebook.com/Branded.BoutiqueandSalon/\">Branded Boutique and Salon</a>, a hair salon that carries women's clothing.</p>"
+      },
+      {
+        "id": "area-services",
+        "title": "Local Services",
+        "html": "<p>The <a href=\"https://altamontutah.gov/\">Town of Altamont</a> has a mayor and <a href=\"https://www.utah.gov/pmn/sitemap/publicbody/2730.html\">town council</a>. It's served by the <a href=\"https://www.ucrd.org/\">Upper Community Recreation District</a> and the <a href=\"https://ucwid.duchesne.utah.gov/\">Upper Country Water Improvement District</a>. Law enforcement is provided by the <a href=\"https://duchesne.utah.gov/gov/elected-officials/sheriff/\">Duchesne County Sheriff's Office</a>. Altamont also has a <a href=\"https://duchesne.utah.gov/duchesne-county-firefighter-services/\">fire department</a>, which it shares with the other Upper Country communities.</p>\n    <p><a href=\"https://www.mlea.coop/\">Moon Lake Electric Association</a> supplies power, and <a href=\"https://stratanetworks.com/\">Strata Networks</a> supplies phone, cell and internet service. Both are local cooperatives.</p>\n    <p>Altamont is home to a small <a href=\"https://ubh.org/altamont-clinic/\">medical clinic</a>, with limited hours, operated by <a href=\"https://ubh.org/\">Uintah Basin Healthcare</a>. Hospital, emergency and other medical services are available in Roosevelt, 18 miles away.</p>"
       }
-    ]
+    ],
+    "hide_soil": true
   },
   "Altonah": {
     "author": "Terence Larson",
