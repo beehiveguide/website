@@ -1627,9 +1627,8 @@ a.marker-link:focus {
   border-radius: 0;
   overflow: hidden;
 }
-/* A picture narrower than the column (such as a 468 x 60): the outline hugs it */
+/* A picture narrower than the column (such as a 468 x 60): the outline hugs it (ads.js sets its width to the picture's, plus the border) */
 .affiliate-banner-box:not(:has(.affiliate-banner-logo)):not(.affiliate-banner-pair):not(.affiliate-banner-wide) {
-  width: fit-content;
   max-width: 100%;
   min-height: 0;
 }

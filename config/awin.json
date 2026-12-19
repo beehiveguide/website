@@ -523,7 +523,8 @@
       "src": "https://www.awin1.com/cshow.php?s=4570385&v=121760&q=586578&r=3149357",
       "alt": "Triple Bristle 3-sided toothbrush",
       "verified": true,
-      "sizeKb": 36
+      "sizeKb": 36,
+      "disabled": true
     },
     {
       "brand": "Triple Bristle",
@@ -910,6 +911,36 @@
       "verified": true,
       "sizeKb": 9,
       "phone": true
+    },
+    {
+      "brand": "EarthKind",
+      "name": "Stay Away Mosquitoes bottle",
+      "width": 1080,
+      "height": 1080,
+      "shape": "box",
+      "href": "https://www.awin1.com/cread.php?s=5109112&v=131198&q=627656&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=5109112&v=131198&q=627656&r=3149357",
+      "alt": "EarthKind",
+      "verified": true,
+      "sizeKb": 86,
+      "title": "Stay Away Mosquitoes",
+      "blurb": "Unscented insect repellent spray with picaridin.",
+      "cta": "Shop EarthKind"
+    },
+    {
+      "brand": "EarthKind",
+      "name": "Fresh Cab Rodent Repellent pouch",
+      "width": 1080,
+      "height": 1080,
+      "shape": "box",
+      "href": "https://www.awin1.com/cread.php?s=5108375&v=131198&q=627655&r=3149357",
+      "src": "https://www.awin1.com/cshow.php?s=5108375&v=131198&q=627655&r=3149357",
+      "alt": "EarthKind",
+      "verified": true,
+      "sizeKb": 167,
+      "title": "Fresh Cab Rodent Repellent",
+      "blurb": "Plant-based pouches that keep mice away.",
+      "cta": "Shop EarthKind"
     }
   ],
   "text": [
@@ -1024,6 +1055,11 @@
       "title": "True Leaf Market",
       "blurb": "Your non-GMO seed source since 1974.",
       "cta": "Shop seeds"
+    },
+    "EarthKind": {
+      "title": "EarthKind",
+      "blurb": "Pest control made with plant-based ingredients.",
+      "cta": "Shop EarthKind"
     }
   },
   "brandTopics": {
