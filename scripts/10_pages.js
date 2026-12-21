@@ -3050,8 +3050,10 @@ fs.writeFileSync(
       "{Community Profiles URL}": site.cleanLinks
         ? "/#community-profiles"
         : "/index.html#community-profiles",
+      "{Blog URL}": site.cleanLinks ? "/blog" : "/blog.html",
+      "{Things to Do URL}": site.cleanLinks ? "/things-to-do" : "/things-to-do.html",
     }),
-    `Page not found | ${esc(site.name)}`,
+    `Page Not Found | ${esc(site.name)}`,
     site.cleanLinks ? "/" : "/index.html",
     "/",
     "shadow",
