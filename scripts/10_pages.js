@@ -128,12 +128,18 @@ const ldsWards = paths.readJson(paths.config("lds_wards.json"));
 const townDistricts = paths.readJson(paths.config("town_districts.json"));
 // A town page links each other town only where the page first mentions it (the lead first).
 let seenTownLinks = new Set();
+// Internal links in hand-written HTML ("tabiona.html", "../things-to-do/x.html")
+// lose ".html" in a --clean-links build; outside links are left alone
+const cleanHrefs = (html) =>
+  html.replace(/href="((?:\.\.\/)?(?:[a-z0-9-]+\/)?[a-z0-9-]+\.html(?:#[^"]*)?)"/g, (m, h) => `href="${link(h)}"`);
 const customHtml = (html) =>
-  html.replace(/<a href="([a-z0-9-]+\.html)">([^<]*)<\/a>/g, (m, h, text) => {
-    if (seenTownLinks.has(h)) return text;
-    seenTownLinks.add(h);
-    return `<a href="${link(h)}">${text}</a>`;
-  });
+  cleanHrefs(
+    html.replace(/<a href="([a-z0-9-]+\.html)">([^<]*)<\/a>/g, (m, h, text) => {
+      if (seenTownLinks.has(h)) return text;
+      seenTownLinks.add(h);
+      return `<a href="${link(h)}">${text}</a>`;
+    }),
+  );
 // Published path of a photo's web version: "static/images/x.webp" -> "images/x.webp"
 const photoPath = (file) => file.replace(/^static\//, "");
 // Homepage photo ("homePhoto" in config/site.json, an id from config/photos.json)
@@ -2915,6 +2921,41 @@ fs.writeFileSync(
 // body is things-to-do/<slug>.html). Written to things-to-do/<slug>.html.
 // A lead may hold links; the description and index cards use it as plain text
 const plainLead = (p) => (p.lead || "").replace(/<[^>]*>/g, "");
+// An area's center: the average position of the towns it names ("towns" and "county" in config/things_to_do.json)
+const areaCenter = (p) => {
+  const pts = (p.towns || [])
+    .map((n) => communities.find((t) => t.name === n && (!p.county || t.county === p.county)))
+    .filter(Boolean);
+  return pts.length
+    ? { lat: pts.reduce((s, t) => s + t.lat, 0) / pts.length, lng: pts.reduce((s, t) => s + t.lng, 0) / pts.length }
+    : null;
+};
+// Sidebar card: the closest other areas, nearest first
+const nearbyAreas = (p) => {
+  const here = areaCenter(p);
+  if (!here) return "";
+  const items = thingsToDo
+    .filter((o) => o.slug !== p.slug)
+    .map((o) => ({ o, c: areaCenter(o) }))
+    .filter((x) => x.c)
+    .map((x) => ({ o: x.o, miles: milesBetween(here, x.c) }))
+    .sort((a, b) => a.miles - b.miles)
+    .slice(0, 4)
+    .map(({ o }) => `              <li><a href="${link(`${o.slug}.html`)}" class="fw-bold">${esc(o.shortTitle || o.title)}</a></li>`)
+    .join("\n");
+  return items
+    ? `<section class="card rounded-1 mb-2">
+          <h2 class="card-header bg-white h6 fs-md rule-fade-end mb-0">
+            Things to Do Nearby
+          </h2>
+          <div class="card-body py-2">
+            <ul class="list-unstyled post-side-list mb-0">
+${items}
+            </ul>
+          </div>
+        </section>`
+    : "";
+};
 {
   const ttdDir = path.join(outDir, "things-to-do");
   fs.mkdirSync(ttdDir, { recursive: true });
@@ -2935,10 +2976,11 @@ const plainLead = (p) => (p.lead || "").replace(/<[^>]*>/g, "");
               ? `<a href="${link("../index.html")}" class="link-dark">${esc(site.name)}</a>`
               : esc(p.author),
           "{Page Lead}": p.lead
-            ? `<p class="lead rule-fade-both pb-3 mb-4">${p.lead}</p>`
+            ? `<p class="lead rule-fade-both pb-3 mb-4">${cleanHrefs(p.lead)}</p>`
             : "",
+          "{Nearby Areas}": nearbyAreas(p),
           "{Page Photo}": p.photo ? photoFigure(p.photo, "../", true) : "",
-          "{Page Body}": body,
+          "{Page Body}": cleanHrefs(body),
         }),
         `${esc(p.shortTitle || p.title)} | Things to Do | ${esc(site.name)}`,
         link("../index.html"),

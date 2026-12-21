@@ -872,5 +872,37 @@
     "sourceUrl": "https://unsplash.com/photos/a-lake-with-trees-and-mountains-in-the-background-ItebOfwk5pk?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
     "license": "Unsplash License",
     "downloaded": "2026-12-20"
+  },
+  {
+    "id": "currant-creek-fruitland",
+    "original": "../drive/photos/originals/currant-creek-fruitland.jpg",
+    "originalWidth": 2048,
+    "originalHeight": 1152,
+    "web": {
+      "desktop": {
+        "file": "static/images/things-to-do/currant-creek.webp",
+        "width": 1280,
+        "height": 720
+      },
+      "mobile": {
+        "file": "static/images/things-to-do/currant-creek-640.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    "location": "Currant Creek",
+    "tags": [
+      "things-to-do",
+      "fruitland"
+    ],
+    "caption": "Currant Creek view area near Fruitland.",
+    "alt": "A green hay field with a few farm buildings beside a tree-lined creek, below red dirt bluffs and brown hills under a clear blue sky.",
+    "photographer": "Ken Lund",
+    "photographerUrl": "",
+    "credit": "[Ken Lund/Flickr](https://flic.kr/p/McTubo), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.en)",
+    "source": "Flickr",
+    "sourceUrl": "https://flic.kr/p/McTubo",
+    "license": "CC BY-SA 2.0",
+    "downloaded": "2026-12-20"
   }
 ]
