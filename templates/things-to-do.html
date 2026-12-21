@@ -1,0 +1,42 @@
+<div class="container container-narrow my-5">
+  {Ad post-top-resp}
+  <article class="post">
+    <header class="post-header mb-4">
+      <p class="mt-5">
+        <a
+          href="{Things To Do URL}"
+          class="btn btn-primary btn-profile btn-sm fs-md fw-bold font-zilla rounded-0 border-0"
+          ><svg
+            class="btn-icon me-1"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path
+              fill="currentColor"
+              d="M7.75,16.25l7.08-1.43l1.42-7.07L9.18,9.17L7.75,16.25Zm4.24-3.45q-0.31,0-0.55-0.25T11.2,11.99t0.25-0.55t0.56-0.24t0.55,0.25t0.24,0.56t-0.25,0.55T11.99,12.8ZM12,23.15q-2.32,0-4.36-0.87T4.09,19.91T1.72,16.36T0.85,12T1.72,7.64T4.09,4.09T7.64,1.71T12,0.85q2.32,0 4.36,0.86t3.55,2.38t2.38,3.55T23.15,12t-0.86,4.36t-2.37,3.55t-3.55,2.38T12,23.15Zm0-3.4q3.28,0 5.51-2.24q2.24-2.24 2.24-5.51T17.51,6.49Q15.28,4.25 12,4.25T6.49,6.49T4.25,12t2.24,5.51T12,19.75ZM12,12Z"
+            /></svg
+          ><em>Things to Do</em></a
+        >
+      </p>
+      <h1 class="rule-fade pb-2 mb-0">{Page Title}</h1>
+    </header>
+    <div class="row">
+      <div class="col-lg-8">
+        {Page Photo}
+        {Page Lead}
+        <div class="post-body ttd-body">
+{Page Body}
+        </div>
+        <div class="bg-light-gradient p-2 border rounded-1 shadow-sm mt-5 mb-0">
+          <em>by</em> {Page Author}.
+          Updated <time datetime="{Page Date ISO}">{Page Date}</time>.
+        </div>
+      </div>
+      <div class="col-lg-4 mt-5 mt-lg-4">
+        {Ad post-side}
+      </div>
+    </div>
+  </article>
+  {Ads post-bottom}
+</div>

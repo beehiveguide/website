@@ -504,7 +504,8 @@
     "growing_card": true,
     "lead_sources": [
       "<strong>Community description:</strong> <a href=\"https://archive.org/details/in.ernet.dli.2015.178734/mode/2up\">Utah: A Guide to the State, by the Utah Writers’ Project</a>"
-    ]
+    ],
+    "things_to_do_area": "tabiona-hanna"
   },
   "Myton": {
     "lead": "Named in 1905 for Major H. P. Myton, former Indian agent at Fort Duchesne.",
@@ -602,7 +603,8 @@
       "schools"
     ],
     "history_sources_after_facts": true,
-    "growing_card": true
+    "growing_card": true,
+    "things_to_do_area": "tabiona-hanna"
   },
   "Tabiona": {
     "author": "Terence Larson",
@@ -644,7 +646,8 @@
       "schools"
     ],
     "history_sources_after_facts": true,
-    "growing_card": true
+    "growing_card": true,
+    "things_to_do_area": "tabiona-hanna"
   },
   "Mountain Home": {
     "author": "Terence Larson",

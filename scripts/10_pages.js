@@ -114,6 +114,11 @@ const photos = paths.readJson(paths.config("photos.json"));
 // (config/town_content.json, keyed by town name). Links to other town pages
 // are written "name.html" and go through link() so clean links work.
 const townContent = paths.readJson(paths.config("town_content.json"));
+// Things to Do areas (config/things_to_do.json): each has a page and a short "box"
+// that towns show in their Things to Do section ("things_to_do_area" in town_content.json)
+const thingsToDo = fs.existsSync(paths.config("things_to_do.json"))
+  ? paths.readJson(paths.config("things_to_do.json"))
+  : [];
 // Two towns can share a name: a "Name (County)" key wins over the plain "Name" key
 const byTown = (cfg, t) => cfg[`${t.name} (${t.county})`] || cfg[t.name];
 const schoolDistricts = paths.readJson(paths.config("school_districts.json"));
@@ -889,6 +894,7 @@ function metaTags(meta, title, root) {
           itemListElement: [
             [site.name, ""],
             ...(m.path.startsWith("blog/") ? [["Blog", "blog.html"]] : []),
+            ...(m.path.startsWith("things-to-do/") ? [["Things to Do", "things-to-do.html"]] : []),
             [m.crumb, m.path],
           ].map(([name, p], i) => ({
             "@type": "ListItem",
@@ -1849,7 +1855,11 @@ function servicesHtml(t) {
   const custom = byTown(townContent, t);
   if (custom && custom.sections) {
     sections.length = 0;
-    custom.sections.forEach((c) => sections.push([c.title, c.id, customHtml(c.html), c.keep_sources || []])); // a section's "keep_sources" keeps UGRC credit for text that rests on its data
+    custom.sections.forEach((c) => {
+      // A town that names a "things_to_do_area" shows that area's box in place of its own Things to Do text
+      const area = c.id === "things-to-do" && custom.things_to_do_area ? thingsToDo.find((x) => x.slug === custom.things_to_do_area) : null;
+      sections.push([c.title, c.id, customHtml(area && area.box ? area.box : c.html), c.keep_sources || []]);
+    }); // a section's "keep_sources" keeps UGRC credit for text that rests on its data
   }
   // A hand-written Schools body replaces the generated one (town_content.json "schools_html")
   if (custom && custom.schools_html) {
@@ -2901,6 +2911,95 @@ fs.writeFileSync(
   );
 }
 
+// --- Things to Do pages (config/things_to_do.json lists the pages; each
+// body is things-to-do/<slug>.html). Written to things-to-do/<slug>.html.
+// A lead may hold links; the description and index cards use it as plain text
+const plainLead = (p) => (p.lead || "").replace(/<[^>]*>/g, "");
+{
+  const ttdDir = path.join(outDir, "things-to-do");
+  fs.mkdirSync(ttdDir, { recursive: true });
+  for (const p of thingsToDo) {
+    const body = fs
+      .readFileSync(path.join(paths.dirs.root, "things-to-do", `${p.slug}.html`), "utf8")
+      .trim();
+    fs.writeFileSync(
+      path.join(ttdDir, `${p.slug}.html`),
+      wrapPage(
+        fill(template("things-to-do.html"), {
+          "{Things To Do URL}": link("../things-to-do.html"),
+          "{Page Title}": esc(p.title),
+          "{Page Date ISO}": p.updated,
+          "{Page Date}": apDate(p.updated),
+          "{Page Author}":
+            (p.author || site.name) === site.name
+              ? `<a href="${link("../index.html")}" class="link-dark">${esc(site.name)}</a>`
+              : esc(p.author),
+          "{Page Lead}": p.lead
+            ? `<p class="lead rule-fade-both pb-3 mb-4">${p.lead}</p>`
+            : "",
+          "{Page Photo}": p.photo ? photoFigure(p.photo, "../", true) : "",
+          "{Page Body}": body,
+        }),
+        `${esc(p.shortTitle || p.title)} | Things to Do | ${esc(site.name)}`,
+        link("../index.html"),
+        "../",
+        "shadow",
+        true,
+        {
+          description: plainLead(p),
+          path: `things-to-do/${p.slug}.html`,
+          crumb: p.title,
+          ...(p.shareImage
+            ? { image: p.shareImage, imageAlt: p.photo && photos.some((x) => x.id === p.photo) ? postPhoto(p.photo).alt : p.title }
+            : {}),
+          jsonLd: {
+            "@type": "WebPage",
+            name: p.title,
+            dateModified: p.updated,
+            author: { "@type": (p.author || site.name) === site.name ? "Organization" : "Person", name: p.author || site.name },
+            publisher: { "@type": "Organization", name: site.name },
+          },
+        },
+      ),
+    );
+  }
+  // Index (things-to-do.html at the site root, served at /things-to-do):
+  // one card per page, in the order of config/things_to_do.json
+  const ttdList = thingsToDo
+    .map((p) => {
+      const href = link(`things-to-do/${p.slug}.html`);
+      const ph = p.photo && photos.some((x) => x.id === p.photo) ? postPhoto(p.photo) : null;
+      const img = ph
+        ? `<div class="col-md-4 mb-3 mb-md-0"><a href="${href}" tabindex="-1" aria-hidden="true"><img src="${photoPath(ph.web.mobile.file)}" width="${ph.web.mobile.width}" height="${ph.web.mobile.height}" alt="" loading="lazy" decoding="async" /></a></div>`
+        : "";
+      return `    <article class="post-card row py-4">
+      ${img}
+      <div class="${ph ? "col-md-8" : "col-12"}">
+        <h2 class="h4 mb-2"><a href="${href}">${esc(p.title)}</a></h2>
+        <p class="mb-0">${esc(plainLead(p))}</p>
+      </div>
+    </article>`;
+    })
+    .join("\n");
+  fs.writeFileSync(
+    path.join(outDir, "things-to-do.html"),
+    wrapPage(
+      fill(template("things-to-do-index.html"), { "{Page List}": ttdList }),
+      `Things to Do | ${esc(site.name)}`,
+      link("index.html"),
+      "",
+      "shadow",
+      true,
+      {
+        description: "Things to do in Utah’s small towns and the areas around them.",
+        path: "things-to-do.html",
+        crumb: "Things to Do",
+        jsonLd: { "@type": "CollectionPage", name: "Things to Do" },
+      },
+    ),
+  );
+}
+
 // --- 404 page. Served at any missing address, so its links start at the site root.
 fs.writeFileSync(
   path.join(outDir, "404.html"),
@@ -3032,18 +3131,23 @@ for (const p of pages)
 for (const p of posts)
   lastmod[site.cleanLinks ? `/blog/${p.slug}` : `/blog/${p.slug}.html`] =
     p.updated || p.date;
+for (const p of thingsToDo)
+  lastmod[site.cleanLinks ? `/things-to-do/${p.slug}` : `/things-to-do/${p.slug}.html`] = p.updated;
 const urls = [
   "/",
   ...["map", "about", "contact"].map((n) =>
     site.cleanLinks ? `/${n}` : `/${n}.html`,
   ),
   site.cleanLinks ? "/blog" : "/blog.html",
+  site.cleanLinks ? "/things-to-do" : "/things-to-do.html",
   ...posts.map((p) =>
     site.cleanLinks ? `/blog/${p.slug}` : `/blog/${p.slug}.html`,
   ),
   ...pages.map(
     (p) =>
       `/communities/${site.cleanLinks ? fileName(p).replace(/\.html$/, "") : fileName(p)}`,
+  ),  ...thingsToDo.map((p) =>
+    site.cleanLinks ? `/things-to-do/${p.slug}` : `/things-to-do/${p.slug}.html`,
   ),
 ];
 fs.writeFileSync(

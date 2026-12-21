@@ -841,5 +841,36 @@
     "note": "Collage built from two FamilySearch photos and chinese-scroll (Cleveland Museum of Art, Listening to the Bamboo).",
     "downloaded": "2026-11-01",
     "credit": "[FamilySearch](https://www.familysearch.org/)"
+  },
+  {
+    "id": "mirror-lake",
+    "original": "../drive/photos/originals/mbjjmusic-ItebOfwk5pk-unsplash.jpg",
+    "originalWidth": 2576,
+    "originalHeight": 1932,
+    "web": {
+      "desktop": {
+        "file": "static/images/things-to-do/mirror-lake.webp",
+        "width": 1280,
+        "height": 720
+      },
+      "mobile": {
+        "file": "static/images/things-to-do/mirror-lake-640.webp",
+        "width": 640,
+        "height": 360
+      }
+    },
+    "location": "Mirror Lake",
+    "tags": [
+      "things-to-do",
+      "mirror-lake"
+    ],
+    "caption": "Mirror Lake.",
+    "alt": "A calm lake reflects a stand of pine trees on a grassy point, with a tan mountain behind them under a clear blue sky.",
+    "photographer": "mbjjmusic",
+    "photographerUrl": "https://unsplash.com/@mbjjmusic?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+    "source": "Unsplash",
+    "sourceUrl": "https://unsplash.com/photos/a-lake-with-trees-and-mountains-in-the-background-ItebOfwk5pk?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+    "license": "Unsplash License",
+    "downloaded": "2026-12-20"
   }
 ]
